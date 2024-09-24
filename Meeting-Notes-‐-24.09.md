@@ -1,7 +1,7 @@
 Meeting Agenda:
 - To choose a starting Repo
 - To choose a fixed meeting time (2 per week)
-- Task allocation - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
+- Task allocation
 - To create a Readme page with a structure
 - To add Milestones (Additional to the Professor's milestones)
 - To set up the Project Management (Sprints, sprint duration)
@@ -43,3 +43,9 @@ https://github.com/atakanozguner/swe573-Ozguner
 Onur:
 
 https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
+
+
+
+## Task allocation 
+- https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
+
