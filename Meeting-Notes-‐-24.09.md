@@ -2,10 +2,14 @@ Meeting Agenda:
 - To choose a starting Repo
 - To choose a fixed meeting time (2 per week)
 - Task allocation - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
-- Readme page structure
+- To create a Readme page with structure
 - To add Milestones (Additional to Professor's milestones)
 - To set up the Project Management (Sprints, sprint duration)
-- To create Wiki page for Requirements
+- To create a Wiki page for Requirements
+- To create a Wiki page with management decisions (issue templates, names, etc.)
 - To create Labels (Elif) and a Wiki page for explanation
-- To create a Wiki page with management decisions (issue templates, names, PR, etc.)
-- To create a Wiki page for Research 
+- To create a branching strategy (Elif)
+- Pull Request rules
+- Commit message rules
+- Issue Templates
+- To create a Wiki page for Research
