@@ -1,5 +1,5 @@
 Meeting Agenda:
-[x] - To choose a starting Repo (Mehmet)
+[x] To choose a starting Repo (Mehmet)
 - To choose a fixed meeting time (2 per week)
 - Task allocation
 - Responsibility distribution
