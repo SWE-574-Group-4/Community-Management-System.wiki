@@ -18,35 +18,16 @@ Meeting Agenda:
 
 
 ## To choose a starting Repo:
-Mehmet:
-
+Chosen Starting Repo:
 https://drive.google.com/file/d/1Ihd55_44WoepgITYs37YKkVHVMS1jBuJ/view?usp=drivesdk
 https://github.com/mehmeteyupoglu/Swe573-eyupoglu
 
-Irem:
-
-https://drive.google.com/file/d/1PJ7-5CcLgmif1JUSm-hlyrsL2XIal9aS/view?usp=drivesdk
+Other repos for reference:
 Repo: https://github.com/irem-kurt/Swe573-SeherIremKurt 
-
-Burak:
-
 https://github.com/Burak-Cosar/SWE573-Cosar
-https://drive.google.com/file/d/1dwl1YAWt8r4m1o-6fEDigJkdCs1twJA0/view?usp=drivesdk
-
-Elif:
-
 https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys
-https://www.youtube.com/watch?v=rByZi47f0RE
-
-Atakan:
-
 https://github.com/atakanozguner/swe573-Ozguner
-
-Onur:
-
 https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
-
-
 
 ## Task allocation 
 - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
