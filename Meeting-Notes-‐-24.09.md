@@ -1,10 +1,11 @@
 Meeting Agenda:
-- To choose a starting Repo (Mehmet)
+- To choose a starting Repo and set up a project (Mehmet)
+- To create a Readme page with a definition  (Mehmet)
+- To create a tech stack and initial documentation (Mehmet)
 - To choose a fixed meeting time (2 per week)
 - Task allocation
 - Responsibility distribution
 - Enter and exit criteria of columns in the task board (Elif)
-- To create a Readme page with a structure (Mehmet)
 - To add Milestones (Additional to the Professor's milestones) (Rashid)
 - To set up the Project Management (Sprints, sprint duration) (Mehmet)
 - To create a Wiki page for Requirements (Irem and Elif)
@@ -12,8 +13,12 @@ Meeting Agenda:
 - To create a branching strategy (Atakan)
 - Pull Request rules (Atakan)
 - Commit message rules (Atakan)
-- Issue Templates (Onur ve Atakan)
-- To create a Wiki page for Research (Rashid)
+- Issue Templates (Onur ve Burak)
+- To create a Wiki page for Research (Burak)
+- To start with the Deployment Infrastructure (Onur)
+- To check if everyone did their tasks (Rashid)
+
+
 
 
 ## To choose a starting Repo:
