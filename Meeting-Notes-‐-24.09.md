@@ -1,20 +1,19 @@
 Meeting Agenda:
-- To choose a starting Repo
+[x] - To choose a starting Repo (Mehmet)
 - To choose a fixed meeting time (2 per week)
 - Task allocation
 - Responsibility distribution
-- Enter and exit criteria of columns in the task board
-- To create a Readme page with a structure
-- To add Milestones (Additional to the Professor's milestones)
-- To set up the Project Management (Sprints, sprint duration)
-- To create a Wiki page for Requirements
-- To create a Wiki page with management decisions (issue templates, names, etc.)
-- To create Labels (Elif) and a Wiki page for explanation
-- To create a branching strategy (Elif)
-- Pull Request rules
-- Commit message rules
-- Issue Templates
-- To create a Wiki page for Research
+- Enter and exit criteria of columns in the task board (Elif)
+- To create a Readme page with a structure (Mehmet)
+- To add Milestones (Additional to the Professor's milestones) (Rashid)
+- To set up the Project Management (Sprints, sprint duration) (Mehmet)
+- To create a Wiki page for Requirements (Irem and Elif)
+- To create Labels and a Wiki page for explanation (Irem)
+- To create a branching strategy (Atakan)
+- Pull Request rules (Atakan)
+- Commit message rules (Atakan)
+- Issue Templates (Onur ve Atakan)
+- To create a Wiki page for Research (Rashid)
 
 
 ## To choose a starting Repo:
@@ -29,8 +28,14 @@ https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys
 https://github.com/atakanozguner/swe573-Ozguner
 https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
 
+## To choose a fixed meeting time (2 per week)
+Tuesday - 10pm Online
+Saturday - 12pm Online
+Monday 9pm - Optional
+
+
 ## Task allocation 
 - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
-
+Decided to start with the Deployment, Onur is responsible.
 
 
