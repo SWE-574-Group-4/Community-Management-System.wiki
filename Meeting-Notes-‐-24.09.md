@@ -3,6 +3,7 @@ Meeting Agenda:
 - To choose a fixed meeting time (2 per week)
 - Task allocation - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
 - Readme page structure
+- To add Milestones (Additional to Professor's milestones)
 
 
 
