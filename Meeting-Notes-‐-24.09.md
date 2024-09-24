@@ -2,6 +2,8 @@ Meeting Agenda:
 - To choose a starting Repo
 - To choose a fixed meeting time (2 per week)
 - Task allocation
+- Responsibility distribution
+- Enter and exit criteria of columns in the task board
 - To create a Readme page with a structure
 - To add Milestones (Additional to the Professor's milestones)
 - To set up the Project Management (Sprints, sprint duration)
@@ -48,4 +50,6 @@ https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
 
 ## Task allocation 
 - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
+
+
 
