@@ -1,1 +1,1 @@
-Welcome to the Community-Management-System wiki!!
+Welcome to the Community-Management-System wiki!
