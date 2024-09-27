@@ -35,5 +35,5 @@ This is where test or review activity is waiting.
 # Done
 This column has completed issues.
 ## Entry Criteria
-* Test result is passed.
+* Test results are passed.
 
