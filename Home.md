@@ -17,9 +17,9 @@ https://github.com/mehmeteyupoglu/Swe573-eyupoglu
 ## Meeting Times
 We have two scheduled meetings for a week.
 
-Tuesday - 10pm Online <br>
-Saturday - 12pm Online <br>
-Monday 9pm - Optional <br>
+**Tuesday:** &nbsp;&nbsp;10pm - &nbsp;Online&nbsp;&nbsp; **MUST** <br>
+**Saturday:** &nbsp;12pm - &nbsp;Online&nbsp;&nbsp; **MUST** <br>
+**Monday:** &nbsp;&nbsp;&nbsp;9pm &nbsp;- &nbsp;&nbsp;F2F&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **OPTIONAL** <br>
 
 ## Task Allocation
 
