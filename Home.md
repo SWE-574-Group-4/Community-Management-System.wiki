@@ -5,7 +5,7 @@ This is a web and mobile application that allows users to create, join, and expl
 
 ## Other Repositories
 ### Based Repository 
-https://drive.google.com/file/d/1Ihd55_44WoepgITYs37YKkVHVMS1jBuJ/view?usp=drivesdk https://github.com/mehmeteyupoglu/Swe573-eyupoglu
+https://github.com/mehmeteyupoglu/Swe573-eyupoglu
 
 ### Reference Repositories
 * https://github.com/irem-kurt/Swe573-SeherIremKurt 
