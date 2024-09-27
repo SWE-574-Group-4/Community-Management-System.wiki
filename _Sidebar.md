@@ -10,5 +10,5 @@
 [Software Requirements Specifications](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Software-Requirements-Specification) <br>
 
 ## Designs
-[Mock Ups]() <br>
+[Mock Ups](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Mock-Ups) <br>
 [Designs]() <br>
