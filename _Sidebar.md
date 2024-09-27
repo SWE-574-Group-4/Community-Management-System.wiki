@@ -6,7 +6,7 @@
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
 
 # Requirements
-[Requirements Elicitation Questions]() <br>
+[Requirements Elicitation Questions](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Requirements-Elicitation-Questions) <br>
 [Software Requirements Specifications]() <br>
 
 ## Designs
