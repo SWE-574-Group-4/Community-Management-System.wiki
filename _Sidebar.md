@@ -1,0 +1,3 @@
+Meeting Notes
+[Meeting-Notes-23.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.09)
+[Meeting Notes-24.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-24.09)
