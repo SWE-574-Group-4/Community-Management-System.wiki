@@ -192,35 +192,36 @@
 #### Detailed Requirements of Community Management (ComM)
 - **ComM.1.** When the community creators are on the community page, they shall click on the edit community button to navigate to the edit roles page.
 - **ComM.2.** When the community creators are on the edit community page, they shall select another user from the delegate creator dropdown and click on the delegate button to delegate the creator role to another user in that community. 
-- **ComM.3.** When the community creators are on the edit roles, they shall select another user from the assign moderator dropdown and click on the assign button to assign a new moderator.
-- **ComM.4.** While the community creators are on the edit roles page, they shall see the list of the current moderators.
+- **ComM.3.** When the community creators are on the edit roles, they shall select another user and click on the assign button to assign a new moderator.
+- **ComM.4.** While the community creators are on the edit community page, they shall see the list of the current moderator(s).
 - **ComM.5.** While the community creators are on the community page, they shall mark a post as inappropriate by clicking on the report button.
 - **ComM.6.** While the community creators are on the community page, they shall mark a post comment as inappropriate by clicking on the report button.
 - **ComM.7.** While the moderators are on the community page, they shall mark a post as inappropriate by clicking on the report button.
 - **ComM.8.** While the moderators are on the community page, they shall mark a post comment as inappropriate by clicking on the report button.
 - **ComM.9.** While community creators are on the community page when click on the reported content button, the system shall navigate to the reported content page and they shall see all the reported posts and comments.
-- **ComM.10.** While community creators are on the reported content page, they shall delete reported content by clicking on the delete button on the contents.
+
  
 ### 8. Following People:
 
 **Description:** Users should be able to follow other users on the platform. <br>
 #### High-Level Requirements
 **8.1. Requirement:** The user shall follow other users. <br>
-**8.2. Requirement:** The user shall see the activities of other followed users. <br>
+
 #### Detailed Requirements of Following People (FP)
 - ** FP.1.** The user shall click on the username in a community post to navigate to a user profile.
 - ** FP.1.** The user shall click on the username in a post comment to navigate to a user profile.
 - ** FP.1.** The user shall click on the username in a search result to navigate to a user profile.
 - ** FP.1.** When users are on another user's profile page they shall click on the follow button to follow those users.
 
-### 9. Enrollment in Communities:
+### 9. Enrollment and Leaving Communities:
 
-**Description:** Users must be able to enroll in public communities.<br>
+**Description:** Users must be able to enroll and leave public communities.<br>
 #### High-Level Requirements
 **9.1. Requirement:** A user shall enroll in a public community. <br>
 **9.2. Requirement:** A user shall see the custom rules of a community. <br>
 **9.3. Requirement:** A user shall see activities when he/she is enrolled in a community. <br>
 **9.4. Requirement:** A user shall quit a community. <br>
+**9.5. Requirement:** A user shall see activities when he/she visits a public community without enrolling. <br>
 #### Detailed Requirements of Enrollment in Communities (EC)
 - **EC.1.** When users are on the search results page they shall navigate to a community page as a visitor by clicking on a community name and they see the posts, comments to the posts, reactions to the posts, community members, and community rules in that community. 
 - **EC.2.** When users are on the community page, they shall see the community rules by clicking on the community rules button.
