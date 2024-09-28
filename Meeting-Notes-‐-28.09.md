@@ -1,22 +1,23 @@
 ## What is done:
 
-Mehmet - Created Repo and branches; Added documentation about the project; Added task comments; Connected GitHub to Discord;
-Elif - Wiki Requirements from the initial Git Repo
-Elif - Column Descriptions of the Task Board
-Irem - Wiki Requirements
-Reviewed Column Descriptions of the Task Board
+- Mehmet - Created Repo and branches; Added documentation about the project; Added task comments; Connected GitHub to Discord;
+- Elif - Wiki Requirements from the initial Git Repo
+- Elif - Column Descriptions of the Task Board
+- Irem - Wiki Requirements
+- Reviewed Column Descriptions of the Task Board
 Onur - started CI/CD with the issue planning
 Atakan - added task about PR/task etc
 Burak - developed 3 issue templates
 
 ## What to do:
 
-Add DB setup description to Readme file
-Everyone take a look to check the Requirements
-To work on task board and issue template and choose common
-Adjust Requirements according to Mehmet's Repo
-To Set up the CI/CD, Dockerization etc 
-To check the issue templates
+- Add DB setup description to Readme file
+- Everyone take a look to check the Requirements
+- To work on task board and issue template and choose common
+- Adjust Requirements according to Mehmet's Repo
+- To Set up the CI/CD, Dockerization etc 
+- To check the issue templates and add/remove what is needed
+
 
 
 ## Notes
