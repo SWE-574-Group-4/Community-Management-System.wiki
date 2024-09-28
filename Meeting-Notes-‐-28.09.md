@@ -5,9 +5,9 @@
 - Elif - Column Descriptions of the Task Board
 - Irem - Wiki Requirements
 - Reviewed Column Descriptions of the Task Board
-Onur - started CI/CD with the issue planning
-Atakan - added task about PR/task etc
-Burak - developed 3 issue templates
+- Onur - started CI/CD with the issue planning
+- Atakan - added task about PR/task etc
+- Burak - developed 3 issue templates
 
 ## What to do:
 
