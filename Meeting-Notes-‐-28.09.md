@@ -9,7 +9,7 @@ Onur - started CI/CD with the issue planning
 Atakan - added task about PR/task etc
 Burak - developed 3 issue templates
 
-What to do:## 
+## What to do:
 
 Add DB setup description to Readme file
 Everyone take a look to check the Requirements
@@ -19,6 +19,7 @@ To Set up the CI/CD, Dockerization etc
 To check the issue templates
 
 
+## Notes
 Check this part of Requirements:
 - **CC.4.** While there is a date-time input field the user shall enter a date-time input including year, month, day, hour, minute, second, and time zone.
 #### Detailed Requirements for Content Management (CM)
