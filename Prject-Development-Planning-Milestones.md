@@ -1,3 +1,3 @@
-## 21 October infrastructure
-## 25 November MVP
-## 16 December Final Submission
+## 21 October - Project Infrastructure Presentation
+## 25 November - MVP Submission
+## 16 December - Final Submission
