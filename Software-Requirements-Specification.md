@@ -78,6 +78,7 @@
 - **UR.9.** When a user on the sign-up page, if they provide a non-English character in the password the system shall display a warning message as "Invalid character."
 - **UR.10.** When a user is on the sign-up page, if they do not accept the KVKK rules by checking the accept KVKK rules checkbox the system shall display a warning message as "This email address is already registered."
 - **UR.11.** When a user signs up successfully, the system shall navigate to the login screen.
+- **UR.12.** When a user create an account, the user shall be able to delete the account.
 
 ### 2. User Login:
 
@@ -102,13 +103,14 @@
 **3.3. Requirement:** The user shall search for other users by their name. <br>
 **3.5. Requirement:** The user shall search for communities by their name. <br>
 **3.6. Requirement:** The user shall search for posts by advanced search methods in communities. <br>
+**3.7. Requirement:** The user shall see suggested communities. <br>
 #### Detailed Requirements of Main Page (MP)
 - **MP.1.** When the user is on the main page, they shall see posts of enrolled communities and followed users. 
 - **MP.2.** The user search for a keyword by typing the keyword on the search box, and clicking on the search button. 
 - **MP.3.** When the user searches for a keyword the system shall list all the posts and users (names) that have that keyword.  
 - **MP.4.** The user shall extend the advanced search sidebar by clicking on the advanced search button.
 - **MP.5.** While the users are on a community page they shall search for posts with specific template items by clicking on the advanced search button and selecting the template items that will be searched.
-- **MP.6.** While the users are on a community page they shall search for posts with specific template items and keywords by clicking on the advanced search button selecting the template items that will be searched and typing the keywords for items.
+- **MP.6.** While the users are on a community page, they shall search for posts with specific template items and keywords by clicking on the advanced search button, selecting the template items that is to be searched and typing the keywords for items.
 
 ### 4. Content Creation:
 
@@ -123,16 +125,15 @@
 **4.7. Requirement:** If a user clicks on the share button without filling all the mandatory fields the system shall display an error message. <br>
 #### Detailed Requirements for Content Creation (CC)
 - **CC.1.** While there is a text input field the user shall enter a text in lower case.
-- **CC.2.** While there is a text input field the user shall enter a text in upper case.,
-- **CC.3.** While there is a text input field the user shall enter a text with upper case.
-- **CC.4.** While there is a link input field the user shall enter a link input.
-- **CC.5.** While there is a date-time input field the user shall enter a date-time input including year, month, day, hour, minute, second, and time zone.
-- **CC.6.** While there is a video input field the user shall enter a video input by clicking on select video button and selecting video in MP4 format on the local computer.
-- **CC.7.** While there is an audio input field the user shall enter an audio input by clicking on the select audio button and selecting audio in MP4 format on the local computer.
-- **CC.8.** While there is an image input field the user shall enter an image input by clicking on the select image button and selecting the image in PNGi format on the local computer.
-- **CC.9.** When the user fills in all the mandatory fields and clicks on the create post button, the system shall create a post on that community.
-- **CC.10.** If the user does not fill in at least one mandatory field and clicks on the create post button, the system shall display an error message as "All mandatory fields must be filled."
-- **CC.11.** The system shall display mandatory fields with red *.
+- **CC.2.** While there is a text input field the user shall enter a text in upper case.
+- **CC.3.** While there is a link input field the user shall enter a link input.
+- **CC.4.** While there is a date-time input field the user shall enter a date-time input including year, month, day, hour, minute, second, and time zone.
+- **CC.5.** While there is a video input field the user shall enter a video input by clicking on select video button and selecting video in MP4 format on the local computer.
+- **CC.6.** While there is an audio input field the user shall enter an audio input by clicking on the select audio button and selecting audio in MP3 format on the local computer.
+- **CC.7.** While there is an image input field the user shall enter an image input by clicking on the select image button and selecting the image in PNG format on the local computer.
+- **CC.8.** When the user fills in all the mandatory fields and clicks on the create post button, the system shall create a post in that community.
+- **CC.9.** If the user does not fill in at least one mandatory field and clicks on the create post button, the system shall display an error message as "All mandatory fields must be filled."
+- **CC.10.** The system shall display mandatory fields with red *.
 
 ### 5. Content Management:
 
@@ -143,6 +144,7 @@
 **5.2. Requirement:** The user shall vote for content in a community when he/she enrolls in it. <br>
 **5.3. Requirement:** The user shall react to content with emojis in a community when he/she enrolls in it. <br>
 **5.3. Requirement:** The enrolled user shall comment on posts in that community. <br>
+**5.4. Requirement:** The enrolled user shall be able to post content. <br>
 #### Detailed Requirements for Content Management (CM)
 - **CM.1.** While the users are on the community page, shall see posts in that community in ascending order by their creation and update date.
 - **CM.2.** A user in a community shall click on the upvote button and increase the number of upvotes for that post.
@@ -156,9 +158,13 @@
 
 **Description:** Users should be able to create new communities with custom rules. <br>
 #### High-Level Requirements
-**6.1. Requirement:** A user shall create a community. <br>
+**6.1. Requirement:** A user shall create a community with the following information: community name, short description, community picture, rules, creation date <br>
 **6.2. Requirement:** A community creator shall create custom community rules. <br>
 **6.3. Requirement:** A community creator shall create post templates with mandatory and non-mandatory fields. <br>
+**6.4. Requirement:** The user shall be able to accept/decline invitations. <br>
+**6.5. Requirement:** The community must have either public or private. <br>
+**6.6. Requirement:** Private communities shall display title, description. <br>
+
 #### Detailed Requirements of Community Creation (ComC)
 - **ComC.1.** While the users are on the main page, they shall click on the create community button to create a community.
 - **ComC.2.** While the users are on the Create Community page, they shall select the community privacy as private or public by using the privacy switch.
@@ -173,7 +179,7 @@
 - **ComC.11.** While the users are on the Create Community page If they enter a text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out.
 - **ComC.12.** While the users are on the Create Community page, they shall click on the save button to save that template after they define at least one template and community rules.
 - **ComC.13.** While the users are on the Create Community page, when they click on the save button the system shall navigate to that community page.
-- **ComC.14.** While the users are on the Create Community page If they do not define at least one template and community rules., the save button shall remain unclickable and greyed out.
+- **ComC.14.** While the users are on the Create Community page If they do not define at least one template and community rules, the save button shall remain unclickable and greyed out.
 
 ### 7. Community Management:
 
@@ -181,10 +187,11 @@
 #### High-Level Requirements
 **7.1. Requirement:** The community creator shall delegate the creator role to another user. <br>
 **7.2. Requirement:** The community creator shall select moderators. <br>
-**7.3. Requirement:** The community creator and moderators shall report appropriate content. <br>
+**7.3. Requirement:** The community creator and moderators shall report inappropriate content. <br>
+**7.4. Requirement:** The community creator and moderators shall accept invitations. <br>
 #### Detailed Requirements of Community Management (ComM)
-- **ComM.1.** When the community creators are on the community page, they shall click on the edit roles button to navigate to the edit roles page.
-- **ComM.2.** When the community creators are on the edit roles, they shall select another user from the delegate creator dropdown and click on the delegate button to delegate the creator role to another user in that community. 
+- **ComM.1.** When the community creators are on the community page, they shall click on the edit community button to navigate to the edit roles page.
+- **ComM.2.** When the community creators are on the edit community page, they shall select another user from the delegate creator dropdown and click on the delegate button to delegate the creator role to another user in that community. 
 - **ComM.3.** When the community creators are on the edit roles, they shall select another user from the assign moderator dropdown and click on the assign button to assign a new moderator.
 - **ComM.4.** While the community creators are on the edit roles page, they shall see the list of the current moderators.
 - **ComM.5.** While the community creators are on the community page, they shall mark a post as inappropriate by clicking on the report button.
