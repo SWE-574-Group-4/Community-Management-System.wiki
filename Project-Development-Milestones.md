@@ -1,8 +1,4 @@
 ## [Week 2 - Initial Setup and Requirements Gathering](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/4)
-### Team Organization and Task Allocation
-### Familiarization with the Codebase
-### Project
-
 
 ## [Week 4 Submission - Project Infrastructure ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/1)
 
