@@ -4,7 +4,7 @@
 
 # Project Management
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
-[Project Development Milestones](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Prjoect-Development-Milestones) <br>
+[Project Development Milestones](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Project-Development-Milestones) <br>
 
 
 # Requirements
