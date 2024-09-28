@@ -16,3 +16,6 @@
 ## Designs
 [Mock Ups](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Mock-Ups) <br>
 [Designs](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Designs) <br>
+
+## Coding Guides
+[Git Workflows and Best Practices](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Git-Workflows-and-Best-Practices)
