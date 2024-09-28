@@ -10,4 +10,4 @@
 
 ## [Week 11 - Final Touches](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/7)
 
-## [Submission - Final (Week 12)](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/3)
+## [Week 12 Submission - Final ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/3)
