@@ -6,7 +6,7 @@
 # Project Management
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
 [Project Development Milestones](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Project-Development-Milestones) <br>
-
+[Git Workflows and Best Practices](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Git-Workflows-and-Best-Practices) <br>
 
 # Requirements
 [Requirements Elicitation Questions](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Requirements-Elicitation-Questions) <br>
