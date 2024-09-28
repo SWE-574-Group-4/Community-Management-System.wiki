@@ -2,7 +2,7 @@ This page defines the columns with their entry and exit criteria.
 
 # Backlog
 In this column, issues are defined with descriptions and task list.
-## Entry Criteria
+## Entry Criteria
 * Items are converted to issues
 * Header is defined
 * Description is defined with the task list.
@@ -10,7 +10,7 @@ In this column, issues are defined with descriptions and task list.
 
 # Ready
 In this column, all necessary issue fields are filled and iteration is determined.
-## Entry Criteria
+## Entry Criteria
 * All tasks are listed.
 * Priority is given.
 * Iteration is assigned.
@@ -30,7 +30,6 @@ This is where test or review activity is waiting.
 * Pull Request is created, reviewed, approved, and merged (if it has a development task). 
 * Development tests are performed and they all passed.
 * Unit test result is passed. 
-* Static analysis is performed and the target is hit. 
 
 # Done
 This column has completed issues.
