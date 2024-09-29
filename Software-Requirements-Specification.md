@@ -63,9 +63,10 @@
 
 **Description:** Users should be able to sign up for the system. <br>
 #### High-Level Requirements
-**1.1. Requirement:** The unregistered user shall sign up with a valid email address and password. <br>
+**1.1. Requirement:** The unregistered user shall be able to register to the system easily with the main credentials: username and password <br>
 **1.2. Requirement:** The new user shall see and accept KVKK rules. <br>
 **1.3. Requirement:** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
+**1.4. Requirement:** The new user shall be able to enter other optional information like age, gender, country, email, phone, short bio. <br>
 #### Detailed Requirements of User Registration (UR)
 - **UR.1.** When an unregistered user navigates to the application URL the system shall display the login page. 
 - **UR.2.** When an unsigned user navigates to the login page the page shall display the sign up button. 
@@ -84,11 +85,13 @@
 
 **Description:** Registered users must be able to log in to the system. <br>
 #### High-Level Requirements
-**2.1. Requirement:** The user shall log in with a valid email address and password. <br>
+**2.1. Requirement:** The user shall log in with a valid username and password. <br>
 **2.2. Requirement:** The user shall see an invalid credentials message if he/she attempts to log in with invalid credentials. <br>
+**2.3. Requirement:** The user shall logout once they want to shut down the system. <br>
+
 #### Detailed Requirements of User Login (UL)
 - **UL.1.** When a user is on the login page, they shall sign in by entering the username and password and clicking on the sign-in button.
-- **UL.2.** When a user is on the login page, if they provide an invalid email address the system shall display a warning message as "This email address is not registered."
+- **UL.2.** When a user is on the login page, if they provide an invalid username, the system shall display a warning message as "This email address is not registered."
 - **UL.3.** When a user is on the login page, if they provide an invalid password the system shall display a warning message as "This password is not correct."
 - **UL.4.** When a user is on the login page, if they do not provide an email address the system shall display a warning message as "The email address is missing."
 - **UL.5.** When a user is on the login page, if they do not provide a password the system shall display a warning message as "The password address is missing."
@@ -99,16 +102,18 @@
 **Description:** Registered users must be able to see the activities of communities and following users on the main page. <br>
 #### High-Level Requirements
 **3.1. Requirement:** The user shall see activities of all public communities. <br>
-**3.2. Requirement:** The user shall see the activities of the following users. <br>
-**3.3. Requirement:** The user shall search for other users by their name. <br>
-**3.5. Requirement:** The user shall search for communities by their name. <br>
-**3.6. Requirement:** The user shall search for posts by advanced search methods in communities. <br>
+**3.2. Requirement:** The user shall see the hot topics from communities. <br>
+**3.3. Requirement:** The user shall search for other users by their name by clicking search button. <br>
+**3.5. Requirement:** The user shall search for communities by their name by clicking search button. <br>
+**3.6. Requirement:** The user shall search for posts by advanced search by clicking search button. <br>
 **3.7. Requirement:** The user shall see suggested communities. <br>
+**3.8. Requirement:** The user shall do advanced search by templates, txt, geolocation, number, video, audio, file. <br>
+**3.9. Requirement:** The user shall see recent communities on the right side bar. <br>
 #### Detailed Requirements of Main Page (MP)
-- **MP.1.** When the user is on the main page, they shall see posts of enrolled communities and followed users. 
-- **MP.2.** The user search for a keyword by typing the keyword on the search box, and clicking on the search button. 
-- **MP.3.** When the user searches for a keyword the system shall list all the posts and users (names) that have that keyword.  
-- **MP.4.** The user shall extend the advanced search sidebar by clicking on the advanced search button.
+- **MP.1.** When the user is on the main page, they shall see hot topics of communities, recent communities, home, create community, post, communities and search button. 
+- **MP.2.** When the user is on the search page, the user searches for a keyword by typing the keyword on the search box, and clicking on the search button. 
+- **MP.3.** When the user is on the search page and the user searches for a keyword, the system shall list all the posts and users (names) that have that keyword.  
+- **MP.4.** When the user is on the search page, the user shall extend the advanced search sidebar by clicking on the advanced search button.
 - **MP.5.** While the users are on a community page they shall search for posts with specific template items by clicking on the advanced search button and selecting the template items that will be searched.
 - **MP.6.** While the users are on a community page, they shall search for posts with specific template items and keywords by clicking on the advanced search button, selecting the template items that is to be searched and typing the keywords for items.
 
@@ -133,7 +138,7 @@
 - **CC.7.** While there is an image input field the user shall enter an image input by clicking on the select image button and selecting the image in PNG format on the local computer.
 - **CC.8.** When the user fills in all the mandatory fields and clicks on the create post button, the system shall create a post in that community.
 - **CC.9.** If the user does not fill in at least one mandatory field and clicks on the create post button, the system shall display an error message as "All mandatory fields must be filled."
-- **CC.10.** The system shall display mandatory fields with red *.
+- **CC.10.** The system shall display mandatory fields with red.
 
 ### 5. Content Management:
 
@@ -189,8 +194,10 @@
 **7.2. Requirement:** The community creator shall select moderators. <br>
 **7.3. Requirement:** The community creator and moderators shall report inappropriate content. <br>
 **7.4. Requirement:** The community creator and moderators shall accept invitations. <br>
+**7.5. Requirement:** The community creator and moderators shall invite other users. <br>
+
 #### Detailed Requirements of Community Management (ComM)
-- **ComM.1.** When the community creators are on the community page, they shall click on the edit community button to navigate to the edit roles page.
+- **ComM.1.** When the community creators are on the community page, they shall click on the edit button to navigate to the edit roles page.
 - **ComM.2.** When the community creators are on the edit community page, they shall select another user from the delegate creator dropdown and click on the delegate button to delegate the creator role to another user in that community. 
 - **ComM.3.** When the community creators are on the edit roles, they shall select another user and click on the assign button to assign a new moderator.
 - **ComM.4.** While the community creators are on the edit community page, they shall see the list of the current moderator(s).
@@ -262,20 +269,27 @@
 
 **Description:** The users can create public profile pages.<br>
 #### High-Level Requirements
-**12.1. Requirement:** The user shall create a profile by providing a bio, photo, and title.<br>
+**12.1. Requirement:** The user shall create a profile by providing a bio, photo, birthdate, location and title.<br>
 **12.2. Requirement:** The user shall edit a profile. <br>
+**12.3. Requirement:** The user shall list the communities that is being enrolled <br>
+**12.4. Requirement:** The user shall list the invitations of communities that s/he is a moderator/creator. <br>
 
 #### Detailed Requirements of User Profiles (UP)
-- **UP.1.** When users are on the main page, they shall navigate to the profile page by clicking on their user name on the right top.
-- **UP.2.** When users are on the profile page, they shall define a short bio by using English letters and numbers.
-- **UP.3.** When users are on the profile page, and define a bio, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the bio field is highlighted with red.
-- **UP.2.** When users are on the profile page, they shall define a title by using English letters and numbers.
-- **UP.3.** When users are on the profile page, and define a title, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the title field is highlighted with red.
-- **UP.4.** When users are on the profile page, they shall upload a profile picture in PNG format from the local computer by clicking on the upload button and selecting an image. 
-- **UP.5.** When users are on the profile page, they shall update their profile by changing their bio, title, and profile pictures and clicking on the save button.
-- **UP.6.** When users are on the profile page, they shall save their profile by clicking on the save button.
-- **UP.6.** When users click on the save button on the profile page, the profile is saved message is displayed.
-
+- **UP.1.** When users are on the main page, they shall navigate to the profile page by clicking on the right top button.
+- **UP.2.** When users are on the profile page, they shall click account button to define a short bio by using English letters and numbers.
+- **UP.3.** When users are on the account page, and define a bio, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the bio field is highlighted with red.
+- **UP.2.** When users are on the account page, they shall state the county they are part of.
+- **UP.3.** When users are on the account page, they shall enter birth date information.
+- **UP.4.** When users are on the account page, they shall upload a profile picture in PNG format from the local computer by clicking on the upload button and selecting an image. 
+- **UP.5.** When users are on the account page, they shall update their profile by changing their bio, title, and profile pictures and clicking on the save button.
+- **UP.6.** When users are on the account page, they shall save their profile by clicking on the save button.
+- **UP.7.** When users are on the invitation page, they shall list the user invitations to the communities that they manage.
+- **UP.8.** When users are on the My Communities page, they shall list the communities that they are enrolled or manage.
+- **UP.9.** When users are on the My Communities page, they shall leave the communities that they are enrolled.
+- **UP.10.** When users are on the My Communities page, they shall visit the communities that they are enrolled or manage.
+- **UP.11.** When users are on the My Communities page, they shall see the last activities of the communities that they are enrolled or manage.
+- **UP.12.** When users are on the My Communities page, they shall see the number posts of of the communities that they are enrolled or manage.
+- **UP.13.** When users are on the My Communities page, they shall see the number members of of the communities that they are enrolled or manage.
 
 ## Attributes
 * The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
