@@ -242,14 +242,9 @@
 **10.3. Requirement:** A user shall receive an invitation when he/she is invited into a private community. <br>
 **10.4. Requirement:** A user shall have access to the private community when he/she accepts the private community invitation. <br>
 **10.5. Requirement:** A user shall reject a private community invitation. <br>
-**10.6. Requirement:** A private community shall be visible to only participated or invited users. <br>
 #### Detailed Requirements of Private Communities (PC)
-- **PC.1.** While creators are on the private community page they shall select users to send invitations by clicking on the invite dropdown and typing at least 3 letters of a username. The dropdown field lists all possible users. 
-- **PC.2.** When creators are on the private community page click on the invite dropdown and type at least 3 letters of a username the dropdown field shall list all possible users. 
-- **PC.3.** When creators are on the private community page click on the invite dropdown and type at least 3 letters of a username and the dropdown field lists all possible users, they shall send an invitation to a user by selecting their name and clicking on the send invitation button.
-- **PC.4.** When a user receives a private community invitation, the message button on the page header shall be highlighted with red. 
-- **PC.5.** When users receive a private community invitation and click on the message button they shall accept the invitation by clicking on the accept button. 
-- **PC.6.** When users receive a private community invitation and click on the message button they shall reject the invitation by clicking on the reject button. 
+- **PC.1.** While creators are on the private community page they shall type usernames to invite users to the private communities. 
+- **PC.2.** When creators are on the invitations button in private community page they shall accept the users to the private communities. 
 
 ### 11. Suggestions:
 
