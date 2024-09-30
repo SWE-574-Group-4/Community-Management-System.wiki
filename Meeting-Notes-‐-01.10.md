@@ -1,0 +1,10 @@
+What needs to be done before the meeting:
+1. Run the existing project locally
+2. Write down the main features that are implemented
+3. Write down the features that need to be added or fixed
+
+Meeting Agenda:
+1. To understand what is done
+2. To understand what needs to be done
+3. To share and assign who will be responsible for writing the requirements
+4. To share and assign who will be responsible for the Design Mockups (Note: the kind of information is important, not the look)
