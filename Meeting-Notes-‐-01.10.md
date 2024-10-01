@@ -14,13 +14,64 @@ Meeting Agenda:
 6. Discussion about badges
 7. Planning for activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used.
 8. Discuss the questionnaire for the initial recommendations for new users
-9. Discuss about assigning topic to each community for recommendations and filtering by categories
+9. Discuss assigning topics to each community for recommendations and filtering by categories
 
 
 ## Discussion Notes:
 
-Example of requirement labelling:
+### Example of requirement labelling:
 
 UP.6. [Mobile] [Desktop] [573]  When users click on the save button on the profile page, the profile is saved message is displayed.
 
 UP.6. [Mobile] [574]  When users click on the save button on the profile page, the profile is saved message is displayed.
+
+
+## To understand what is done (Everyone should check the requirements)
+- Signup and login working 100%
+- Community creation
+- List of users
+- Template creation
+- Profile page
+- Search mechanism
+- Private community and invitations
+- Assigning user roles?
+- Home page with the hottest posts and communities
+- Add comments
+- Upvote/downvote
+
+
+##  To understand what needs to be done
+- Uploading the avatar (Atakan)
+- KVKK acceptance (Burak)
+- General navigation issues (Rashid)
+- Template creation while creating a community issue (Onur)
+- Advanced search completed (Elif)
+- Home page recommendations  (Mehmet)
+- Home page feed (Mehmet)
+- Home page features  (Mehmet)
+- Email notifications?
+- Abuse reporting (Irem)
+- Badges (Burak)
+- Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
+- Questionnaire for the initial recommendations for new users (Rashid)
+- Assigning topics to each community for recommendations and filtering by categories (Elif)
+
+
+## To do until Saturday:
+1. To Add the Requirements and Mockups:
+- Uploading the avatar (Atakan)
+- KVKK acceptance (Burak)
+- General navigation issues (Rashid)
+- Template creation while creating a community issue (Onur)
+- Advanced search completed (Elif)
+- Home page recommendations  (Mehmet)
+- Home page feed (Mehmet)
+- Home page features  (Mehmet)
+- Email notifications?
+- Abuse reporting (Irem)
+- Badges (Burak)
+- Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
+- Questionnaire for the initial recommendations for new users (Rashid)
+- Assigning topics to each community for recommendations and filtering by categories (Elif)
+
+2. To check all of the requirements and comment on them
