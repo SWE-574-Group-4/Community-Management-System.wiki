@@ -286,6 +286,30 @@
 - **UP.12.** When users are on the My Communities page, they shall see the number posts of of the communities that they are enrolled or manage.
 - **UP.13.** When users are on the My Communities page, they shall see the number members of of the communities that they are enrolled or manage.
 
+### 13. Recommendations:
+
+**Description:** User gets community, post, and user recommendations so he/she can check new posts, users, and, communities.<br>
+
+#### High-Level Requirements
+
+#### Detailed Requirements of Recommendations (R)
+
+### 14. Badges:
+
+**Description:** User earns badges based on their activities on the system.<br>
+
+#### High-Level Requirements
+
+#### Detailed Requirements of Recommendations (R)
+
+### 15. Activity Summary:
+
+**Description:** An activity summary is created for users not logged in to the system for a while.<br>
+
+#### High-Level Requirements
+
+#### Detailed Requirements of Recommendations (R)
+
 ## Attributes
 * The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
 * Content within private communities must only be accessible to community members, ensuring strict privacy measures.
