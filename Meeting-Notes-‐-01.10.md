@@ -8,3 +8,6 @@ Meeting Agenda:
 2. To understand what needs to be done
 3. To share and assign who will be responsible for writing the requirements
 4. To share and assign who will be responsible for the Design Mockups (Note: the kind of information is important, not the look)
+5. Strategy for recommendation mechanism
+6. Discussion about badges
+7. Planning for activity summary
