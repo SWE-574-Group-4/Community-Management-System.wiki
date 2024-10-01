@@ -55,6 +55,7 @@ UP.6. [Mobile] [574]  When users click on the save button on the profile page, t
 - Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
 - Questionnaire for the initial recommendations for new users (Rashid)
 - Assigning topics to each community for recommendations and filtering by categories (Elif)
+- Interaction between users (follow user/see profile) (Onur)
 
 
 ## To do until Saturday:
