@@ -1,3 +1,5 @@
+Participants: Whole team joined 
+
 What needs to be done before the meeting:
 1. Run the existing project locally
 2. Write down the main features that are implemented
@@ -11,4 +13,5 @@ Meeting Agenda:
 5. Strategy for recommendation mechanism
 6. Discussion about badges
 7. Planning for activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used.
-8. Discuss about questionary for the initial recommendations for new users
+8. Discuss about questionnaire for the initial recommendations for new users
+9. Discuss about assigning topic to each community for recommendations and filtering by categories
