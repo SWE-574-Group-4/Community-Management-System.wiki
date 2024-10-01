@@ -13,5 +13,14 @@ Meeting Agenda:
 5. Strategy for recommendation mechanism
 6. Discussion about badges
 7. Planning for activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used.
-8. Discuss about questionnaire for the initial recommendations for new users
+8. Discuss the questionnaire for the initial recommendations for new users
 9. Discuss about assigning topic to each community for recommendations and filtering by categories
+
+
+## Discussion Notes:
+
+Example of requirement labelling:
+
+UP.6. [Mobile] [Desktop] [573]  When users click on the save button on the profile page, the profile is saved message is displayed.
+
+UP.6. [Mobile] [574]  When users click on the save button on the profile page, the profile is saved message is displayed.
