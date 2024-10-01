@@ -11,3 +11,4 @@ Meeting Agenda:
 5. Strategy for recommendation mechanism
 6. Discussion about badges
 7. Planning for activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used.
+8. Discuss about questionary for the initial recommendations for new users
