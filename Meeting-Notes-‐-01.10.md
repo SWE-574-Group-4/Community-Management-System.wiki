@@ -1,4 +1,12 @@
-Participants: Whole team joined 
+### Meeting Participants:
+1. Atakan
+2. Burak 
+3. Elif
+4. Irem
+5. Mehmet
+6. Onur
+7. Rashid
+
 
 What needs to be done before the meeting:
 1. Run the existing project locally
