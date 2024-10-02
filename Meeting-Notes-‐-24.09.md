@@ -12,21 +12,7 @@ Meeting Agenda:
 - To create a Readme page with a definition  (Mehmet)
 - To create a tech stack and initial documentation (Mehmet)
 - To choose a fixed meeting time (2 per week)
-- Task allocation
-- Responsibility distribution
-- Enter and exit criteria of columns in the task board (Elif)
-- To add Milestones (Additional to the Professor's milestones) (Rashid)
-- To set up the Project Management (Sprints, sprint duration) (Mehmet)
-- To create a Wiki page for Requirements (Irem and Elif)
-- To create Labels and a Wiki page for explanation (Irem)
-- To create a branching strategy (Atakan)
-- Pull Request rules (Atakan)
-- Commit message rules (Atakan)
-- Issue Templates (Onur ve Burak)
-- To create a Wiki page for Research (Burak)
-- To start with the Deployment Infrastructure (Onur)
-- To check if everyone did their tasks (Rashid)
-
+- Task allocation and Responsibility distribution
 
 
 
@@ -48,8 +34,22 @@ Saturday - 12pm Online
 Monday 9pm - Optional
 
 
-## Task allocation 
+### Responsibility distribution
 - https://docs.google.com/spreadsheets/d/13YpF7SUIipM4nhPVqHfoqpNAThGFCo9VViAWera8qXs/edit?gid=0#gid=0
-Decided to start with the Deployment, Onur is responsible.
+
+### Task allocation 
+- Enter and exit criteria of columns in the task board (Elif)
+- To add Milestones (Additional to the Professor's milestones) (Rashid)
+- To set up the Project Management (Sprints, sprint duration) (Mehmet)
+- To create a Wiki page for Requirements (Irem and Elif)
+- To create Labels and a Wiki page for explanation (Irem)
+- To create a branching strategy (Atakan)
+- Pull Request rules (Atakan)
+- Commit message rules (Atakan)
+- Issue Templates (Onur ve Burak)
+- To create a Wiki page for Research (Burak)
+- To start with the Deployment Infrastructure (Onur)
+- To check if everyone did their tasks (Rashid)
+
 
 
