@@ -1,3 +1,12 @@
+### Meeting Participants:
+1. Atakan
+2. Burak 
+3. Elif
+4. Irem
+5. Mehmet
+6. Onur
+7. Rashid
+
 Meeting Agenda:
 - To choose a starting Repo and set up a project (Mehmet)
 - To create a Readme page with a definition  (Mehmet)
