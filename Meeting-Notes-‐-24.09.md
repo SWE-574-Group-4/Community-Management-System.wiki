@@ -7,17 +7,16 @@
 6. Onur
 7. Rashid
 
-Meeting Agenda:
-- To choose a starting Repo and set up a project (Mehmet)
-- To create a Readme page with a definition  (Mehmet)
-- To create a tech stack and initial documentation (Mehmet)
-- To choose a fixed meeting time (2 per week)
-- Task allocation and Responsibility distribution
+### Meeting Agenda:
+1. To choose a starting Repo and set up a project (Mehmet)
+2. To create a Readme page with a definition  (Mehmet)
+3. To create a tech stack and initial documentation (Mehmet)
+4. To choose a fixed meeting time (2 per week)
+5. Task allocation and Responsibility distribution
 
 
 
-## To choose a starting Repo:
-Chosen Starting Repo:
+### Starting Repo:
 https://drive.google.com/file/d/1Ihd55_44WoepgITYs37YKkVHVMS1jBuJ/view?usp=drivesdk
 https://github.com/mehmeteyupoglu/Swe573-eyupoglu
 
@@ -28,7 +27,7 @@ https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys
 https://github.com/atakanozguner/swe573-Ozguner
 https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
 
-## To choose a fixed meeting time (2 per week)
+### To choose a fixed meeting time (2 per week)
 Tuesday - 10pm Online
 Saturday - 12pm Online
 Monday 9pm - Optional
