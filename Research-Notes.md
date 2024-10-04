@@ -4,13 +4,13 @@ In order to keep this page organized, please consider the following template for
 
 ### **Research Notes Template**
 **Date**
-Enter the date of the research note (e.g., October 5, 2024).
+Enter the date of the research note.
 
 **Researcher**
 Enter your name.
 
 **Topic**
-Describe the main focus or topic of the research (e.g., “Existing Systems Analysis,” “User Needs in Community Platforms”).
+Describe the main focus or topic of the research.
 
 **Objective**
 What was the purpose of this research?
