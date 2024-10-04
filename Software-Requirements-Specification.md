@@ -16,10 +16,15 @@
 **Profile:** Users can create a page for represents their information. <br>
 **Standard Search:** Keyword-based search among communities or users. <br>
 **Advanced Search:** Based on the template search. For example, to search posts in a specific community that has an image field. <br>
-**Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <br>
+**Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <be>
+
+### Requirements Structure
+Example of requirement labelling:
+UP.6. [Mobile] [Desktop] [573] When users click on the save button on the profile page, the profile is saved message is displayed.
+
+UP.6. [Mobile] [574] When users click on the save button on the profile page, the profile is saved message is displayed.
 
 ### Document Overview
-
 * The General Descriptions section describes the system-to-be's general perspective with its functions and system constraints. Assumptions while designing requirements and system dependencies are defined here. 
 * The Functional Requirements section contains design-relevant requirements based on system features.
 * The attributes section defines the quality requirements.
