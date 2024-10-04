@@ -7,6 +7,13 @@
 6. Onur
 7. Rashid
 
+### Meeting Agenda:
+1. Recap our goals
+2. Check what was done
+3. Write down what was not completed
+4. Identify the difficulties/problems that occurred
+5. Assign tasks for the next week
+
 ### Recap of our previous Goals
 **A. To Add the Requirements and Mockups:**
 1. Uploading the avatar (Atakan)
