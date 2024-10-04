@@ -18,11 +18,15 @@
 **Advanced Search:** Based on the template search. For example, to search posts in a specific community that has an image field. <br>
 **Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <be>
 
-### Requirements Structure
-Example of requirement labelling:
-UP.6. [Mobile] [Desktop] [573] When users click on the save button on the profile page, the profile is saved message is displayed.
+### Labels
+[Mobile] - The requirement is for the Mobile version of the application <br>
+[Desktop] - The requirement is for the Desktop version of the application <br>
+[573] - Requirement inherited from the SWE 573 Course <br>
+[574] - Requirement newly specified in SWE 574 Course <br>
 
-UP.6. [Mobile] [574] When users click on the save button on the profile page, the profile is saved message is displayed.
+**An example of requirement labelling:** <br>
+UP.6. [Mobile] [Desktop] [573] When users click on the save button on the profile page, the profile is saved message is displayed. <br>
+
 
 ### Document Overview
 * The General Descriptions section describes the system-to-be's general perspective with its functions and system constraints. Assumptions while designing requirements and system dependencies are defined here. 
