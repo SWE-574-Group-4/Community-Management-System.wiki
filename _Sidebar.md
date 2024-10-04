@@ -1,5 +1,5 @@
 # Meeting Notes
-[Weekly Meeting Structure](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Weekly-Meeting-Structure) <br>
+[Weekly Meeting Template](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Weekly-Meeting-Template) <br>
 [Meeting-Notes-23.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.09) <br>
 [Meeting Notes-24.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-24.09) <br>
 [Meeting Notes-28.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-28.09) <br>
