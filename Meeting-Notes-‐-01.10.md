@@ -48,7 +48,7 @@ UP.6. [Mobile] [574]  When users click on the save button on the profile page, t
 - Upvote/downvote
 
 
-##  To understand what needs to be done
+##  List of features that need to be done/fixed
 - Uploading the avatar (Atakan)
 - KVKK acceptance (Burak)
 - General navigation issues (Rashid)
@@ -67,20 +67,20 @@ UP.6. [Mobile] [574]  When users click on the save button on the profile page, t
 
 
 ## To do until Saturday:
-1. To Add the Requirements and Mockups:
-- Uploading the avatar (Atakan)
-- KVKK acceptance (Burak)
-- General navigation issues (Rashid)
-- Template creation while creating a community issue (Onur)
-- Advanced search completed (Elif)
-- Home page recommendations  (Mehmet)
-- Home page feed (Mehmet)
-- Home page features  (Mehmet)
-- Email notifications?
-- Abuse reporting (Irem)
-- Badges (Burak)
-- Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
-- Questionnaire for the initial recommendations for new users (Rashid)
-- Assigning topics to each community for recommendations and filtering by categories (Elif)
+### A. To Add the Requirements and Mockups:
+1. - Uploading the avatar (Atakan)
+1. - KVKK acceptance (Burak)
+1. - General navigation issues (Rashid)
+1. - Template creation while creating a community issue (Onur)
+1. - Advanced search completed (Elif)
+1. - Home page recommendations  (Mehmet)
+1. - Home page feed (Mehmet)
+1. - Home page features  (Mehmet)
+1. - Email notifications?
+1. - Abuse reporting (Irem)
+1. - Badges (Burak)
+1. - Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
+1. - Questionnaire for the initial recommendations for new users (Rashid)
+1. - Assigning topics to each community for recommendations and filtering by categories (Elif)
 
-2. To check all of the requirements and comment on them
+### B. To check all of the existing requirements and comment on them
