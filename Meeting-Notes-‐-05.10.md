@@ -7,10 +7,11 @@
 ### Meeting Agenda:
 1. Recap our goals
 2. Check what was done
-3. Badges: Discussion is needed to decide what badges to include and overall badge features.
 3. Write down what was not completed
 4. Identify the difficulties/problems that occurred
 5. Assign tasks for the next week
+3. Badges: Discussion is needed to decide what badges to include and overall badge features.
+
 
 ### Recap of our previous Goals
 **A. To Add the Requirements and Mockups:**
@@ -22,7 +23,6 @@
 1. Home page recommendations  (Mehmet)
 1. Home page feed (Mehmet)
 1. Home page features  (Mehmet)
-1. Email notifications?
 1. Abuse reporting (Irem)
 1. Badges (Burak)
 1. Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
@@ -41,22 +41,27 @@
 
 ### What is left from the tasks
 1. Specify the badges
-2. ...
-3. ...
+1. Template creation while creating a community issue (Onur)
+1. Home page recommendations  (Mehmet)
+1. Home page feed (Mehmet)
+1. Home page features  (Mehmet)
+1. Advanced search (Elif)
+1. Activity summary. [W3C Activity Stream](https://www.w3.org/TR/activitystreams-core/) can be used. (Elif)
+1. Assigning topics to each community for recommendations and filtering by categories (Elif)
 
 ### What were the issues/problems
 1. Abuse reporting - they should be attached to each post/comment.
 2. Badges - which ones should we implement
 3. Badges - community based badges will be hard to implement
-4. 
+4. We need to cleanup the mockups page
 
 ### Next Week's Focus
+1. Finish the tasks that are left to do
+1. Clean up the mockup wiki page (remove unnecessary ones)
 1. Create a Google Docs for SRS doc
-1. Copy mockups from Mehmets Wiki
 1. Create issues for each of your tasks
 1. Checking and understanding the code
 2. Finding all bugs and creating issues
 2. Prioritizing the features to be developed
-3. Assign pairs to work on the features and start development
-4. Each community should have a category - check the RDF format (Professors recommendation)
+4. Update community requirements: Each community should have a category - check the RDF format (Professors recommendation)
 5. Specify the badges
