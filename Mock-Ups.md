@@ -27,6 +27,10 @@ A section that shows user's interests and allows to add/remove some of them <br>
 ### Standard Search
 ### Advanced Search
 
+A section that user search for post based on the template item types and content <br>
+![image](https://github.com/user-attachments/assets/1167b79e-3f73-48f5-84e3-b18c8b627811)
+
+
 
 
 
