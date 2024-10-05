@@ -334,8 +334,8 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. 
 **16.2. [Mobile,Web] [574]Requirement:** with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
 
-#### Detailed Requirements of Recommendations (R)
-- **AP.1.[Mobile,Web] [574] ** When a member in the community feed, s/he shall be able to report an abuse by clicking "Report Abuse" button.
+#### Detailed Requirements of Abuse Report(AP)
+- **AP.1.[Mobile,Web] [574]** When a member in the community feed, s/he shall be able to report an abuse by clicking "Report Abuse" button.
 - **AP.2.[Mobile,Web] [574]** When a member in the abuse report page, s/he shall report an abuse by entering text and screenshot of the abuse which are mandatory fields. 
 - **AP.3.[Mobile,Web] [574]** When a user has an admin role, s/he shall be able to list the complaints of an abuse by clicking "Abuse Reports" button.
 - **AP.4.[Mobile,Web] [574]** When an admin evaluate an abuse report is an actually abuse, s/he shall be able to remove the user.
