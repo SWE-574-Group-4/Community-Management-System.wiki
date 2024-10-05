@@ -7,12 +7,12 @@ Questionnaire for the initial recommendations for new users (Rashid)
 
 Navigation Requirements
 
-UR.1. [573] When an unregistered user navigates to the application URL the system shall display the login page. <br>
-UR.2. [573] When an unsigned user navigates to the login page the page shall display the sign up button.<br>
+UR.1. [573] When an **unsigned** user navigates to the application URL the system shall display the login page. <br>
+Do we need that? _UR.2. [573] When an unsigned user navigates to the login page the page shall display the sign up button._ <br>
 UR.3. [573] When a user clicks on the "Sign Up" button the system shall navigate to the sign-up page.<br>
-UR.11. [573] When a user signs up successfully, the system shall navigate to the login screen.<br>
-UL.6. When a user logs in successfully, the system shall navigate to the main screen.<br>
-ComC.4. While the users are on the Create Community page, when they click on the add template button the system shall navigate to the create template page.<br>
+UR.11. [573] When a user signs up successfully, the system shall navigate to the login **page**.<br>
+UL.6. When a user logs in successfully, the system shall navigate to the **home page**.<br>
+ComC.4. _While the users are on the Create Community page,_ when they click on the add template button the system shall navigate to the create template page.<br>
 ComC.9. While the users are on the Create Template page, when they click on the save button the system shall navigate to the Create Community page. <br>
 ComC.13. While the users are on the Create Community page, when they click on the save button the system shall navigate to that community page.<br>
 ComM.1. When the community creators are on the community page, they shall click on the edit button to navigate to the edit roles page.<br>
