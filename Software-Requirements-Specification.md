@@ -332,7 +332,9 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 #### High-Level Requirements
 **16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. <br>
-**16.2. [Mobile,Web] [574]Requirement:** with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
+**16.2. [Mobile,Web] [574]Requirement:** The user with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
+**16.3. [Mobile,Web] [574]Requirement:** The system shall notify moderators when an abuse report is filed.
+**16.4. [Mobile,Web] [574]Requirement:** The system shall allow users to report abuse on posts, comments, and messages.
 
 
 #### Detailed Requirements of Abuse Report(AP)
