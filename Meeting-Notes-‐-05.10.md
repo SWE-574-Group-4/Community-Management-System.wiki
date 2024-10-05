@@ -3,14 +3,12 @@
 2. Burak 
 3. Elif
 4. Irem
-5. Mehmet
-6. Onur
 7. Rashid
 
 ### Meeting Agenda:
 1. Recap our goals
 2. Check what was done
-* 2.1. Badges: Discussion is needed to decide what badges to include and overall badge features.
+3. Badges: Discussion is needed to decide what badges to include and overall badge features.
 3. Write down what was not completed
 4. Identify the difficulties/problems that occurred
 5. Assign tasks for the next week
