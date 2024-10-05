@@ -334,13 +334,16 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. <br>
 **16.2. [Mobile,Web] [574]Requirement:** with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
 
-#### Detailed Requirements of Abuse Report(AP)
-- **AP.1.[Mobile,Web] [574]** When a member in the community feed, s/he shall be able to report an abuse by clicking "Report Abuse" button.
-- **AP.2.[Mobile,Web] [574]** When a member in the abuse report page, s/he shall report an abuse by entering text and screenshot of the abuse which are mandatory fields. 
-- **AP.3.[Mobile,Web] [574]** When a user has an admin role, s/he shall be able to list the complaints of an abuse by clicking "Abuse Reports" button.
-- **AP.4.[Mobile,Web] [574]** When an admin evaluate an abuse report is an actually abuse, s/he shall be able to remove the user.
-- **AP.5.[Mobile,Web] [574]** When an admin is needs to remove a user after an abuse report evaluation, s/he shall be able to remove the user from the community by entering his/her username in the search button, selecting the related user and clicking remove button.
-- **AP.6.[Mobile,Web] [574]** When a member is removed from a community after an abuse report, s/he shall get an informative message "You have been removed from community 'xxx' due an abuse.".
 
+#### Detailed Requirements of Abuse Report(AP)
+- **AP.1.[Mobile,Web] [574]** When a member is viewing content (posts, comments, or messages) in the community feed, they shall be able to report abuse by clicking the "Report Abuse" button.
+- **AP.2.[Mobile,Web] [574]** When a member in the abuse report page, s/he shall see an report to be filled by entering text and screenshot of the abuse which are mandatory fields. 
+- **AP.3.[Mobile,Web] [574]** When a user has an admin/moderator role, s/he shall be able to list the complaints of an abuse by clicking "Abuse Reports" button.
+- **AP.4.[Mobile,Web] [574]** When an admin/moderator evaluates an abuse report is an actually abuse, s/he shall be able to remove the user.
+- **AP.5.[Mobile,Web] [574]** When an admin/moderator needs to remove a user after an abuse report evaluation, s/he shall be able to remove the user from the community by entering his/her username in the search button, selecting the related user and clicking remove button.
+- **AP.6.[Mobile,Web] [574]** When a member is removed from a community after an abuse report, s/he shall get an informative message "You have been removed from community 'xxx' due an abuse."via platform notifications.
+- **AP.7.[Mobile,Web] [574]** When an abuse report is filed, the system shall immediately notify moderators via platform notifications.
+- **AP.8.[Mobile,Web] [574]** Users who report abuse shall receive a confirmation notification that their report has been submitted.
+- **AP.9.[Mobile,Web] [574]** The system shall notify the user once the report has been reviewed and a decision has been made by the moderators.
 ## References
 > IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984, vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205. keywords: {Software engineering;System analysis and design;software;requirements;specifications},
