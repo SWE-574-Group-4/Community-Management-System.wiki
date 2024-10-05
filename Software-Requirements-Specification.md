@@ -19,13 +19,13 @@
 **Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <be>
 
 ### Labels
-[Mobile] - The requirement is for the Mobile version of the application <br>
-[Desktop] - The requirement is for the Desktop version of the application <br>
+[Mobile] - The requirement is for the Mobile version of the application only <br>
+[Desktop] - The requirement is for the Desktop version of the application only <br>
 [573] - Requirement inherited from the SWE 573 Course <br>
 [574] - Requirement newly specified in SWE 574 Course <br>
 
 **An example of requirement labelling:** <br>
-UP.6. [Mobile] [Desktop] [573] When users click on the save button on the profile page, the profile is saved message is displayed. <br>
+UP.6. [573] When users click on the save button on the profile page, the profile is saved message is displayed. <br>
 
 
 ### Document Overview
