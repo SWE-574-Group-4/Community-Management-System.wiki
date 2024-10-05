@@ -1,5 +1,4 @@
 ### Meeting Participants:
-1. Atakan
 2. Burak 
 3. Elif
 4. Irem
