@@ -34,6 +34,11 @@ A section that user search for post based on the template item types and content
 
 ![image](https://github.com/user-attachments/assets/ec733550-2d66-4377-a43a-3241ee6fd0df)
 
+## Topic Selection and Filtering
+### Topic Selection During the Community Creation
+![image](https://github.com/user-attachments/assets/821b2b75-795e-456f-85e6-a64de40ae029)
+
+
 
 
 
