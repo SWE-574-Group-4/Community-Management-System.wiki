@@ -33,23 +33,31 @@
 **B. To check all of the existing requirements and comment on them <br>**
 
 ### What team has completed
-1. ...
-2. ...
-3. ...
+1. Navigation requirements
+2. Questionnaire for the initial recommendations for new users (Rashid)
+2. Abuse reporting recommendations
+3. KVKK acceptance requirements
+4. Jenkins 
+
 
 ### What is left from the tasks
-1. ...
+1. Specify the badges
 2. ...
 3. ...
 
 ### What were the issues/problems
-1. ...
-2. ...
-3. ...
+1. Abuse reporting - they should be attached to each post/comment.
+2. Badges - which ones should we implement
+3. Badges - community based badges will be hard to implement
+4. 
 
 ### Next Week's Focus
+1. Create a Google Docs for SRS doc
+1. Copy mockups from Mehmets Wiki
+1. Create issues for each of your tasks
 1. Checking and understanding the code
 2. Finding all bugs and creating issues
 2. Prioritizing the features to be developed
 3. Assign pairs to work on the features and start development
-
+4. Each community should have a category - check the RDF format (Professors recommendation)
+5. Specify the badges
