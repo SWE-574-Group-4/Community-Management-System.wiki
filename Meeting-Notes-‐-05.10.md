@@ -1,5 +1,5 @@
 ### Meeting Participants:
-2. Burak 
+1. Burak 
 3. Elif
 4. Irem
 7. Rashid
