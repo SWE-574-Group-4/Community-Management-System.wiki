@@ -331,7 +331,7 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **Description:** An abuse report is created for members to report an abuse.<br>
 
 #### High-Level Requirements
-**16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. 
+**16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. <br>
 **16.2. [Mobile,Web] [574]Requirement:** with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
 
 #### Detailed Requirements of Abuse Report(AP)
