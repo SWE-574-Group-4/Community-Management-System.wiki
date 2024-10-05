@@ -16,6 +16,10 @@
 ## Create Community
 ## Create Post Template
 ## Edit Profile
+
+A section that shows user's interests and allows to add/remove some of them <br>
+<img width="570" alt="image" src="https://github.com/user-attachments/assets/bc85f699-2618-4bab-926c-d163965646a0"> <br>
+
 ## Search
 ### Standard Search
 ### Advanced Search
