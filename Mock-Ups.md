@@ -24,11 +24,9 @@ A section that shows user's interests and allows to add/remove some of them <br>
 <img width="570" alt="image" src="https://github.com/user-attachments/assets/bc85f699-2618-4bab-926c-d163965646a0"> <br>
 
 ## Search
-### Standard Search
-### Advanced Search
 
-A section that user search for post based on the template item types and content <br>
-![image](https://github.com/user-attachments/assets/1167b79e-3f73-48f5-84e3-b18c8b627811)
+A section where users search for posts, communities, or other users. <br>
+![image](https://github.com/user-attachments/assets/63ceb166-b2e9-49a5-8cd5-bdae9070a24d)
 
 ## Activity Summary
 
