@@ -332,14 +332,14 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 #### High-Level Requirements
 **16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. <br>
-**16.2. [Mobile,Web] [574]Requirement:** The user with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
+**16.2. [Mobile,Web] [574]Requirement:** The user with moderator role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
 **16.3. [Mobile,Web] [574]Requirement:** The system shall notify moderators when an abuse report is filed.
-**16.4. [Mobile,Web] [574]Requirement:** The system shall allow users to report abuse on posts, comments, and messages.
+**16.4. [Mobile,Web] [574]Requirement:** The system shall allow members to report abuse on posts and comments.
 
 
 #### Detailed Requirements of Abuse Report(AR)
-- **AR.1.[Mobile,Web] [574]** When a member is viewing content (posts, comments, or messages) in the community feed, they shall be able to report abuse by clicking the "Report Abuse" button.
-- **AR.2.[Mobile,Web] [574]** When a member in the abuse report page, s/he shall see an report to be filled by entering text and screenshot of the abuse which are mandatory fields. 
+- **AR.1.[Mobile,Web] [574]** When a member is viewing content (posts, comments) in the community feed, they shall be able to report abuse.
+- **AR.2.[Mobile,Web] [574]** When a member see an abuse in a comment or post in a community, s/he shall report the abuse by clicking "Report Abuse" button next to comment or post.
 - **AR.3.[Mobile,Web] [574]** When a user has an admin/moderator role, s/he shall be able to list the complaints of an abuse by clicking "Abuse Reports" button.
 - **AR.4.[Mobile,Web] [574]** When an admin/moderator evaluates an abuse report is an actually abuse, s/he shall be able to remove the user.
 - **AR.5.[Mobile,Web] [574]** When an admin/moderator needs to remove a user after an abuse report evaluation, s/he shall be able to remove the user from the community by entering his/her username in the search button, selecting the related user and clicking remove button.
