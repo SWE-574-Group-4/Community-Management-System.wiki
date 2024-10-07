@@ -285,18 +285,22 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 - **UP.1.** When users are on the main page, they shall navigate to the profile page by clicking on the right top button.
 - **UP.2.** When users are on the profile page, they shall click account button to define a short bio by using English letters and numbers.
 - **UP.3.** When users are on the account page, and define a bio, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the bio field is highlighted with red.
-- **UP.2.** When users are on the account page, they shall state the county they are part of.
-- **UP.3.** When users are on the account page, they shall enter birth date information.
-- **UP.4.** When users are on the account page, they shall upload a profile picture in PNG format from the local computer by clicking on the upload button and selecting an image. 
-- **UP.5.** When users are on the account page, they shall update their profile by changing their bio, title, and profile pictures and clicking on the save button.
-- **UP.6.** When users are on the account page, they shall save their profile by clicking on the save button.
-- **UP.7.** When users are on the invitation page, they shall list the user invitations to the communities that they manage.
-- **UP.8.** When users are on the My Communities page, they shall list the communities that they are enrolled or manage.
-- **UP.9.** When users are on the My Communities page, they shall leave the communities that they are enrolled.
-- **UP.10.** When users are on the My Communities page, they shall visit the communities that they are enrolled or manage.
-- **UP.11.** When users are on the My Communities page, they shall see the last activities of the communities that they are enrolled or manage.
-- **UP.12.** When users are on the My Communities page, they shall see the number posts of of the communities that they are enrolled or manage.
-- **UP.13.** When users are on the My Communities page, they shall see the number members of of the communities that they are enrolled or manage.
+- **UP.4.** When users are on the account page, they shall state the county they are part of.
+- **UP.5.** When users are on the account page, they shall enter birth date information.
+- **UP.6.** When users are on the account page, they shall upload a profile picture (avatar) in PNG or JPG format from the local computer by clicking on the upload button and selecting an image. The image shall not exceed 2MB.
+- **UP.7.** When users upload a profile picture, they shall be able to crop, adjust, and preview the image before saving.
+- **UP.8.** When users are on the account page, they shall remove their current avatar by clicking a "Remove Avatar" button, which shall revert their profile picture to a default system avatar.
+- **UP.9.** When users attempt to upload an image in a non-supported format (other than PNG or JPG) or exceeding the file size limit (2MB), the system shall display an error message, and the upload shall be rejected.
+- **UP.10.** When users are on the account page and upload a new avatar, they shall be prompted to confirm changes by clicking a "Save" button or discard the changes by clicking a "Cancel" button.
+- **UP.11.** When users are on the account page, they shall update their profile by changing their bio, title, and profile pictures and clicking on the save button.
+- **UP.12.** When users are on the account page, they shall save their profile by clicking on the save button.
+- **UP.13.** When users are on the invitation page, they shall list the user invitations to the communities that they manage.
+- **UP.14.** When users are on the My Communities page, they shall list the communities that they are enrolled or manage.
+- **UP.15.** When users are on the My Communities page, they shall leave the communities that they are enrolled.
+- **UP.16.** When users are on the My Communities page, they shall visit the communities that they are enrolled or manage.
+- **UP.17.** When users are on the My Communities page, they shall see the last activities of the communities that they are enrolled or manage.
+- **UP.18.** When users are on the My Communities page, they shall see the number posts of of the communities that they are enrolled or manage.
+- **UP.19.** When users are on the My Communities page, they shall see the number members of of the communities that they are enrolled or manage.
 
 ### 13. Recommendations:
 
