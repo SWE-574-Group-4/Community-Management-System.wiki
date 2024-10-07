@@ -326,6 +326,23 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 #### Detailed Requirements of Recommendations (R)
 
+### 17. Abuse Report:
+**Description:** An abuse report is created for members to report an abuse.<br>
+#### High-Level Requirements
+**17.1.[Mobile][Desktop][574] Requirement:** Members of a community shall be able to report abuse.<br>
+**17.2.[Mobile][Desktop][574] Requirement:** The user with an admin role shall see the complaints of abuse and misconduct reported by the members on the dashboard. <br>
+**17.3.[Mobile][Desktop][574] Requirement:** The system shall notify moderators when an abuse report is filled. <br>
+**17.4.[Mobile][Desktop][574] Requirement:** The user shall report abuse on posts, comments, and messages.<br>
+#### Detailed Requirements of Abuse Report(AR)
+* **AR.1.[Mobile][Desktop][574] Requirement:** While a member is viewing content (posts, comments) in the community feed, they shall be able to report abuse.<br>
+* **AR.2.[Mobile][Desktop][574] Requirement:** When a member sees abuse in a comment or post in a community, s/he shall report the abuse by clicking the "Report Abuse" button next to the comment or post.<br>
+* **AR.3.[Mobile][Desktop] [574] Requirement:** When a user has an admin/moderator role, s/he shall be able to list the complaints of abuse by clicking the "Abuse Reports" button.<br>
+* **AR.4.[Mobile][Desktop] [574] Requirement:** An admin/moderator shall remove the user if s/he validated the abuse.<br>
+* **AR.6.[Mobile][Desktop][574] Requirement:** When a member is removed from a community after an abuse report, s/he shall get an informative message "You have been removed from community 'xxx' due an abuse."via platform notifications.<br>
+* **AR.7.[Mobile][Desktop][574] Requirement:** When the user fills in an abuse report, the system shall immediately notify moderators via platform notifications.<br>
+* **AR.8.[Mobile][Desktop][574] Requirement:** Users who report abuse shall receive a confirmation notification that their report has been submitted.<br>
+* **AR.9.[Mobile][Desktop][574] Requirement:** The system shall notify the user once the report has been reviewed and a decision has been made by the moderators.
+
 ## Attributes
 * The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
 * Content within private communities must only be accessible to community members, ensuring strict privacy measures.
@@ -333,26 +350,5 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 * Active and efficient monitoring tools must be in place for both community moderators and creators to ensure content adherence to community rules.
 * The system should be compatible with common web browsers to ensure accessibility across various platforms.
 
-### 16. Abuse Report:
-
-**Description:** An abuse report is created for members to report an abuse.<br>
-
-#### High-Level Requirements
-**16.1. [Mobile,Web] [574]Requirement:** Members of a community shall be able to report an abuse. <br>
-**16.2. [Mobile,Web] [574]Requirement:** The user with moderator role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
-**16.3. [Mobile,Web] [574]Requirement:** The system shall notify moderators when an abuse report is filed.
-**16.4. [Mobile,Web] [574]Requirement:** The system shall allow members to report abuse on posts and comments.
-
-
-#### Detailed Requirements of Abuse Report(AR)
-- **AR.1.[Mobile,Web] [574]** When a member is viewing content (posts, comments) in the community feed, they shall be able to report abuse.
-- **AR.2.[Mobile,Web] [574]** When a member see an abuse in a comment or post in a community, s/he shall report the abuse by clicking "Report Abuse" button next to comment or post.
-- **AR.3.[Mobile,Web] [574]** When a user has an admin/moderator role, s/he shall be able to list the complaints of an abuse by clicking "Abuse Reports" button.
-- **AR.4.[Mobile,Web] [574]** When an admin/moderator evaluates an abuse report is an actually abuse, s/he shall be able to remove the user.
-- **AR.5.[Mobile,Web] [574]** When an admin/moderator needs to remove a user after an abuse report evaluation, s/he shall be able to remove the user from the community by entering his/her username in the search button, selecting the related user and clicking remove button.
-- **AR.6.[Mobile,Web] [574]** When a member is removed from a community after an abuse report, s/he shall get an informative message "You have been removed from community 'xxx' due an abuse."via platform notifications.
-- **AR.7.[Mobile,Web] [574]** When an abuse report is filed, the system shall immediately notify moderators via platform notifications.
-- **AR.8.[Mobile,Web] [574]** Users who report abuse shall receive a confirmation notification that their report has been submitted.
-- **AR.9.[Mobile,Web] [574]** The system shall notify the user once the report has been reviewed and a decision has been made by the moderators.
 ## References
 > IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984, vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205. keywords: {Software engineering;System analysis and design;software;requirements;specifications},
