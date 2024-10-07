@@ -1,3 +1,6 @@
+Google Docs file for an easier collaboration:
+https://docs.google.com/document/d/1HC_wkNmQNYquxO7OQqlBkaaj2gjitTSsnjoqjPu3bKo/edit
+
 # Software Requirements Specification
 ## Introduction
 ### Purpose
