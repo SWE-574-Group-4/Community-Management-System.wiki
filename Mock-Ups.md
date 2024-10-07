@@ -1,4 +1,4 @@
-Rashid: I used Moqups.com <br>
+Moqups.com used for drafting <br>
 
 # Registration Page
 # Login Page
