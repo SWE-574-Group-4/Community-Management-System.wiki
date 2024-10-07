@@ -202,24 +202,24 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 **Description:** Each community should have a creator, and that role should be manageable. <br>
 #### High-Level Requirements
-**7.1. Requirement:** The community creator shall delegate the creator role to another user. <br>
-**7.2. Requirement:** The community creator shall select moderators. <br>
-**7.3. Requirement:** The community creator and moderators shall report inappropriate content. <br>
-**7.4. Requirement:** The community creator and moderators shall accept invitations. <br>
-**7.5. Requirement:** The community creator and moderators shall invite other users. <br>
+**7.1.[Desktop][Mobile][574] Requirement:** The community creator shall delegate the creator role to another user. <br>
+**7.2.[Desktop][Mobile][574] Requirement:** The community creator shall select moderators. <br>
+**7.3.[Desktop][Mobile][574] Requirement:** The community creator and moderators shall accept invitations. <br>
+**7.4.[Desktop][Mobile][574] Requirement:** The community creator and moderators shall invite other users. <br>
+**7.5. [Desktop][Mobile][574] Requirement:** The community creator shall assign a topic to the community.
+**7.6. [Desktop][Mobile][574] Requirement:** The community creator shall remove a user.
+**7.7. [Desktop][Mobile][574] Requirement:** The moderator shall remove a user.
+
 
 #### Detailed Requirements of Community Management (ComM)
 - **ComM.1.** When the community creators are on the community page, they shall click on the edit button to navigate to the edit roles page.
 - **ComM.2.** When the community creators are on the edit community page, they shall select another user from the delegate creator dropdown and click on the delegate button to delegate the creator role to another user in that community. 
 - **ComM.3.** When the community creators are on the edit roles, they shall select another user and click on the assign button to assign a new moderator.
 - **ComM.4.** While the community creators are on the edit community page, they shall see the list of the current moderator(s).
-- **ComM.5.** While the community creators are on the community page, they shall mark a post as inappropriate by clicking on the report button.
-- **ComM.6.** While the community creators are on the community page, they shall mark a post comment as inappropriate by clicking on the report button.
-- **ComM.7.** While the moderators are on the community page, they shall mark a post as inappropriate by clicking on the report button.
-- **ComM.8.** While the moderators are on the community page, they shall mark a post comment as inappropriate by clicking on the report button.
-- **ComM.9.** While community creators are on the community page when click on the reported content button, the system shall navigate to the reported content page and they shall see all the reported posts and comments.
+- **ComM.5.** While community creators are on the community page when click on the reported content button, the system shall navigate to the reported content page and they shall see all the reported posts and comments.
+- **ComM.6.** The community creator shall select a topic from the topic list when he/she creates a community.
+- **ComM.7.** When an admin/moderator needs to remove a user, s/he shall remove the user from the community by entering his/her username in the search button, selecting the related user, and clicking on the remove button.
 
- 
 ### 8. Following People:
 
 **Description:** Users should be able to follow other users on the platform. <br>
