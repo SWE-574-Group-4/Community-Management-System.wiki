@@ -10,29 +10,30 @@
 
 ## [Week 4 Submission - Project Infrastructure ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/1)
 - [ ] SRS Updated
-- [] Mockups Updated
-- [] CI/CD pipeline set up
-- [] Existing main bugs are reported
-- [] The **Main Functionality** is decided and the tasks are distributed among the team
+- [ ] Mockups Updated
+- [ ] CI/CD pipeline set up
+- [ ] Existing major bugs are reported
+- [ ] The **Main Functionality** is decided and the tasks are distributed among the team
+- [ ] The roadmap is presented to the Professor
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
-- [] The **Main Functionality** is developed
-- [] All the bugs are listed and distributed
-- [] The **Secondary features** are decided and distributed among the team
+- [ ] The **Main Functionality** is developed
+- [ ] All the bugs are listed and distributed
+- [ ] The **Secondary features** are decided and distributed among the team
 
 ## [Week 8 - Secondary Features](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/6)
-- [] The **Main Functionality** is tested and the main bugs are fixed
-- [] The **Secondary features** are developed
+- [ ] The **Main Functionality** is tested and the main bugs are fixed
+- [ ] The **Secondary features** are developed
 
 ## [Week 9 Submission - MVP ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/2)
-- [] The whole Application is tested and no bugs left
+- [ ] The whole Application is tested and no bugs left
 
 ## [Week 11 - Final Touches](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/7)
-- [] Bug fixes and issues closing
-- [] All the Professors requirements are satisfied
-- [] The report is ready
+- [ ] Bug fixes and issues closing
+- [ ] All the Professors requirements are satisfied
+- [ ] The report is ready
 
 ## [Week 12 Submission - Final ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/3)
-- [] Create the tag
-- [] Video demonstration
-- [] Submit the project and additional files
+- [ ] Create the tag
+- [ ] Video demonstration
+- [ ] Submit the project and additional files
