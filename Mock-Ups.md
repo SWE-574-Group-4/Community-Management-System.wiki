@@ -26,7 +26,7 @@ A section that shows user's interests and allows to add/remove some of them <br>
 ## Search
 
 A section where users search for posts, communities, or other users. <br>
-![image](https://github.com/user-attachments/assets/63ceb166-b2e9-49a5-8cd5-bdae9070a24d)
+![image](https://github.com/user-attachments/assets/be85ab0e-4593-4eb2-8a21-cb9700984333)
 
 ## Activity Summary
 
