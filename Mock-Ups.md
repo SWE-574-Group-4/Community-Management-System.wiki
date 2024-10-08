@@ -34,7 +34,7 @@ A section where users search for posts, communities, or other users. <br>
 
 ## Topic Selection and Filtering
 ### Topic Selection During the Community Creation
-![image](https://github.com/user-attachments/assets/821b2b75-795e-456f-85e6-a64de40ae029)
+![image](https://github.com/user-attachments/assets/a3188bc3-5725-405a-adbd-f3cc4002feb8)
 
 ## Badges
 ### Badges View In User Profile
