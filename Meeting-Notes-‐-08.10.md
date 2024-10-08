@@ -1,5 +1,6 @@
 ### Meeting Participants:
 
+1. Atakan
 1. Burak 
 3. Elif
 4. Irem
@@ -8,30 +9,39 @@
 1. Mehmet
 
 ### Agenda
-- Website review
-- Check Bugs
-- Check the SRS and Mockups progress
-- Discuss Activity Summary
-- Discuss the updates
-- Discuss the issue creation and issue reviews
+1. Discuss the Week 4 Milestone
+1. Website review
+1. Check Bugs
+1. Check the SRS and Mockups progress
+1. Discuss Activity Summary
+1. Discuss the updates
+1. Discuss the issue creation and issue reviews
 
-### What team has completed
-1. ...
-2. ...
-3. ...
+### Discussion Notes and Bugs
+Open community - by clicking the name <br>
+Go to home page by clicking COMMUNICHE <br>
+Add/remove template field while creating bug <br>
+Edit template at the templates tab <br>
+Change the order of template fields <br>
+where to get icons: react icons website <br>
+Post creation toast message - after creating post <br>
+The image sometimes is not shown in the post <br>
+When the menu is opened it stays under the post name  <br>
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c">
+When the post is created the fields do not have titles <br>
+The private community is visible to everyone bug <br>
+Date of Birth does not update <br>
+Transfer Ownership <br>
+In the search bar, the posts are listed not correct bug <br>
+<img width="286" alt="image" src="https://github.com/user-attachments/assets/7c990d0b-2e5a-44b6-a352-04610140048c">
+Post creation location bug<br>
+User search bug <br>
+kullanim kosullari ve gizlilik politikasi bug <br>
+profile dropdown icons wrong <br>
+<img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721">
 
-### What is left from the tasks
-1. ...
-2. ...
-3. ...
-
-### What were the issues/problems
-1. ...
-2. ...
-3. ...
-
-### Next Week's Focus
-1. ...
-2. ...
-3. ...
-
+### Till Saturday Meeting Agenda
+1. SRS finish
+2. Mockup finish
+3. Everyone should create an issue and assign reviewer
+4. Search for the bugs (Be careful if the bug is not added already)
