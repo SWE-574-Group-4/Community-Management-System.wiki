@@ -1,9 +1,11 @@
 ### Meeting Participants:
-2. Burak 
+
+1. Burak 
 3. Elif
 4. Irem
 6. Onur
 7. Rashid
+1. Mehmet
 
 ### Agenda
 - Website review
