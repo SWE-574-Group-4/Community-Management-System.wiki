@@ -3,8 +3,8 @@ Moqups.com used for drafting <br>
 # Registration Page
 # Login Page
 # Main Page
-A questionnaire mockup
-<img width="632" alt="image" src="https://github.com/user-attachments/assets/5676faa5-108a-42ab-b7a1-a8834862a6aa"> <br>
+A questionnaire on login <br>
+<img width="486" alt="image" src="https://github.com/user-attachments/assets/d3f04402-8644-4775-b45a-a8361072822e">
 
 # Community Page
 ## User View
