@@ -61,6 +61,8 @@ A section where users search for posts, communities, or other users. <br>
 ### Moderator/Admin dashboard of abuse reports
 ![Screenshot 2024-10-08 at 23 39 32](https://github.com/user-attachments/assets/7012e5b2-2add-4c21-b52f-18abe6daa4de)
 
+### If a user action is an abuse, moderator search related user to remove from community
+![Screenshot 2024-10-08 at 23 45 26](https://github.com/user-attachments/assets/08add015-8581-4cc6-806a-650679b7cd85)
 
 
 
