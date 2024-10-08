@@ -9,7 +9,7 @@
 - [x] Milestones created 
 
 ## [Week 4 Submission - Project Infrastructure ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/1)
-- [] SRS Updated
+- [ ] SRS Updated
 - [] Mockups Updated
 - [] CI/CD pipeline set up
 - [] Existing main bugs are reported
