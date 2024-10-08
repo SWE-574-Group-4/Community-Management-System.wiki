@@ -64,5 +64,14 @@ A section where users search for posts, communities, or other users. <br>
 ### If a user action is an abuse, moderator search related user to remove from community
 ![Screenshot 2024-10-08 at 23 45 26](https://github.com/user-attachments/assets/08add015-8581-4cc6-806a-650679b7cd85)
 
+## Following People
 
+### Follow button on User Profile Page when user is not followed.
+<img width="644" alt="Screenshot 2024-10-08 at 22 43 15" src="https://github.com/user-attachments/assets/a1b40496-d929-48d5-82c2-0b85e7b943f9">
+
+### Unfollow button on User Profile Page when user is followed.
+<img width="616" alt="Screenshot 2024-10-08 at 22 47 18" src="https://github.com/user-attachments/assets/e856c090-0422-4a14-a8b3-55d9b5cebe58">
+
+### Followers List
+<img width="602" alt="Screenshot 2024-10-08 at 22 54 51" src="https://github.com/user-attachments/assets/f9267844-1aff-4ebd-a363-96f11e55a600">
 
