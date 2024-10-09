@@ -13,7 +13,7 @@
 - [ ] Mockups Updated
 - [ ] CI/CD pipeline set up
 - [ ] Existing major bugs are reported
-- [ ] The **Main Functionality** is decided and the tasks are distributed among the team
+- [ ] The **Main Functionality** is decided and the tasks are distributed among the team (backlog)
 - [ ] The roadmap is presented to the Professor
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
