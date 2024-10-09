@@ -40,8 +40,8 @@ kullanim kosullari ve gizlilik politikasi bug <br>
 profile dropdown icons wrong <br>
 <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721">
 
-### Till Saturday Meeting Agenda
-1. SRS finish
-2. Mockup finish
+### Next Meeting Agenda (12.10)
+1. SRS finished
+2. Mockups finished
 3. Everyone should create an issue and assign reviewer
 4. Search for the bugs (Be careful if the bug is not added already)
