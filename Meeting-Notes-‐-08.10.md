@@ -32,23 +32,23 @@
 **Bugs that we have found together:** <br>
 - [x] Open community - by clicking the name <br>
 - [x] Go to home page by clicking COMMUNICHE <br>
-1. Add/remove template field while creating bug <br>
-1. Edit template at the templates tab <br>
-1. Change the order of template fields <br>
-1. Post creation toast message - after creating post <br>
-1. The image sometimes is not shown in the post <br>
+- [ ] Add/remove template field while creating bug <br>
+- [ ] Edit template at the templates tab <br>
+- [ ] Change the order of template fields <br>
+- [ ] Post creation toast message - after creating post <br>
+- [ ] The image sometimes is not shown in the post <br>
 - [x] When the menu is opened it stays under the post name  <br>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c"> <br>
-1. When the post is created the fields do not have titles <br>
+- [ ] When the post is created the fields do not have titles <br>
 - [x] The private community is visible to everyone bug <br>
-1. Date of Birth does not update <br>
-1. Transfer Ownership <br>
+- [ ] Date of Birth does not update <br>
+- [ ] Transfer Ownership <br>
 - [x] In the search bar, the posts are listed not correct bug <br>
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/7c990d0b-2e5a-44b6-a352-04610140048c"> <br>
-1. Post creation location bug<br>
-1. User search bug <br>
-1. kullanim kosullari ve gizlilik politikasi bug <br>
-1. profile dropdown icons wrong <br>
+- [ ] Post creation location bug<br>
+- [ ] User search bug <br>
+- [ ] kullanim kosullari ve gizlilik politikasi bug <br>
+- [ ] profile dropdown icons wrong <br>
 1. <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721">
 
 
