@@ -18,6 +18,9 @@
 1. Discuss the issue creation and issue reviews
 
 ### Discussion Notes
+1. where to get icons: react icons website <br>
+
+
 **Week 4 Milestone:** <br>
 1.  SRS finalized
 1.  Mockups finalized
@@ -32,11 +35,10 @@
 1. Add/remove template field while creating bug <br>
 1. Edit template at the templates tab <br>
 1. Change the order of template fields <br>
-1. where to get icons: react icons website <br>
 1. Post creation toast message - after creating post <br>
 1. The image sometimes is not shown in the post <br>
 1. When the menu is opened it stays under the post name  <br>
-1. <img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c">
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c"> <br>
 1. When the post is created the fields do not have titles <br>
 1. The private community is visible to everyone bug <br>
 1. Date of Birth does not update <br>
