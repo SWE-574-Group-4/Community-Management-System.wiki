@@ -35,7 +35,7 @@
 - [x] Add/remove template field while creating bug <br>
 - [ ] Edit template at the templates tab <br>
 - [ ] Change the order of template fields <br>
-- [ ] Post creation toast message - after creating post <br>
+- [x] Post creation toast message - after creating post <br>
 - [ ] The image sometimes is not shown in the post <br>
 - [x] When the menu is opened it stays under the post name  <br>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c"> <br>
