@@ -26,6 +26,7 @@
 - [ ] The **Medium-priority features** are developed
 
 ## [Week 9 Submission - MVP ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/2)
+- [ ] Main features are tested
 - [ ] All the major bugs are solved
 
 ## [Week 11 - Final Touches](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/7)
