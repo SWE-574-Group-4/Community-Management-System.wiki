@@ -1,0 +1,35 @@
+### Meeting Participants:
+1. Atakan
+2. Burak 
+3. Elif
+4. Irem
+5. Mehmet
+6. Onur
+7. Rashid
+
+### Meeting Agenda
+1. Check what was done
+1. Write down what is left from previous tasks
+1. [Discuss the Roadmap](https://github.com/SWE-574-Group-4/Community-Management-System/issues/38)
+1. Discuss Issue creation (Always add an issue/Milestone/Project/Assign a reviewer when needed/close with the comment)
+
+### Recap of our previous Goals
+1. Finish SRS
+2. Finish Mockups
+3. Everyone should create an issue and assign a reviewer
+4. Search for the bugs and add to issues (Be careful if the bug is not added already)
+
+### What team has completed
+1. ...
+2. ...
+3. ...
+
+### What is left from the tasks
+1. ...
+2. ...
+3. ...
+
+### Next Week's Tasks
+1. ...
+2. ...
+3. ...
