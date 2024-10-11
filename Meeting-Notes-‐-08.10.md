@@ -32,7 +32,7 @@
 **Bugs that we have found together:** <br>
 - [x] Open community - by clicking the name <br>
 - [x] Go to home page by clicking COMMUNICHE <br>
-- [ ] Add/remove template field while creating bug <br>
+- [x] Add/remove template field while creating bug <br>
 - [ ] Edit template at the templates tab <br>
 - [ ] Change the order of template fields <br>
 - [ ] Post creation toast message - after creating post <br>
