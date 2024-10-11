@@ -14,7 +14,7 @@
 1. Discuss Issue creation (Always add an issue/Milestone/Project/Assign a reviewer when needed/close with the comment)
 
 ### Recap of our previous Goals
-1. Finish SRS
+1. [Finish SRS](https://github.com/SWE-574-Group-4/Community-Management-System/issues/18)
 2. Finish Mockups
 3. Everyone should create an issue and assign a reviewer
 4. Search for the bugs and add to issues (Be careful if the bug is not added already)
