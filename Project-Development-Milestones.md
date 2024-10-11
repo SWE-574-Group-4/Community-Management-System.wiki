@@ -17,16 +17,16 @@
 - [ ] The roadmap is presented to the Professor
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
-- [ ] The **Main Functionality** is developed
+- [ ] The **High-Priority Functionality** is developed
 - [ ] All the bugs are listed and distributed
-- [ ] The **Secondary features** are decided and distributed among the team
+- [ ] The **Medium-priority features** are distributed among the team
 
 ## [Week 8 - Secondary Features](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/6)
-- [ ] The **Main Functionality** is tested and the main bugs are fixed
-- [ ] The **Secondary features** are developed
+- [ ] The **High-Priority Functionality** is tested and the main bugs are fixed
+- [ ] The **Medium-priority features** are developed
 
 ## [Week 9 Submission - MVP ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/2)
-- [ ] The whole Application is tested and no bugs left
+- [ ] All the major bugs are solved
 
 ## [Week 11 - Final Touches](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/7)
 - [ ] Bug fixes and issues closing
