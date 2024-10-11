@@ -17,7 +17,16 @@
 1. Discuss the updates
 1. Discuss the issue creation and issue reviews
 
-### Discussion Notes and Bugs
+### Discussion Notes
+**Week 4 Milestone:** <br>
+1.  SRS finalized
+1.  Mockups finalized
+1.  CI/CD pipeline set-up
+1.  Existing major bugs are reported and issues are created
+1.  The Main Functionality is decided and the tasks are distributed among the team (backlog)
+1.  The roadmap that shows the development steps is presented to the Professor
+
+**Bugs that we have found together:** <br>
 1. Open community - by clicking the name <br>
 1. Go to home page by clicking COMMUNICHE <br>
 1. Add/remove template field while creating bug <br>
