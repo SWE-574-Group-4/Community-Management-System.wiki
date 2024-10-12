@@ -14,6 +14,7 @@
 1. Discuss Issue creation (Always add an issue/Milestone/Project/Assign a reviewer when needed/close with the comment)
 1. Check CI/CD status
 1. Check and assign bug reports
+1. Badge discussion and check
 
 ### Recap of our previous Goals
 1. [Finish SRS](https://github.com/SWE-574-Group-4/Community-Management-System/issues/18)
@@ -27,7 +28,10 @@
 3. ...
 
 ### What is left from the tasks
-1. ...
+1. CI/CD - Push the Docker image to AWS ECR. <br>
+ Define ECS task resource allocation and autoscaling policies. <br>
+ Deploy the containerized app to AWS EC2 or ECS. <br>
+
 2. ...
 3. ...
 
