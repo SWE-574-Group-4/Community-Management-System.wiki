@@ -12,6 +12,8 @@
 1. Write down what is left from previous tasks
 1. [Discuss the Roadmap](https://github.com/SWE-574-Group-4/Community-Management-System/issues/38)
 1. Discuss Issue creation (Always add an issue/Milestone/Project/Assign a reviewer when needed/close with the comment)
+1. Check CI/CD status
+1. Check and assign bug reports
 
 ### Recap of our previous Goals
 1. [Finish SRS](https://github.com/SWE-574-Group-4/Community-Management-System/issues/18)
@@ -30,6 +32,6 @@
 3. ...
 
 ### Next Week's Tasks
-1. ...
-2. ...
+1. List tasks and prioritize
+2. Start coding in teams
 3. ...
