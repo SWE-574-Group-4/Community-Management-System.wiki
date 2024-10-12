@@ -34,7 +34,7 @@
 
 2. SRS Home page part
 3. Review mockups
-4. 
+4. Complete the bug list
 
 ### Next Week's Tasks
 1. List tasks and prioritize
