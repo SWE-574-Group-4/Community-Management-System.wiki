@@ -41,4 +41,4 @@
 1. Create issues for the bugs (Rashid, Irem)
 1. List tasks and prioritize
 2. Start coding in teams
-3. ...
+3. Add Activity Summary navigation requirement
