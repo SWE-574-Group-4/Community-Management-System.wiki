@@ -37,6 +37,8 @@
 4. Complete the bug list
 
 ### Next Week's Tasks
+1. Run the program and check for new bugs (Elif, Burak, Atakan)
+1. Create issues for the bugs (Rashid, Irem)
 1. List tasks and prioritize
 2. Start coding in teams
 3. ...
