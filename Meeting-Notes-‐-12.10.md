@@ -23,7 +23,7 @@
 4. Search for the bugs and add to issues (Be careful if the bug is not added already)
 
 ### What team has completed
-1. ...
+1. Mockups are done
 2. ...
 3. ...
 
@@ -32,8 +32,9 @@
  Define ECS task resource allocation and autoscaling policies. <br>
  Deploy the containerized app to AWS EC2 or ECS. <br>
 
-2. ...
-3. ...
+2. SRS Home page part
+3. Review mockups
+4. 
 
 ### Next Week's Tasks
 1. List tasks and prioritize
