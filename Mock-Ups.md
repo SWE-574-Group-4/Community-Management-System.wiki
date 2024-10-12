@@ -45,6 +45,9 @@ A section where users search for posts, communities, or other users. <br>
 ### Badges View In User Profile
 ![badges_user_profile](https://github.com/user-attachments/assets/3a825d4a-0f34-439b-887c-df1835df8dea)
 
+### Badges In Community & Badge Creation
+![Screenshot 2024-10-12 at 11 19 56](https://github.com/user-attachments/assets/32d47e8d-bf1b-4311-b930-93b7badcbf61)
+
 ## Abuse Report
 ### Mockup on how to report an abuse on a post or comment.
 ![Screenshot 2024-10-08 at 23 25 28](https://github.com/user-attachments/assets/24b88974-879f-4873-a9d7-56c4b853d2f0)
