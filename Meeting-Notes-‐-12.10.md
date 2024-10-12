@@ -24,19 +24,19 @@
 
 ### What team has completed
 1. Mockups are done
-2. ...
-3. ...
+2. SRS 6/7 done
+3. 8 bugs added
 
 ### What is left from the tasks
 1. CI/CD - Push the Docker image to AWS ECR. <br>
  Define ECS task resource allocation and autoscaling policies. <br>
  Deploy the containerized app to AWS EC2 or ECS. <br>
-
 2. SRS Home page part
 3. Review mockups
 4. Complete the bug list
 
 ### Next Week's Tasks
+1. Finish the tasks that are left from previous meeting
 1. Run the program and check for new bugs (Elif, Burak, Atakan)
 1. Create issues for the bugs (Rashid, Irem)
 1. List tasks and prioritize
