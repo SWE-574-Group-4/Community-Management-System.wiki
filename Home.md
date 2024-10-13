@@ -5,7 +5,7 @@ This is a web and mobile application that allows users to create, join, and expl
 
 ## Project Development Roadmap
 ![Roadmap Mockup](https://github.com/user-attachments/assets/103e4e8f-2d7e-46b4-8c9c-8c0197e83a13) <br>
-Draft version
+[Board Link](https://miro.com/app/board/uXjVLTi61qU=/?share_link_id=782985654645) (Draft version)
 
 ## Other Repositories
 ### Based Repository 
