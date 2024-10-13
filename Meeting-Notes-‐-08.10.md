@@ -52,8 +52,8 @@
 - [ ] Mandatory fields are not highlighted on the signup page without clicking on the signup button.
 - [ ] Forgot password password mechanism is not working, 404 is received.
 ![image](https://github.com/user-attachments/assets/11fb833c-1a84-43f8-81f0-dacdf6d059f0)
-- [ ] Terms and Conditions button does not work (I think it should be removed)
-- [ ] Privacy Policy button does not work (I think it should be removed)
+- [x] Terms and Conditions button does not work (I think it should be removed)
+- [x] Privacy Policy button does not work (I think it should be removed)
 - [ ] User cannot see comments without adding a new one
 - [ ] User cannot create a post from community details page
 - [ ] Post page is displayed empty.
