@@ -33,16 +33,16 @@
 - [x] Open community - by clicking the name <br>
 - [x] Go to home page by clicking COMMUNICHE <br>
 - [x] Add/remove template field while creating bug <br>
-- [ ] Edit template at the templates tab <br>
-- [ ] Change the order of template fields <br>
+- [ ] Cannot edit template at the templates tab <br>
+- [ ] Cannot change the order of template fields <br>
 - [x] Post creation toast message - after creating post <br>
 - [x] The image sometimes is not shown in the post <br>
 - [x] When the menu is opened it stays under the post name  <br>
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/30252c5e-0c7c-4881-81fc-b594bf42e00c"> <br>
-- [ ] When the post is created the fields do not have titles <br>
+- [x] When the post is created the fields do not have titles <br>
 - [x] The private community is visible to everyone bug <br>
 - [x] Date of Birth does not update <br>
-- [ ] Transfer Ownership <br>
+- [x] Transfer Ownership <br>
 - [x] In the search bar, the posts are listed not correct bug <br>
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/7c990d0b-2e5a-44b6-a352-04610140048c"> <br>
 - [ ] Post creation location bug<br>
