@@ -306,26 +306,22 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 **Description:** User gets community, post, and user recommendations so he/she can check new posts, users, and, communities.<br>
 
-## 13. Recommendations:
+#### High-Level Requirements
 
-**Description:** Users get community, post, and user recommendations so they can check new posts, users, and communities.
+* **13.1.[Mobile][Desktop][574] Requirement:** The system shall recommend communities, posts, and users to users based on their activity and preferences.
 
-### High-Level Requirements
+#### Detailed Requirements of Recommendations (R)
 
-**13.1.[Mobile][Desktop][574] Requirement:** The system shall recommend communities, posts, and users to users based on their activity and preferences.
-
-### Detailed Requirements of Recommendations (R)
-
-**R.1.[Mobile][Desktop][574] Requirement:** The system shall use machine learning algorithms to analyze user data, such as followed communities, liked posts, and interactions with other users, to identify relevant recommendations.
-**R.2.[Mobile][Desktop][574] Requirement:** The system shall recommend communities that are similar to those the user follows or has interacted with in the past.
-**R.3.[Mobile][Desktop][574] Requirement:** The system shall recommend posts that are relevant to the user's interests based on their past activity and preferences.
-**R.4.[Mobile][Desktop][574] Requirement:** The system shall recommend users who have similar interests or are connected to the user's network.
-**R.5.[Mobile][Desktop][574] Requirement:** The system shall present recommendations in a clear and visually appealing format, such as a personalized feed or a dedicated recommendations section.
-**R.6.[Mobile][Desktop][574] Requirement:** The system shall allow users to customize their recommendations by adjusting preferences or filtering content.
-**R.7.[Mobile][Desktop][574] Requirement:** The system shall continuously update recommendations based on new user data and interactions.
-**R.8.[Mobile][Desktop][574] Requirement:** The system shall provide basic recommendations, such as popular posts, trending communities, and featured users, even for users with limited activity or data.
-**R.9.[Mobile][Desktop][574] Requirement:** The system shall ensure that basic recommendations are relevant and engaging to a wide range of users.
-**R.10.[Mobile][Desktop][574] Requirement:** The system shall periodically update basic recommendations to keep them fresh and relevant.
+* **R.1.[Mobile][Desktop][574] Requirement:** The system shall use machine learning algorithms to analyze user data, such as followed communities, liked posts, and interactions with other users, to identify relevant recommendations.
+* **R.2.[Mobile][Desktop][574] Requirement:** The system shall recommend communities that are similar to those the user follows or has interacted with in the past.
+* **R.3.[Mobile][Desktop][574] Requirement:** The system shall recommend posts that are relevant to the user's interests based on their past activity and preferences.
+* **R.4.[Mobile][Desktop][574] Requirement:** The system shall recommend users who have similar interests or are connected to the user's network.
+* **R.5.[Mobile][Desktop][574] Requirement:** The system shall present recommendations in a clear and visually appealing format, such as a personalized feed or a dedicated recommendations section.
+* **R.6.[Mobile][Desktop][574] Requirement:** The system shall allow users to customize their recommendations by adjusting preferences or filtering content.
+* **R.7.[Mobile][Desktop][574] Requirement:** The system shall continuously update recommendations based on new user data and interactions.
+* **R.8.[Mobile][Desktop][574] Requirement:** The system shall provide basic recommendations, such as popular posts, trending communities, and featured users, even for users with limited activity or data.
+* **R.9.[Mobile][Desktop][574] Requirement:** The system shall ensure that basic recommendations are relevant and engaging to a wide range of users.
+* **R.10.[Mobile][Desktop][574] Requirement:** The system shall periodically update basic recommendations to keep them fresh and relevant.
 
 ### 14. Badges:
 
