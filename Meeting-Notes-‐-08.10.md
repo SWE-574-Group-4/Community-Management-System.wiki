@@ -34,7 +34,7 @@
 - [x] Go to home page by clicking COMMUNICHE <br>
 - [x] Add/remove template field while creating bug <br>
 - [ ] Cannot edit template at the templates tab <br>
-- [ ] Cannot change the order of template fields <br>
+- [x] Cannot change the order of template fields <br>
 - [x] Post creation toast message - after creating post <br>
 - [x] The image sometimes is not shown in the post <br>
 - [x] When the menu is opened it stays under the post name  <br>
@@ -45,11 +45,10 @@
 - [x] Transfer Ownership <br>
 - [x] In the search bar, the posts are listed not correct bug <br>
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/7c990d0b-2e5a-44b6-a352-04610140048c"> <br>
-- [ ] Post creation location bug<br>
+- [x] Post creation location bug<br>
 - [ ] User search bug <br>
-- [ ] kullanim kosullari ve gizlilik politikasi bug <br>
 - [x] profile dropdown icons wrong <br>
-1. <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721">
+<img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721"> <br>
 - [ ] Mandatory fields are not highlighted on the signup page without clicking on the signup button.
 - [ ] Forgot password password mechanism is not working, 404 is received.
 ![image](https://github.com/user-attachments/assets/11fb833c-1a84-43f8-81f0-dacdf6d059f0)
