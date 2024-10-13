@@ -48,7 +48,7 @@
 - [ ] Post creation location bug<br>
 - [ ] User search bug <br>
 - [ ] kullanim kosullari ve gizlilik politikasi bug <br>
-- [ ] profile dropdown icons wrong <br>
+- [x] profile dropdown icons wrong <br>
 1. <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721">
 - [ ] Mandatory fields are not highlighted on the signup page without clicking on the signup button.
 - [ ] Forgot password password mechanism is not working, 404 is received.
