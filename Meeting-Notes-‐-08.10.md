@@ -59,7 +59,9 @@
 - [ ] User cannot create a post from community details page
 - [ ] Post page is displayed empty.
 - [ ] User search does not work.
-
+- [x] Comments delete button, not ideal UI 
+- [x] Post button looks grayed out, as if inactive
+- [x] Show Success Alert & Redirect to Created Post After Posting #46
 
 ### Next Meeting Agenda (12.10)
 1. SRS finished
