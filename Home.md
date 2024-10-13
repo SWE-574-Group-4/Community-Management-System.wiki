@@ -3,6 +3,10 @@
 Welcome to the Community-Specific Information Management System! 
 This is a web and mobile application that allows users to create, join, and explore communities based on shared interests. Users can share content, organize events, and connect with like-minded individuals.
 
+## Project Development Roadmap
+![Roadmap Mockup](https://github.com/user-attachments/assets/103e4e8f-2d7e-46b4-8c9c-8c0197e83a13) <br>
+Draft version
+
 ## Other Repositories
 ### Based Repository 
 https://github.com/mehmeteyupoglu/Swe573-eyupoglu
