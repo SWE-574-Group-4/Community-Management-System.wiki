@@ -3,10 +3,6 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [ ]  What sections should be included in a community, such as questions, posts, etc.? <br>
-_Answer_
-- [ ] Question <br>
-_Answer_
 
 - [x] What do you expect to see on the home page?
 - Recommended communities
