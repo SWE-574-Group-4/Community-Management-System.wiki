@@ -7,19 +7,7 @@ This is a web and mobile application that allows users to create, join, and expl
 ![Roadmap Mockup](https://github.com/user-attachments/assets/103e4e8f-2d7e-46b4-8c9c-8c0197e83a13) <br>
 [Board Link](https://miro.com/app/board/uXjVLTi61qU=/?share_link_id=782985654645) (Draft version)
 
-## Other Repositories
-### Based Repository 
-https://github.com/mehmeteyupoglu/Swe573-eyupoglu
-
-### Reference Repositories
-* https://github.com/irem-kurt/Swe573-SeherIremKurt 
-* https://github.com/Burak-Cosar/SWE573-Cosar 
-* https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys 
-* https://github.com/atakanozguner/swe573-Ozguner 
-* https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/blob/main/userguidevideo.mkv
-
-## Meeting Times
-We have two scheduled meetings for a week.
+## Weekly Meeting Schedule
 
 **Tuesday:** &nbsp;&nbsp;10pm - &nbsp;Online&nbsp;&nbsp; **MUST** <br>
 **Saturday:** &nbsp;12pm - &nbsp;Online&nbsp;&nbsp; **MUST** <br>
