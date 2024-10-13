@@ -34,11 +34,12 @@
 2. SRS Home page part
 3. Review mockups
 4. Complete the bug list
+3. Add Activity Summary navigation requirement
+
 
 ### Next Week's Tasks
 1. Finish the tasks that are left from previous meeting
 1. Run the program and check for new bugs (Elif, Burak, Atakan)
-1. Create issues for the bugs (Rashid, Irem)
-1. List tasks and prioritize
+1. Create issues for the existing bugs (Rashid, Irem)
+1. List tasks, prioritize and create iterations 
 2. Start coding in teams
-3. Add Activity Summary navigation requirement
