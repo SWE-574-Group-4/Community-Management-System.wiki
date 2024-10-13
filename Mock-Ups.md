@@ -53,10 +53,7 @@ A section where users search for posts, communities, or other users. <br>
 ![Screenshot 2024-10-08 at 23 25 28](https://github.com/user-attachments/assets/24b88974-879f-4873-a9d7-56c4b853d2f0)
 
 ### Template abuse report form
-![Screenshot 2024-10-08 at 23 25 45](https://github.com/user-attachments/assets/f1dd3fde-4e32-4c01-8327-3255d5d48701)
-
-### Example abuse report form
-![Screenshot 2024-10-08 at 23 25 52](https://github.com/user-attachments/assets/807f3ded-e2a2-45f5-8d94-c7bdcc6fff8c)
+<img width="648" alt="Screenshot 2024-10-13 at 17 34 55" src="https://github.com/user-attachments/assets/463bff1a-47b7-4dec-bb3f-fe6a5de5920b">
 
 ### Moderator/Admin Notification after an abuse report is filled.
 ![Screenshot 2024-10-08 at 23 26 10](https://github.com/user-attachments/assets/cd4db3d9-cb3e-4335-a283-3a5fbef4997f)
