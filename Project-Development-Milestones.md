@@ -17,7 +17,7 @@
 - [x] The roadmap is ready
 - [ ] Cleanup Wiki (remove unnecessary pages/headings)
 - [ ] To check if all issues/PRs are in the correct format
-- [ ] Present to Proffessor
+- [ ] The presentation structure is ready
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
 - [ ] The **High-Priority Functionality** is developed
