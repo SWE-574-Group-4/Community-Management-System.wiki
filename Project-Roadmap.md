@@ -4,5 +4,6 @@
 
 
 ### Important Notes:
-- To show what went well
-- To show what did not go well
+- To show the iterations in more detail, but without diving too much into detail
+- To show what went well so far
+- To show what did not go well so far
