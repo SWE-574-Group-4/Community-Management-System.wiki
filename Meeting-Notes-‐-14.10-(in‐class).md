@@ -7,7 +7,7 @@
 
 
 ### Class Notes from Professor
-**Milestone-1:** <br>
+**What to include in Milestone-1 Presentation:** <br>
 - [ ] Presentation for the 21.10 It will be like a customer representation. 
 - [ ] Representation should take 10 min max
 - [ ] Delivery information will be shared by Suzan Hoca.
