@@ -5,6 +5,31 @@
 6. Onur
 7. Rashid
 
+
+### Class Notes from Professor
+**Milestone-1:** <br>
+- [ ] Presentation for the 21.10 It will be like a customer representation. 
+- [ ] Representation should take 10 min max
+- [ ] Delivery information will be shared by Suzan Hoca.
+- [ ] Some Deliverables;
+    - [ ] Deployed system!! IT MEANS INFRASTRUCTURE!!!!!!
+    - [ ] Mockups
+    - [ ] Repo
+        - [ ] Wiki
+        - [ ] Issues
+        - [ ] Code
+    - [ ] Timeline
+    - [ ] What we did well?
+    - [ ] What we could have done better?
+    - [ ] Summary of way of working.
+        - [ ] Issues
+        - [ ] PRs
+        - [ ] Commit Messages
+    - [ ] Our understanding for complex parts especially supported with mockups
+    - [ ] Lessons learned (?)
+
+
+
 ### Meeting Agenda
 1. Discuss our previous tasks
 2. Discuss
@@ -28,25 +53,3 @@
 1. ...
 2. ...
 3. ...
-
-### Class Notes from Professor
-**Milestone-1:** <br>
-- [ ] Presentation for the 21.10 It will be like a customer representation. 
-- [ ] Representation should take 10 min max
-- [ ] Delivery information will be shared by Suzan Hoca.
-- [ ] Some Deliverables;
-    - [ ] Deployed system!! IT MEANS INFRASTRUCTURE!!!!!!
-    - [ ] Mockups
-    - [ ] Repo
-        - [ ] Wiki
-        - [ ] Issues
-        - [ ] Code
-    - [ ] Timeline
-    - [ ] What we did well?
-    - [ ] What we could have done better?
-    - [ ] Summary of way of working.
-        - [ ] Issues
-        - [ ] PRs
-        - [ ] Commit Messages
-    - [ ] Our understanding for complex parts especially supported with mockups
-    - [ ] Lessons learned (?)
