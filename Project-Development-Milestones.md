@@ -12,7 +12,7 @@
 - [x] SRS Updated
 - [x] Mockups Updated
 - [ ] CI/CD pipeline set up
-- [ ] Existing major bugs are reported
+- [x] Existing major bugs are reported
 - [ ] The **Main Functionality** is decided and the tasks are distributed among the team (backlog)
 - [x] The roadmap is ready
 - [ ] Cleanup Wiki (remove unnecessary pages/headings)
