@@ -33,7 +33,6 @@
 - [x] Open community - by clicking the name <br>
 - [x] Go to home page by clicking COMMUNICHE <br>
 - [x] Add/remove template field while creating bug <br>
-- [ ] Cannot edit template at the templates tab <br>
 - [x] Cannot change the order of template fields <br>
 - [x] Post creation toast message - after creating post <br>
 - [x] The image sometimes is not shown in the post <br>
@@ -61,6 +60,8 @@
 - [x] Post button looks grayed out, as if inactive
 - [x] Show Success Alert & Redirect to Created Post After Posting #46
 
+Add additional feature:
+- [ ] Cannot edit template at the templates tab <br>
 ### Next Meeting Agenda (12.10)
 1. SRS finished
 2. Mockups finished
