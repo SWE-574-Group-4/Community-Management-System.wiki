@@ -50,7 +50,7 @@
 - [x] profile dropdown icons wrong <br>
 <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721"> <br>
 - [x] Mandatory fields are not highlighted on the signup page without clicking on the signup button.
-- [ ] Forgot password password mechanism is not working, 404 is received.
+- [x] Forgot password password mechanism is not working, 404 is received.
 ![image](https://github.com/user-attachments/assets/11fb833c-1a84-43f8-81f0-dacdf6d059f0)
 - [x] Terms and Conditions button does not work (I think it should be removed)
 - [x] Privacy Policy button does not work (I think it should be removed)
