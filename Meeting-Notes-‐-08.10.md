@@ -46,7 +46,6 @@
 - [x] In the search bar, the posts are listed not correct bug <br>
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/7c990d0b-2e5a-44b6-a352-04610140048c"> <br>
 - [x] Post creation location bug<br>
-- [ ] User search bug <br>
 - [x] profile dropdown icons wrong <br>
 <img width="114" alt="image" src="https://github.com/user-attachments/assets/612d7a6c-ca36-437d-9275-0648cdc0d721"> <br>
 - [x] Mandatory fields are not highlighted on the signup page without clicking on the signup button.
@@ -54,9 +53,9 @@
 ![image](https://github.com/user-attachments/assets/11fb833c-1a84-43f8-81f0-dacdf6d059f0)
 - [x] Terms and Conditions button does not work (I think it should be removed)
 - [x] Privacy Policy button does not work (I think it should be removed)
-- [ ] User cannot see comments without adding a new one
-- [ ] User cannot create a post from community details page
-- [ ] Post page is displayed empty.
+- [x] User cannot see comments without adding a new one
+- [x] User cannot create a post from community details page
+- [x] Post page is displayed empty.
 - [x] User search does not work.
 - [x] Comments delete button, not ideal UI 
 - [x] Post button looks grayed out, as if inactive
