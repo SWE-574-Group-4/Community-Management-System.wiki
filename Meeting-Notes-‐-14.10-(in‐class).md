@@ -33,6 +33,7 @@
 ### Meeting Agenda
 1. Discuss our previous tasks
 2. Discuss the most important tasks
+3. Ask activity stream
 
 ### Recap of our previous Goals
 1. ...
