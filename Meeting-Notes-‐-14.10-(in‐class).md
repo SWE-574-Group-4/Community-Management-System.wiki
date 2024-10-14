@@ -32,7 +32,7 @@
 
 ### Meeting Agenda
 1. Discuss our previous tasks
-2. Discuss
+2. Discuss the most important tasks
 
 ### Recap of our previous Goals
 1. ...
@@ -53,3 +53,10 @@
 1. ...
 2. ...
 3. ...
+
+### Meeting Discussion Notes:
+- 1st iteration will be the most important bugs (advanced search/posts/templates)
+- 2nd iteration - Recommendation system (tags/labels) and default badges 
+- After each iteration will be test
+- 3rd iteration - Activity stream and advanced badges
+- 
