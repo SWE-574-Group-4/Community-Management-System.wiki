@@ -14,9 +14,10 @@
 - [ ] CI/CD pipeline set up
 - [ ] Existing major bugs are reported
 - [ ] The **Main Functionality** is decided and the tasks are distributed among the team (backlog)
-- [ ] The roadmap is presented to the Professor
+- [x] The roadmap is ready
 - [ ] Cleanup Wiki (remove unnecessary pages/headings)
 - [ ] To check if all issues/PRs are in the correct format
+- [ ] Present to Proffessor
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
 - [ ] The **High-Priority Functionality** is developed
