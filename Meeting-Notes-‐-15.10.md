@@ -8,15 +8,11 @@
 
 ### Meeting Agenda
 1. Check CI/CD status, does Onur need help?
-1. Discuss who and what will be presented during Monday's Presentation (Elif)
+1. Discuss what will be presented during Monday's Presentation (Elif)
 1. Everyone please check and close the issues for Milestone-2 that are assigned to you [(open link)](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/1)
-1. Discuss the Activity Stream and how we will implement it and assign who will add the requirements and mockups
+1. Discuss the Activity Stream, how we will implement it, and assign who will add the requirements and mockups (Rashid?)
 1. Share the User stories creation among Atakan, Burak, Irem, Mehmet, Rashid, (Onur?)
-
-### Recap of our previous Goals
-1. ...
-2. ...
-3. ...
+1. Assign a person who will clean up the wiki and prepare it for the presentation (Remove unnecessary info/structure where needed) and add the requirements from Google Docs to the Wiki SRS page
 
 ### What team has completed
 1. The bug list is finished 
@@ -24,12 +20,12 @@
 3. Mockups done
 4. Roadmap done
 
-### What is left from the tasks
-1. ...
-2. ...
-3. ...
-
-### Next Week's Tasks
-1. ...
-2. ...
-3. ...
+### To-Do list till next meeting:
+**Everyone, please create an issue for your task!** <br>
+1. Atakan - 
+2. Burak - 
+3. Elif - Prepare everything for the Presentation
+4. Irem - 
+5. Mehmet - 
+6. Onur - Finish CI/CD
+7. Rashid - 
