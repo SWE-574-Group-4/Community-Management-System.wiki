@@ -4,6 +4,9 @@ Moqups.com used for drafting <br>
 A questionnaire on login <br>
 <img width="486" alt="image" src="https://github.com/user-attachments/assets/d3f04402-8644-4775-b45a-a8361072822e">
 
+# Home Page (With Recommendations)
+![community](https://github.com/user-attachments/assets/6456c49e-f9d3-4b3d-a5e5-270d4ec15a62)
+
 # Modules
 ## Create Content
 Topic and Tag selection dropdown of posts
