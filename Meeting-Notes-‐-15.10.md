@@ -13,6 +13,7 @@
 1. Discuss the Activity Stream, how we will implement it, and assign who will add the requirements and mockups (Rashid?)
 1. Share the User stories creation among Atakan, Burak, Irem, Mehmet, Rashid, (Onur?)
 1. Assign a person who will clean up the wiki and prepare it for the presentation (Remove unnecessary info/structure where needed) and add the requirements from Google Docs to the Wiki SRS page
+1. Optional - start working in pairs and fix a small issue/bug (for practice)
 
 ### What team has completed
 1. The bug list is finished 
