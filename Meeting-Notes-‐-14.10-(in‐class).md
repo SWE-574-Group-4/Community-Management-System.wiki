@@ -40,4 +40,4 @@
 - 2nd iteration - Recommendation system (tags/labels) and default badges 
 - After each iteration will be test
 - 3rd iteration - Activity stream and advanced badges
-- 
+- 4rd iteration - Mobile Appplication and bug fix.
