@@ -8,6 +8,7 @@
 [Meeting Notes ‐ 08.10 and Bug List](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-08.10) <br>
 [Meeting Notes ‐ 12.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-12.10) <br>
 [Meeting Notes ‐ 14.10 (in‐class)](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-14.10-(in%E2%80%90class)) <br>
+[Meeting Notes ‐ 15.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-15.10) <br>
 
 # Project Management
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
