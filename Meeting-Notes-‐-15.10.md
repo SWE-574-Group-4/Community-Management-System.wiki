@@ -23,10 +23,10 @@
 
 ### To-Do list till next meeting:
 **Everyone, please create an issue for your task!** <br>
-1. Atakan - 
-2. Burak - 
+1. Atakan - User Story Creation + SRS Clean up and transfer to Wiki
+2. Burak - Activity Stream Support + User Story Creation
 3. Elif - Prepare everything for the Presentation
-4. Irem - 
-5. Mehmet - 
-6. Onur - Finish CI/CD
-7. Rashid - 
+4. Irem - User Story Creation
+5. Mehmet - CI / CD support + User Story Creation
+6. Onur - Finish CI/CD + SRS Clean up and transfer to Wiki Support
+7. Rashid - Activity Stream + User Story Creation
