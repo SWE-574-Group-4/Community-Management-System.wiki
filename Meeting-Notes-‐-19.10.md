@@ -11,6 +11,7 @@
 1. Recap of our tasks
 1. Discuss the [Report](https://github.com/SWE-574-Group-4/Community-Management-System/issues/64)
 1. Discuss the Deployment and [Demos](https://github.com/SWE-574-Group-4/Community-Management-System/issues/65) 
+1. Discuss the Project Board (statuses/iterations/priorities/etc)
 1. Assign tasks for the next Meeting
 
 ### Recap of our previous Goals
