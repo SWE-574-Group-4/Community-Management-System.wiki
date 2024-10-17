@@ -9,7 +9,8 @@
 
 ### Meeting Agenda
 1. Recap
-1. Discussion
+1. Discuss ...
+1. Discuss ...
 1. Assign Tasks
 
 ### Recap of our previous Goals
