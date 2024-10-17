@@ -8,7 +8,9 @@
 7. Rashid
 
 ### Meeting Agenda
-1. ...
+1. Recap
+1. Discussion
+1. Assign Tasks
 
 ### Recap of our previous Goals
 1. ...
@@ -25,7 +27,11 @@
 2. ...
 3. ...
 
-### Next Week's Tasks
-1. ...
-2. ...
-3. ...
+### Next Meeting Tasks
+1. Atakan - 
+2. Burak - 
+3. Elif - 
+4. Irem - 
+5. Mehmet - 
+6. Onur - 
+7. Rashid - 
