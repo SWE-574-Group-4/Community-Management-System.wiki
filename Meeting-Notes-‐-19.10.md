@@ -12,6 +12,7 @@
 1. Discuss the [Report](https://github.com/SWE-574-Group-4/Community-Management-System/issues/64)
 1. Discuss the Deployment and [Demos](https://github.com/SWE-574-Group-4/Community-Management-System/issues/65) 
 1. Discuss the Project Board (statuses/iterations/priorities/etc)
+1. Discuss UML etc
 1. Assign tasks for the next Meeting
 
 ### Recap of our previous Goals
@@ -24,30 +25,35 @@
 1. Rashid - Activity Stream + User Story Creation
 
 ### What team has completed
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
+1. Atakan - SRS cleanup in progress
+2. Burak - User story created (badges/content/search page)
+3. Elif - Prepare everything for the Presentation
+4. Irem - Abuse report user story
 5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+6. Onur - CI/CD is done
+7. Rashid - User story created (registration/main page)
 
 ### What is left from the tasks
-1. Atakan - 
+1. Atakan - User Story Creation + SRS Clean up and transfer to Wiki
 2. Burak - 
 3. Elif - 
-4. Irem - 
-5. Mehmet - 
+4. Irem - Abuse report open issues
+5. Mehmet - User story creation, mobile-first design, PWA configurations
 6. Onur - 
 7. Rashid - 
 
 ### Next Meeting Tasks
+1. Everyone - Add dummy Data to the deployed system
+1. Everyone - Add individual Contributions to the report
+1. Everyone - milestone feedback (at least one good thing/at least one bad thing)
+1. CI/CD - demo video?
 1. Atakan - 
 2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
+3. Elif - Milestone Review 
+4. Irem - Abuse report open issues
+5. Mehmet - User story creation, mobile-first design, PWA configurations
 6. Onur - 
 7. Rashid - 
 
 ### Additional Notes
+When adding data, try to add realistic data for posts/communities.
