@@ -1,0 +1,7 @@
+## Scenario 1
+
+Ferhat is an ultimate frisbee player who is looking for an online community. He wants to follow the worldwide ultimate frisbee trends, discover new play styles and have some fun. He decides to look for a community in various social media platforms, and during this journey he stops by Communiche too.
+
+First, he needs to register to the website. During the registration he is prompted a questionnaire that asks him to select his areas of interest. Among his selections, he chooses “Ultimate Frisbee” under “Sports” section. In the homepage, he sees some recommendations, among which is “Ultimate Frisbee Players Community”. He joins the community. He sees an interesting post which asks frisbee players to write where they are from in the comments. He posts “Greetings from Istanbul!”, upon which he receives a notification that says “You earned a new badge! Check your profile to view it!”
+
+Then he visits his user profile. He notices the section called “My Badges”. He sees that he received a badge that’s called “Ulti-mate”, which is described to be rewarded for his first comment in “Ultimate Frisbee Players Community”. This makes him very happy, and he is encouraged to be more active in the community.
