@@ -12,9 +12,6 @@ A questionnaire on login <br>
 Topic and Tag selection dropdown of posts
 ![image](https://github.com/user-attachments/assets/758f5f1f-c05b-4178-a97a-abace5a06f8a)
 
-## Create Community
-![image](https://github.com/user-attachments/assets/07ee9475-6322-4589-b70a-00b9440172ae)
-
 ## Edit Profile
 
 A section that shows user's interests and allows to add/remove some of them <br>
@@ -29,7 +26,7 @@ A section where users search for posts, communities, or other users. <br>
 
 ![image](https://github.com/user-attachments/assets/ec733550-2d66-4377-a43a-3241ee6fd0df)
 
-## Topic Selection and Filtering
+## Topic Selection and Filtering
 ### Topic Selection During the Community Creation
 ![image](https://github.com/user-attachments/assets/a3188bc3-5725-405a-adbd-f3cc4002feb8)
 
