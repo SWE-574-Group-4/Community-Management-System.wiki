@@ -44,7 +44,7 @@
 
 ### Next Meeting Tasks
 1. **Everyone** - Add dummy Data to the deployed system
-1. **Everyone** - Add individual Contributions to the report
+1. **Everyone** - Add individual Contributions to the [report](https://docs.google.com/document/d/1aLxplOtqlmSzDGAKdgdoFvPrqSN4gZoH6tndOXuETAw/edit#heading=h.w8nrbixk6dco)
 1. **Everyone** - Write to Elif milestone feedback (at least one good thing/at least one bad thing)
 1. Atakan - User Story Creation (User profile, Recommendation, Activity Summary) + SRS Clean up and transfer to Wiki
 2. Burak - Add scenarios and user stories (Content Management)
