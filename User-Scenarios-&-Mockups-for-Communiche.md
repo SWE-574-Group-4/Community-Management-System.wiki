@@ -17,3 +17,8 @@ Then he visits his user profile. He notices the section called “My Badges”. 
 Zeynep is a Communiche member and uses the platform very actively. She is fond of growing plants at her home. She remembers seeing a pdf file that had some tips and tricks regarding indoor gardening; however, she only knows the community’s name, that is “Plant Lovers” and also remembers that the pdf file’s name included “indoor-gardening”.
 
 She uses advanced search to search only in “Plant Lovers” community and in the attachment names as “indoor-gardening”. The search returns two results, from two different users but the content is almost the same: a duplicate content! Zeynep is happy that she found what she was looking for but she is also aware that the community does not approve duplicate content. So, she decides to report the duplicate content. She visits the newer post, and clicks the report button. She selects “duplicate content” as the report reason and shares the link of the earlier post with the same content.
+
+![2-1](https://github.com/user-attachments/assets/8a32dba6-155d-421c-83bd-7c3cad28462b)
+![2-2](https://github.com/user-attachments/assets/b27f064c-853b-4f3c-a48d-b8f371d20bfb)
+![2-3](https://github.com/user-attachments/assets/b58709da-c812-45ea-8003-a25e0d9ad913)
+![2-4](https://github.com/user-attachments/assets/c4125e92-e4bd-4f56-91d1-1bd5a31a3b32)
