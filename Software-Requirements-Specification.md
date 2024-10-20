@@ -83,11 +83,11 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 **Description:** Users should be able to sign up for the system. <br>
 #### High-Level Requirements
-**1.1. Requirement:[Mobile] [Desktop] [573]** The unregistered user shall be able to register to the system easily with the main credentials: username and password <br>
-**1.2. Requirement:[Mobile] [Desktop] [574]** The new user shall see and accept KVKK rules. <br>
-**1.3. Requirement:[Mobile] [Desktop] [573]** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
-**1.4. Requirement:[Mobile] [Desktop] [573]** The new user shall be able to enter other optional information like age, gender, country, email, phone, short bio. <br>
-**1.5. Requirement [Mobile] [Desktop] [574]: The user shall be able to select topics of his/her interests** <br>
+**1.1.[Mobile] [Desktop] [573] Requirement:** The unregistered user shall be able to register to the system easily with the main credentials: username and password <br>
+**1.2.[Mobile] [Desktop] [574]Requirement:** The new user shall see and accept KVKK rules. <br>
+**1.3.[Mobile] [Desktop] [573] Requirement:** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
+**1.4.[Mobile] [Desktop] [573] Requirement:** The new user shall be able to enter other optional information like age, gender, country, email, phone, short bio. <br>
+**1.5.[Mobile] [Desktop] [574] Requirement:** The user shall be able to select topics of his/her interests <br>
 #### Detailed Requirements of User Registration (UR)
 - **UR.1.[Mobile] [Desktop] [573]** When an unregistered user navigates to the application URL the system shall display the login page. 
 - **UR.2.[Mobile] [Desktop] [573]** When an unsigned user navigates to the login page the page shall display the sign up button. 
