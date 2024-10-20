@@ -69,6 +69,10 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **Content Protection for Private Communities:** Content in the private communities must be only available for the community members. <br>
 **Community Protection:** A user cannot post into a community as a visitor. <br>
 **Template Protection:** A user cannot post into a community without filling in mandatory fields in the selected post template.  <br>
+**GDPR Compliance:** The system must comply with GDPR regulations, including: <br>
+- Obtaining explicit user consent for data collection and processing. <br>
+- Providing clear information to users about their data rights, including access, correction, and deletion. <br>
+- Ensuring that users accept GDPR terms during registration. <br>
 
 ### Assumptions & Dependencies
 * The system is in line with the Personal Data Protection Authority laws.
