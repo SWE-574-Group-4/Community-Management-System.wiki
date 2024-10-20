@@ -195,6 +195,10 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **6.4. Requirement:** The user shall be able to accept/decline invitations. <br>
 **6.5. Requirement:** The community must have either public or private. <br>
 **6.6. Requirement:** Private communities shall display title, description. <br>
+**6.7. Requirement:** The system shall allow the community creator to set initial community tags or categories for better discoverability. <br>
+**6.8. Requirement:** The user shall be able to create a community without creating a post template. The post template creation process shall be optional. <br>
+**6.9. Requirement:**  If a user starts to create a post template and decides to cancel, they shall be able to discard the template and navigate back to the Create Community page without saving any changes. <br>
+**6.10. Requirement:** The community creator shall select a label and tag related to that label. <br>
 
 #### Detailed Requirements of Community Creation (ComC)
 - **ComC.1.** While the users are on the main page, they shall click on the create community button to create a community.
@@ -211,6 +215,10 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 - **ComC.12.** While the users are on the Create Community page, they shall click on the save button to save that template after they define at least one template and community rules.
 - **ComC.13.** While the users are on the Create Community page, when they click on the save button the system shall navigate to that community page.
 - **ComC.14.** While the users are on the Create Community page If they do not define at least one template and community rules, the save button shall remain unclickable and greyed out.
+- **ComC.15.**  While the users are on the Create Community page, they shall have the option to set community tags using a tag input field.
+- **ComC.16.** While the users are on the Create Community page, the "Add Template" button shall be optional, and users shall be able to proceed with creating the community without clicking on it.
+- **ComC.17.** While the users are on the Create Template page, they shall see a “Cancel” button, which, when clicked, shall navigate them back to the Create Community page without saving any template information.
+- **ComC.18.** The community creator shall select labels to see tags related to that label while s/he creates a community.  
 
 ### 7. Community Management:
 
