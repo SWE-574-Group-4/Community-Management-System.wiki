@@ -19,11 +19,10 @@ This SRS includes descriptions of the product's functions, constraints, and inte
 **Creator:** Admin of a community. It can be the initial creator of the community or another assigned person by the first one. <br>
 **Moderator:** A user assigned by the creator and responsible for the content in a community. <br>
 **User:** A user that uses the platform. <br>
-**Template:** A certain form of a post. It might contain mandatory and/or non-mandatory fields. <br>
 **Profile:** Users can create a page for represents their information. <br>
 **Standard Search:** Keyword-based search among communities or users. <br>
 **Advanced Search:** Based on the template search. For example, to search posts in a specific community that has an image field. <br>
-**Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <be>
+**Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. It might contain mandatory and/or non-mandatory fields. <be>
 
 ### Labels
 [Mobile] - The requirement is for the Mobile version of the application only <br>
