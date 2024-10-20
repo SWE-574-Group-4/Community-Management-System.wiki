@@ -100,6 +100,9 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 - **UR.10.** When a user is on the sign-up page, if they do not accept the KVKK rules by checking the accept KVKK rules checkbox the system shall display a warning message as "This email address is already registered."
 - **UR.11.** When a user signs up successfully, the system shall navigate to the login screen.
 - **UR.12.** When a user create an account, the user shall be able to delete the account.
+- **UR.13.** When a user signs up successfully, the system shall navigate to the interests selection page.
+- **UR.14.** The system shall store the user’s selected interests after registration.
+
 
 ### 2. User Login:
 
