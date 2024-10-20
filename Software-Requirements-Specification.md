@@ -327,7 +327,7 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 #### High-Level Requirements
 **12.1. Requirement:** The system shall provide suggested people based on user participation.<br>
 **12.2. Requirement:** The system shall provide suggested communities based on user participation.<br>
-#### Detailed Requirements of Suggestions (Su)
+#### Detailed Requirements of Suggestions (SU)
 - **SU.1.** When users are on the main page, the system shall display 5 suggested communities on the left side under the suggested communities header.
 - **SU.2.** When users are on the main page, the system shall display 10 suggested people on the left side under the suggested people header.
 - **SU.3.** When users are on the main page, they shall navigate to that community page by clicking on a community name in the suggested communities on the left side under the suggested communities header.
