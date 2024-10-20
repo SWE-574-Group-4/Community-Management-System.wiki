@@ -83,7 +83,7 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 **Description:** Users should be able to sign up for the system. <br>
 #### High-Level Requirements
 **1.1.[Mobile] [Desktop] [573] Requirement:** The unregistered user shall be able to register to the system easily with the main credentials: username and password <br>
-**1.2.[Mobile] [Desktop] [574]Requirement:** The new user shall see and accept KVKK rules. <br>
+**1.2.[Mobile] [Desktop] [574]Requirement:** The new user shall see and accept GDPR rules. <br>
 **1.3.[Mobile] [Desktop] [573] Requirement:** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
 **1.4.[Mobile] [Desktop] [573] Requirement:** The new user shall be able to enter other optional information like age, gender, country, email, phone, short bio. <br>
 **1.5.[Mobile] [Desktop] [574] Requirement:** The user shall be able to select topics of his/her interests <br>
@@ -91,7 +91,7 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 - **UR.1.[Mobile] [Desktop] [573]** When an unregistered user navigates to the application URL the system shall display the login page. 
 - **UR.2.[Mobile] [Desktop] [573]** When an unsigned user navigates to the login page the page shall display the sign up button. 
 - **UR.3.[Mobile] [Desktop] [573]** When a user clicks on the "Sign Up" button the system shall navigate to the sign-up page.
-- **UR.4.[Mobile] [Desktop] [574]** When a user is on the sign-up page, they shall sign up by entering the username and password, checking the accept KVKK rules checkbox, and clicking on the sign-up button.
+- **UR.4.[Mobile] [Desktop] [574]** When a user is on the sign-up page, they shall sign up by entering the username and password, checking the accept GDPR rules checkbox, and clicking on the sign-up button.
 - **UR.5.[Mobile] [Desktop] [573]** When a user is on the sign-up page, if they provide an existing email address the system shall display a warning message as "This email address is already registered."
 - **UR.6.[Mobile] [Desktop] [573]** When a user is on the sign-up page, if they do not provide an email address the system shall display a warning message as "The email address is missing."
 - **UR.7.[Mobile] [Desktop] [573]** When a user is on the sign-up page, if they do not provide a password the system shall display a warning message as "The password address is missing."
