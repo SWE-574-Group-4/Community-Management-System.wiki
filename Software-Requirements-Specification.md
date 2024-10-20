@@ -144,13 +144,15 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 
 **Description:** Users should be able to create text-based or media-type content within enrolled communities. <br>
 #### High-Level Requirements
-**4.1. Requirement:** A user shall share text-based content when he/she is enrolled in a community that has a template that enables text-based content share. <br>
-**4.2. Requirement:** A user shall share video-based content when he/she is enrolled in a community that has a template that enables video-based content share. <br>
-**4.3. Requirement:** A user shall share audio-based content when he/she is enrolled in a community that has a template that enables audio-based content share. <br>
-**4.4. Requirement:** A user shall share image-based content when he/she is enrolled in a community that has a template that enables image-based content share. <br>
-**4.5. Requirement:** A user shall share geolocation when he/she is enrolled in a community that has a template that enables geolocation content share. <br>
-**4.6. Requirement:** A user shall share date-time content when he/she is enrolled in a community that has a template that enables date-time-based content share. <br>
+**4.1. Requirement:** The user shall share text-based content when he/she is enrolled in a community that has a template that enables text-based content share. <br>
+**4.2. Requirement:** The user shall share video-based content when he/she is enrolled in a community that has a template that enables video-based content share. <br>
+**4.3. Requirement:** The user shall share audio-based content when he/she is enrolled in a community that has a template that enables audio-based content share. <br>
+**4.4. Requirement:** The user shall share image-based content when he/she is enrolled in a community that has a template that enables image-based content share. <br>
+**4.5. Requirement:** The user shall share geolocation when he/she is enrolled in a community that has a template that enables geolocation content share. <br>
+**4.6. Requirement:** The user shall share date-time content when he/she is enrolled in a community that has a template that enables date-time-based content share. <br>
 **4.7. Requirement:** If a user clicks on the share button without filling all the mandatory fields the system shall display an error message. <br>
+**4.8. Requirement:** The user shall select a label and a tag for each post they create. <br>
+
 #### Detailed Requirements for Content Creation (CC)
 - **CC.1.** While there is a text input field the user shall enter a text in lower case.
 - **CC.2.** While there is a text input field the user shall enter a text in upper case.
@@ -162,6 +164,7 @@ UP.6. [573] When users click on the save button on the profile page, the profile
 - **CC.8.** When the user fills in all the mandatory fields and clicks on the create post button, the system shall create a post in that community.
 - **CC.9.** If the user does not fill in at least one mandatory field and clicks on the create post button, the system shall display an error message as "All mandatory fields must be filled."
 - **CC.10.** The system shall display mandatory fields with red.
+- **CC.11.** The user shall select a label first and a tag later related to that label for each post s/he created.
 
 ### 5. Content Management:
 
