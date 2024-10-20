@@ -2,11 +2,15 @@ Google Docs file for an easier collaboration:
 https://docs.google.com/document/d/1HC_wkNmQNYquxO7OQqlBkaaj2gjitTSsnjoqjPu3bKo/edit
 
 # Software Requirements Specification
-## Introduction
-### Purpose
 
+## Introduction
+The Community Management System is a platform that enables users to create and participate in communities, discover relevant information, and engage through features like upvoting, commenting, and posting. The core objective of the application is to foster communication among individuals who share similar interests.
+
+### Purpose
+This document outlines the functional and non-functional requirements for the development of the Community Management System. It serves as a comprehensive guide for developers, designers, and stakeholders, ensuring a clear understanding of the system’s features, functionalities, and performance expectations. Additionally, it establishes a basis for validation, testing, and future enhancements of the platform.
 
 ### Scope
+This SRS includes descriptions of the product's functions, constraints, and interactions within its environment. It specifies both mobile and desktop requirements where applicable.
 
 
 ### Definitions
