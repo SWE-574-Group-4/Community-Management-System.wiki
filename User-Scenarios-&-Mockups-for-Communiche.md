@@ -6,6 +6,12 @@ First, he needs to register to the website. During the registration he is promp
 
 Then he visits his user profile. He notices the section called “My Badges”. He sees that he received a badge that’s called “Ulti-mate”, which is described to be rewarded for his first comment in “Ultimate Frisbee Players Community”. This makes him very happy, and he feels encouraged to be more active in the community.
 
+![1](https://github.com/user-attachments/assets/e47c2b34-1f0b-4c21-9bfb-5fc7dae37887)
+![2](https://github.com/user-attachments/assets/cd065c03-7d25-4dda-a80d-4452eadc4907)
+![3](https://github.com/user-attachments/assets/27b98f4b-80d5-4b8d-a80c-034b9aab7576)
+![4](https://github.com/user-attachments/assets/b737e7e7-b623-4b2a-9636-5ed7a33d45c1)
+![5](https://github.com/user-attachments/assets/0e05915c-e66d-4550-8036-a48dac8ef662)
+
 ## Scenario 2
 
 Zeynep is a Communiche member and uses the platform very actively. She is fond of growing plants at her home. She remembers seeing a pdf file that had some tips and tricks regarding indoor gardening; however, she only knows the community’s name, that is “Plant Lovers” and also remembers that the pdf file’s name included “indoor-gardening”.
