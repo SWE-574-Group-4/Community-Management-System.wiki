@@ -9,7 +9,7 @@ Then he visits his user profile. He notices the section called “My Badges”. 
 ![1](https://github.com/user-attachments/assets/e47c2b34-1f0b-4c21-9bfb-5fc7dae37887)
 ![2](https://github.com/user-attachments/assets/cd065c03-7d25-4dda-a80d-4452eadc4907)
 ![3](https://github.com/user-attachments/assets/27b98f4b-80d5-4b8d-a80c-034b9aab7576)
-![4](https://github.com/user-attachments/assets/b737e7e7-b623-4b2a-9636-5ed7a33d45c1)
+![1-4](https://github.com/user-attachments/assets/1a543a2f-09fb-4c95-b128-2b58e7afb134)
 ![5](https://github.com/user-attachments/assets/0e05915c-e66d-4550-8036-a48dac8ef662)
 
 ## Scenario 2
