@@ -11,13 +11,13 @@
 ## [Week 4 Submission - Project Infrastructure ](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/1)
 - [x] SRS Updated
 - [x] Mockups Updated
-- [ ] CI/CD pipeline set up
+- [x] CI/CD pipeline set up
 - [x] Existing major bugs are reported
 - [ ] The **Main Functionality** is decided and the tasks are distributed among the team (backlog)
 - [x] The roadmap is ready
-- [ ] Cleanup Wiki (remove unnecessary pages/headings)
-- [ ] To check if all issues/PRs are in the correct format
-- [ ] The presentation structure is ready
+- [x] Cleanup Wiki (remove unnecessary pages/headings)
+- [x] To check if all issues/PRs are in the correct format
+- [x] The presentation structure is ready
 
 ## [Week 6 - Main Functionality](https://github.com/SWE-574-Group-4/Community-Management-System/milestone/5)
 - [ ] The **High-Priority Functionality** is developed
