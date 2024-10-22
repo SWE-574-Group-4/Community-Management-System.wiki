@@ -9,9 +9,9 @@
 
 ### Meeting Agenda
 1. Recap
-1. Milestone-1 3 issues are left
-1. Discuss Priority and Size in User stories
-1. Discuss Iteration Planning
+1. Milestone-1 3 issues are still open
+1. Discuss How we will prioritize User stories and from which ones to start
+1. Discuss next Iteration Planning
 1. Assign Tasks
 
 ### Recap of our previous Tasks
