@@ -3,4 +3,4 @@
 - When a user gets rejected content, there should be a notification shown to him
 
 ## Comments directed to other teams:
-- 
+- Wikidata for labels and tags
