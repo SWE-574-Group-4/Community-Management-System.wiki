@@ -13,6 +13,7 @@
 1. Discuss How we will prioritize User stories and from which ones to start
 1. Discuss next Iteration Planning
 1. Assign Tasks
+1. Milestone report
 
 ### Recap of our previous Tasks
 1. **Everyone** - Add dummy Data to the deployed system
