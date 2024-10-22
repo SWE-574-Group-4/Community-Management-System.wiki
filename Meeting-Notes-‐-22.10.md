@@ -50,13 +50,14 @@
 ### Next Meeting Tasks
 - It's time to start Iteration planning!
 - Read all bug issues and then user stories
+- Think about do you want to be front/back
 1. Atakan - 
 2. Burak - 
 3. Elif - Milestone Report Review part
 4. Irem - Report individual contrıbutıon, Private Community?
-5. Mehmet - Report individual contrıbutıon, PWA configuration issues
+5. Mehmet - Report individual contrıbutıon, PWA configuration issues, Report software part
 6. Onur - 
-7. Rashid - 
+7. Rashid - Report spell check and Planning part
 
 ### Meeting Notes
 Iteration planning:
