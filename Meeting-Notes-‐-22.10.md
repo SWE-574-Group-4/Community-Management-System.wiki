@@ -9,6 +9,7 @@
 
 ### Meeting Agenda
 1. Recap
+1. Check report status
 1. Discuss Priority and Size in User stories
 1. Discuss Iteration Planning
 1. Assign Tasks
