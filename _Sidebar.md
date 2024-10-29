@@ -31,6 +31,7 @@
 
 # Coding Guides
 [Git Workflows and Best Practices](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Git-Workflows-and-Best-Practices)
+[Code Review Notes](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Code-Review-Notes)
 
 # Research Notes
 [Research Notes](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Research-Notes)
