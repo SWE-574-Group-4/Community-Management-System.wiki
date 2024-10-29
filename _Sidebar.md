@@ -30,7 +30,7 @@
 [Scenarios](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/User-Scenarios-&-Mockups-for-Communiche) <br>
 
 # Coding Guides
-[Git Workflows and Best Practices](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Git-Workflows-and-Best-Practices)
+[Git Workflows and Best Practices](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Git-Workflows-and-Best-Practices) <br>
 [Code Review Notes](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Code-Review-Notes)
 
 # Research Notes
