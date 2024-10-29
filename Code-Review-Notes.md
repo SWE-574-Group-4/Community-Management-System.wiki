@@ -1,6 +1,3 @@
-* Branches should be created in the project with a suggested format by the system.
-
-
 ### Best Practices for Branching and Project Maintenance
 
 **Branching:**
