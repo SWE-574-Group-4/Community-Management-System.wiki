@@ -1,6 +1,5 @@
 ### Meeting Participants:
-1. Atakan
-2. Burak 
+1. Burak 
 3. Elif
 4. Irem
 5. Mehmet
@@ -9,8 +8,6 @@
 
 ### Meeting Agenda
 1. Recap
-1. Discuss ...
-1. Discuss ...
 1. Assign Tasks
 
 ### Recap of our previous Goals
