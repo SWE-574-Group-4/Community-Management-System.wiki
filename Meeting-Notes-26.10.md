@@ -11,8 +11,8 @@
 
 ### Meeting Agenda
 1. Recap
-1. Discuss bugs for next iteration
 1. Assign Tasks
+
 
 ### Recap of our previous Goals
 - It's time to start Iteration planning!
