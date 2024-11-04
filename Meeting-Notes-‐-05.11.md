@@ -9,11 +9,11 @@
 
 ### Meeting Agenda
 1. Check bugs
-1. Discuss Unit Testing
-1. Exception Handling
+1. Discuss Unit Testing - requirement from professor
+1. Discuss exception Handling - Question from professor
 1. Screenshots of one good community - Enumerated lists - Wikidata
 1. Prioritize the user stories
-1. Assign Tasks
+1. Assign Tasks fro the week
 
 ### Recap of our previous Goals
 1. ...
