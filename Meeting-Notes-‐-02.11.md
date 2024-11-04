@@ -38,3 +38,10 @@
 
 ### Discussion
 Important: Git branch creation from issues and make sure it is always synchronized with origin
+
+Frontend demonstration from Mehmet:
+
+<video width="320" height="240" controls>
+  <source src="https://drive.google.com/file/d/1CN83R7cpkOpSN1eD5YQQZC6l3LafiPSB/view?usp=sharing" type="video/mp4">
+</video>
+
