@@ -39,9 +39,8 @@
 ### Discussion
 Important: Git branch creation from issues and make sure it is always synchronized with origin
 
-Frontend demonstration from Mehmet:
+### Frontend demonstration from Mehmet:
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/c2299108-f47b-449b-b98c-06697d267bb9">
 
-<video width="320" height="240" controls>
-  <source src="https://drive.google.com/file/d/1CN83R7cpkOpSN1eD5YQQZC6l3LafiPSB/view?usp=sharing" type="video/mp4">
-</video>
+[Video Link](https://drive.google.com/file/d/1CN83R7cpkOpSN1eD5YQQZC6l3LafiPSB/view?usp=sharing)
 
