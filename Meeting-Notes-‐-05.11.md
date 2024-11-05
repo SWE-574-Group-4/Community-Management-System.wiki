@@ -16,18 +16,16 @@
 1. Assign Tasks fro the week
 
 ### Recap of our previous Goals
-1. ...
-2. ...
-3. ...
+1. P0 priority bugs that are left: 
+* Remove Post page is displayed empty
+* Fix Privacy Policy button does not work
+* Transfer Ownership does not work
+* Image and map not shown on the post
+* Remove Date of Birth Field Format on Sign-up
+* Remove Forgot Password mechanism is not working, 404 error is received
+* User search does not work
+* Remove DOB does not change on update
 
-### What team has completed
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
 
 ### What is left from the tasks
 1. Atakan - 
