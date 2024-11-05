@@ -28,19 +28,7 @@
 
 
 ### What is left from the tasks
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+- All done, review left
 
 ### Next Meeting Tasks
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+<img width="845" alt="image" src="https://github.com/user-attachments/assets/a8364b81-1bd2-435f-96c1-d3e6ef06e076">
