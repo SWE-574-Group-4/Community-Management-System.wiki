@@ -8,15 +8,10 @@
 7. Rashid
 
 ### Meeting Agenda
-1. Recap
+1. Check the status of the tasks
+1. Turn on the live website version (deploy)
 1. Discuss Community example creation
-1. Assign Tasks
-
-### Recap of our previous Goals
-1. ...
-2. ...
-3. ...
 
 
 ### Next Meeting Tasks
-Feature development. You can see in the Project board
+Feature development. You can see in the Project Board
