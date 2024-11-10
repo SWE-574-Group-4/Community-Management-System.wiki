@@ -15,3 +15,4 @@
 
 ### Next Meeting Tasks
 Feature development. You can see in the Project Board
+<img width="845" alt="image" src="https://github.com/user-attachments/assets/a8364b81-1bd2-435f-96c1-d3e6ef06e076">
