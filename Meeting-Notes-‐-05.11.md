@@ -31,4 +31,5 @@
 - All done, review left
 
 ### Next Meeting Tasks
+Deadline: Tuesday 22:00 <br>
 <img width="845" alt="image" src="https://github.com/user-attachments/assets/a8364b81-1bd2-435f-96c1-d3e6ef06e076">
