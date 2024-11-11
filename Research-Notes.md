@@ -29,6 +29,11 @@ What follow-up actions or further research are recommended based on these findin
 
 ***
 
+### Frontend demonstration from Mehmet:
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/c2299108-f47b-449b-b98c-06697d267bb9">
+
+[Video Link](https://drive.google.com/file/d/1CN83R7cpkOpSN1eD5YQQZC6l3LafiPSB/view?usp=sharing)
+
 ### Recommendations
 Source: [Reddit](https://support.reddithelp.com/hc/en-us/articles/23511859482388-Reddit-s-Approach-to-Content-Recommendations)
 
