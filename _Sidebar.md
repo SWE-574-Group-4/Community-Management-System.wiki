@@ -16,6 +16,8 @@
 [Meeting Notes ‐ 02.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-02.11) <br>
 [Meeting Notes ‐ 05.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.11) <br>
 [Meeting Notes ‐ 09.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-09.11) <br>
+[Meeting Notes ‐ 16.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-16.11) <br>
+
 
 # Project Management
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
