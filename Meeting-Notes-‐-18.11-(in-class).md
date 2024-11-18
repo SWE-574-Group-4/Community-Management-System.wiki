@@ -26,7 +26,7 @@
 
 ### What is left from the tasks
 2. Burak - PR comments for abuse reporting.
-3. Elif - PR comments for badge and notifications
+3. Burak - PR comments for badge and notifications
 4. Irem - PR comments for user following
 6. Onur - PR comments for post tagging.
 
@@ -38,3 +38,5 @@
 5. Mehmet - template search and interest selection
 6. Onur - Deployment and interest selection
 7. Rashid - community labels and interest selection
+8. User scenario
+9. Recommendation logic
