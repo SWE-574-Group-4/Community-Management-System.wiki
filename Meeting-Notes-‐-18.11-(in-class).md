@@ -11,14 +11,16 @@
 
 ### Meeting Agenda
 1. Recap
-1. Discuss ...
-1. Discuss ...
-1. Assign Tasks
+1. Remaining tasks of the previous milestone
+1. New milestone planning
+1. MVP presentation and report planning
 
 ### Recap of our previous Goals
-1. ...
-2. ...
-3. ...
+1. Elif - notifications when badges are earned
+2. Irem - User following backend
+3. Mehmet - Check the rest of PRs
+4. Onur - Create PR and push the code
+5. Rashid - backend part of setting initial community tags or categories for better discoverability
 
 ### What team has completed
 1. Atakan - 
