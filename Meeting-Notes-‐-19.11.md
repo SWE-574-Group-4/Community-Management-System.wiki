@@ -9,8 +9,9 @@
 
 ### Meeting Agenda
 1. Recap
-1. Discuss Presentation and assign a presenter
+1. Discuss the Presentation and assign a presenter one user scenario explanation
 1. We need to create lots of data before the presentation
+1. GitHub presentation for the class (after the MVP)
 1. Assign Tasks
 
 ### Recap of our previous Goals
