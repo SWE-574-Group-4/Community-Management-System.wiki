@@ -27,21 +27,12 @@
 
 ### What team has completed
 1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
-
-### What is left from the tasks
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+2. Burak - PR opened, waiting for approval
+3. Elif - PR opened, waiting for approval
+4. Irem - PR opened, waiting for approval
+5. Mehmet - Checking everyone's PRs
+6. Onur - PR opened, waiting for approval
+7. Rashid - Waiting for Onur's PR, need help in backend
 
 ### Next Meeting Tasks
 1. Atakan - 
@@ -51,3 +42,20 @@
 5. Mehmet - 
 6. Onur - 
 7. Rashid - 
+
+
+### Notes
+### Presentation:
+The presentation should be about the following: 
+- interest selection
+- see home page recommendations
+- open the recommended community and see posts with interests
+- like 10 posts and receive a badge
+- add a post with a tag
+- find an interesting user and follow him
+- find a bad post and make a report (the post should not be visible anymore)
+- Did not find a community about (specific topic) create a community and choose new interests
+
+Admin:
+- log in with the admin and see the abuse report, take an action
+- remove a bad user from community ?
