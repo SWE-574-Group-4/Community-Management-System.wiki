@@ -7,34 +7,23 @@
 7. Rashid
 
 ### Meeting Agenda
-1. Recap
-1. Discuss ...
-1. Discuss ...
-1. Assign Tasks
+1. Check the iteration status
+1. Discuss the next steps
+1. Assign new Tasks
 
-### Recap of our previous Goals
-1. ...
-2. ...
-3. ...
+### Recap of our previous Tasks
+<img width="1002" alt="image" src="https://github.com/user-attachments/assets/bbd6d13e-b404-44a1-bd44-44e4fcc81bc6">
 
 ### What team has completed
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+1. Burak - The reporting part is complete
+3. Elif - Badges functionality complete, created scenario for the presentation
+4. Irem - User following complete but has 1 bug
+5. Mehmet - Open PRs checked
+6. Onur - Selecting a Tag for Each Post complete but needs refactoring
+7. Rashid - Community tags functionality complete, need to merge it with Onur's code
 
-### What is left from the tasks
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
-
+### Meeting Discussion
+Presentation scenario by Elif:
 ### Next Meeting Tasks
 Deadlines:
 - Milestone demo: 24.11.2024 @ 22:00 put on repo. 
