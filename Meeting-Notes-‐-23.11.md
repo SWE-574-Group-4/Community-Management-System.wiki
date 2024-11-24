@@ -24,8 +24,12 @@
 
 ### Meeting Discussion
 Presentation scenario by Elif:
+
+
 ### Next Meeting Tasks
-Deadlines:
+Atakan - prepare the report for the submission
+
+**Deadlines:**
 - Milestone demo: 24.11.2024 @ 22:00 put on repo. 
 - Demo: 25.11.2024 @ 19:00 
 - Milestone report: 28.11.2024 23:50 
