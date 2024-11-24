@@ -56,27 +56,26 @@ _Mention any additional task you have performed that is not listed above._
 ## **Member**: Elif
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
-
+Project Management, Test, Development and Communicator
 ### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
 
-* 
-* 
-* 
+* Bug fixing
+* Feature Development
+* Project Management
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
-
-### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
-
-### Non-code-related significant issues:
+* [Private communities are visible to all users](https://github.com/SWE-574-Group-4/Community-Management-System/issues/36) 
+* [When the post is created, the fields do not have headings](https://github.com/SWE-574-Group-4/Community-Management-System/issues/52)
+* [Earning System-Wide Badges](https://github.com/SWE-574-Group-4/Community-Management-System/issues/68)
 
 ### Pull Requests:
 
+* [#36 private communities are not visible at home page](https://github.com/SWE-574-Group-4/Community-Management-System/pull/119)
+* [52 when the post is created the fields do not have headings](https://github.com/SWE-574-Group-4/Community-Management-System/pull/117)
+* [68 earning system wide badges](https://github.com/SWE-574-Group-4/Community-Management-System/pull/137)
+
 ### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
+_Creation of the demo use case._
 
 ## **Member**: İrem
 
