@@ -156,7 +156,7 @@ _Mention any additional task you have performed that is not listed above._
 ## **Member**: Rashid
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
+My main responsibility was to develop the Community tags logic. Secondary responsibilities included bug resolution, team support and team meetings management.
 
 ### Main contributions: 
 _The overall description of your contributions to the project until Customer Milestone 2._
@@ -166,10 +166,19 @@ _The overall description of your contributions to the project until Customer Mil
 * 
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
+[Let community creator set initial community tags or categories for better discoverability 
+](https://github.com/SWE-574-Group-4/Community-Management-System/issues/89)
+[Community Tags shown to public](https://github.com/SWE-574-Group-4/Community-Management-System/issues/109)
 
 ### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
+For the management-related tasks, we mainly used our meeting notes. You can see some of them here:
+[Meeting Notes - 26.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-26.10) <br>
+[Meeting Notes ‐ 02.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-02.11)<br>
+[Meeting Notes ‐ 05.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.11)<br>
+[Meeting Notes ‐ 09.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-09.11)<br>
+[Meeting Notes ‐ 16.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-16.11)<br>
+[Meeting Notes ‐ 19.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.11)<br>
+[Meeting Notes ‐ 23.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.11)<br>
 
 ### Non-code-related significant issues:
 
