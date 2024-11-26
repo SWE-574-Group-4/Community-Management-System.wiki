@@ -29,6 +29,7 @@
 - Template Search - show a mockup to prof, make sure that is what is needed and start working on it
 - Fix the geolocation bug
 - On the post page, add link to a community
+- On the post, sometimes fields are empty
 
 
 1. Atakan - 
