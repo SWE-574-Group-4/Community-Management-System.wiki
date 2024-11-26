@@ -173,7 +173,7 @@ My main responsibility was to develop the Community tags logic. Secondary respon
 [Community Tags shown to public](https://github.com/SWE-574-Group-4/Community-Management-System/issues/109) <br>
 
 ### Management-related significant issues: 
-For the management-related tasks, we mainly used our meeting notes. You can see some of them here:
+For the management-related tasks, we mainly used our meeting notes. You can see some of them here: <br>
 [Meeting Notes - 26.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-26.10) <br>
 [Meeting Notes ‐ 02.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-02.11)<br>
 [Meeting Notes ‐ 05.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.11)<br>
