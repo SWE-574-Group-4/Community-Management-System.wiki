@@ -31,17 +31,13 @@ _Mention any additional task you have performed that is not listed above._
 ## **Member**: Burak
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
-
-### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
-
-* 
-* 
-* 
+_Development, Mockups
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
+* [Reporting an abuse as a member #84](https://github.com/SWE-574-Group-4/Community-Management-System/issues/84)
+* [Listing the complaints of abuse reported by the members on the dashboard as admin and moderator #85](https://github.com/SWE-574-Group-4/Community-Management-System/issues/85)
+* [Fix Privacy Policy button does not work #56](https://github.com/SWE-574-Group-4/Community-Management-System/issues/56)
+* [Fix Terms and Conditions button does not work #55](https://github.com/SWE-574-Group-4/Community-Management-System/issues/55)
 
 ### Management-related significant issues: 
 _Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
@@ -49,6 +45,10 @@ _Your issues (that you have resolved or reviewed significantly) that contribute 
 ### Non-code-related significant issues:
 
 ### Pull Requests:
+
+* [84 reporting an abuse as a member](https://github.com/SWE-574-Group-4/Community-Management-System/pull/141)
+* [[#56] Fix privacy policy button does not work](https://github.com/SWE-574-Group-4/Community-Management-System/pull/125)
+* [#55 Fix Terms and Conditions button does not work](https://github.com/SWE-574-Group-4/Community-Management-System/pull/118)
 
 ### Additional Information:  
 _Mention any additional task you have performed that is not listed above._
