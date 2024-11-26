@@ -164,16 +164,13 @@ _Mention any additional task you have performed that is not listed above._
 My main responsibility was to develop the Community tags logic. Secondary responsibilities included bug resolution, team support and team meetings management.
 
 ### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
-
-* 
-* 
-* 
+* Created Community tags frontend and backend
+* Created 7 meeting note pages
+* Overall monitoring of some PRs and the progress
 
 ### Code-related significant issues: 
-[Let community creator set initial community tags or categories for better discoverability 
-](https://github.com/SWE-574-Group-4/Community-Management-System/issues/89)
-[Community Tags shown to public](https://github.com/SWE-574-Group-4/Community-Management-System/issues/109)
+[Let community creator set initial community tags or categories for better discoverability](https://github.com/SWE-574-Group-4/Community-Management-System/issues/89) <br>
+[Community Tags shown to public](https://github.com/SWE-574-Group-4/Community-Management-System/issues/109) <br>
 
 ### Management-related significant issues: 
 For the management-related tasks, we mainly used our meeting notes. You can see some of them here:
@@ -185,9 +182,6 @@ For the management-related tasks, we mainly used our meeting notes. You can see 
 [Meeting Notes ‐ 19.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.11)<br>
 [Meeting Notes ‐ 23.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.11)<br>
 
-### Non-code-related significant issues:
-
 ### Pull Requests:
-
-### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
+https://github.com/SWE-574-Group-4/Community-Management-System/pull/150 <br>
+https://github.com/SWE-574-Group-4/Community-Management-System/pull/148 <br>
