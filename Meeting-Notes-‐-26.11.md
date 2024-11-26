@@ -27,7 +27,8 @@
 - Include the bronze/silver/gold tier for each badge
 - Label tags should be from WikiData API.
 - Template Search - show a mockup to prof, make sure that is what is needed and start working on it
-- Fix geolocation bug
+- Fix the geolocation bug
+- On the post page, add link to a community
 
 
 1. Atakan - 
