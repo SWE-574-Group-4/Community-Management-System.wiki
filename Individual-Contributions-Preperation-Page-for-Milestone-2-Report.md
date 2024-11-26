@@ -30,8 +30,14 @@ _Mention any additional task you have performed that is not listed above._
 
 ## **Member**: Burak
 
-**Responsibilities**: 
-_Development, Mockups
+**Responsibilities:** My main responsibilities in the project is to overview the documentation and mock ups, and additionally to support communication and project management.
+
+### Main contributions: 
+
+* Created Terms & Conditions page
+* Created Privacy Policy page
+* Implemented report functionality, in both front and back ends
+* Assisted identification and fixing of bugs related to badges 
 
 ### Code-related significant issues: 
 * [Reporting an abuse as a member #84](https://github.com/SWE-574-Group-4/Community-Management-System/issues/84)
@@ -39,19 +45,19 @@ _Development, Mockups
 * [Fix Privacy Policy button does not work #56](https://github.com/SWE-574-Group-4/Community-Management-System/issues/56)
 * [Fix Terms and Conditions button does not work #55](https://github.com/SWE-574-Group-4/Community-Management-System/issues/55)
 
-### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
+### Management-related significant issues:
+* [Create User Scenarios & Mockups for Documentation](https://github.com/SWE-574-Group-4/Community-Management-System/issues/55)
 
 ### Non-code-related significant issues:
+-
 
 ### Pull Requests:
-
 * [84 reporting an abuse as a member](https://github.com/SWE-574-Group-4/Community-Management-System/pull/141)
 * [[#56] Fix privacy policy button does not work](https://github.com/SWE-574-Group-4/Community-Management-System/pull/125)
 * [#55 Fix Terms and Conditions button does not work](https://github.com/SWE-574-Group-4/Community-Management-System/pull/118)
 
 ### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
+-
 
 ## **Member**: Elif
 
