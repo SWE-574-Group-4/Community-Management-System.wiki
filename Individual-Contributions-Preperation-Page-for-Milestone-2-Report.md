@@ -86,27 +86,34 @@ _Creation of the demo use case._
 ## **Member**: İrem
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
+Documentation, mock ups, testing, development
 
 ### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
 
-* 
-* 
-* 
+* Mock up screens of some features
+* Feature development(Frontend-backend)
+* Bug fixing
+* User testing if some of the bugs are actually bugs.
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
-
-### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
+* [User Following](https://github.com/SWE-574-Group-4/Community-Management-System/issues/107)
+* [User search does not work](https://github.com/SWE-574-Group-4/Community-Management-System/issues/58)
+* [Remove Post page is displayed empty](https://github.com/SWE-574-Group-4/Community-Management-System/issues/61)
 
 ### Non-code-related significant issues:
+* Creation of Abuse Report mockup
+* Creating issues with acceptance criteria after finding bugs as a team.
 
 ### Pull Requests:
+* [Add is_followed field to UserResponseType and ProfileType](https://github.com/SWE-574-Group-4/Community-Management-System/pull/138)
+* [User search does not work](https://github.com/SWE-574-Group-4/Community-Management-System/pull/128)
+* [Remove page on navbar](https://github.com/SWE-574-Group-4/Community-Management-System/pull/123)
 
 ### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
+Testing if some issues created as a bug are actually a bug or not.
+* [User Profile - Displaying and Interacting with Communities #103](https://github.com/SWE-574-Group-4/Community-Management-System/issues/103)
+* [User Profile - Modifying Personal information #100](https://github.com/SWE-574-Group-4/Community-Management-System/issues/100)
+* [User Profile - Invitations Display #102](https://github.com/SWE-574-Group-4/Community-Management-System/issues/102)
 
 ## **Member**: Mehmet
 
