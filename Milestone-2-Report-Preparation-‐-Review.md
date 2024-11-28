@@ -219,6 +219,9 @@ We have continued meeting 3 times a week during this milestone. We use this repo
  - Additionally, feedbacks regarding user interaction, user engagement and badge system are noted, and discussed on our next meeting on Tuesday after the demonstration. First of all, we plan to improve our badge system by introducing several new badges, and a tier system within badges that require elevated goals for each tier.
  - User engagement and user experience will be our main concern through final iteration, for that we plan to co-operate more for each task to improve our decision making process, and spend more time on Communiche to reveal possible reshapes to existing issues & nice-to-have features.
  - Updates that are mentioned above are going to slightly change our existing issues, but the project plan is going to be mostly the same.
+
+## Mobile application instructions
+* Please click on this [link](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Mobile-Instructions) for a detailed instruction
  
 
 ## Individual Contributions
