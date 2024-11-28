@@ -20,6 +20,7 @@
 6. Testing
 
 Useful Links:
+* [Milestone 2 Report](https://github.com/SWE-574-Group-4/Community-Management-System/blob/dev/reports/m2.group4.md)
 * [Repository Link](https://github.com/SWE-574-Group-4/Community-Management-System)
 * [Repository Wiki](https://github.com/SWE-574-Group-4/Community-Management-System/wiki)
 * [Mobile Application Instructions](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Mobile-Instructions)
