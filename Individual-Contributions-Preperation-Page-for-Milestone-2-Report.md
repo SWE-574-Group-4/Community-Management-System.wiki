@@ -143,27 +143,33 @@ _Mention any additional task you have performed that is not listed above._
 ## **Member**: Onur
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
+Managing infrastructure (Jenkins, AWS, prod DB, deployments), backend and frontend developments.
 
 ### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
 
-* 
-* 
-* 
+* Signup page improvement 
+* Post tag selection
+* Interest selection
+* Get domain name(communiche.site), SSL-reverse proxy(nginx) configurations. 
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
+
+* [Mandatory fields are not highlighted on the signup page #57](https://github.com/SWE-574-Group-4/Community-Management-System/issues/57)
+* [User cannot see comments without adding a new one #60](https://github.com/SWE-574-Group-4/Community-Management-System/issues/60)
+* [Interests Selection on Sign-Up #72](https://github.com/SWE-574-Group-4/Community-Management-System/issues/72)
+* [Selecting a Tag for Each Post #80](https://github.com/SWE-574-Group-4/Community-Management-System/issues/80)
+
 
 ### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
 
 ### Non-code-related significant issues:
+* [Serving the API through SSL #144](https://github.com/SWE-574-Group-4/Community-Management-System/issues/144)
 
 ### Pull Requests:
 
+* [Pull Requests](https://github.com/SWE-574-Group-4/Community-Management-System/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed)
+
 ### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
 
 ## **Member**: Rashid
 
