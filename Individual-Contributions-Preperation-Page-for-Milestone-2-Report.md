@@ -167,7 +167,7 @@ Managing infrastructure (Jenkins, AWS, prod DB, deployments), backend and fronte
 
 ### Pull Requests:
 
-* [Pull Requests](https://github.com/SWE-574-Group-4/Community-Management-System/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed)
+* [Pull Requests](https://github.com/SWE-574-Group-4/Community-Management-System/pulls?q=author%3Actrlaltkurt)
 
 ### Additional Information:  
 
