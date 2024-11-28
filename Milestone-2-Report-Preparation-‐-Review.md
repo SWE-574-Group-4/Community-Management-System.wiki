@@ -337,21 +337,30 @@ Testing if some issues created as a bug are actually a bug or not.
 
 ## **Member**: Mehmet
 
-**Review and Quality Assurance**
+**Responsibilities:**
 
-* Thoroughly reviewed all tasks before merging to ensure high quality standards.
+* Review and Quality Assurance
+* Feature Implementation
+* Deployment and Infrastructure
+
+**Main Contributions:**
+
+* Reviewed all tasks before merging to maintain high code quality.
 * Provided constructive feedback and suggestions for improvement.
-
-**Feature Implementation**
-
-* Developed a template search functionality to enhance user experience.
-* Created detailed mobile setup instructions to facilitate easy deployment.
-
-**Deployment and Infrastructure**
-
+* Developed a template search feature to enhance user experience.
+* Created detailed mobile setup instructions for easy deployment.
 * Successfully deployed the frontend application to production.
-* Deployed the mobile app to ensure accessibility on various devices. 
+* Deployed the mobile app for accessibility on various devices.
 
+**Pull Requests:**
+
+* https://github.com/SWE-574-Group-4/Community-Management-System/pull/154
+* https://github.com/SWE-574-Group-4/Community-Management-System/pull/142
+* https://github.com/SWE-574-Group-4/Community-Management-System/pull/157
+* https://github.com/SWE-574-Group-4/Community-Management-System/pull/155
+* https://github.com/SWE-574-Group-4/Community-Management-System/pull/134
+
+**Additional Information:**
 
 ## **Member**: Onur
 
