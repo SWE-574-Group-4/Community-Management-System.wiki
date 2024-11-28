@@ -224,4 +224,20 @@ We have continued meeting 3 times a week during this milestone. We use this repo
 ## Individual Contributions
 
 
-TO BE ADDED
+### MEHMET EYUPOGLU
+
+**Review and Quality Assurance**
+
+* Thoroughly reviewed all tasks before merging to ensure high quality standards.
+* Provided constructive feedback and suggestions for improvement.
+
+**Feature Implementation**
+
+* Developed a template search functionality to enhance user experience.
+* Created detailed mobile setup instructions to facilitate easy deployment.
+
+**Deployment and Infrastructure**
+
+* Successfully deployed the frontend application to production.
+* Deployed the mobile app to ensure accessibility on various devices. 
+
