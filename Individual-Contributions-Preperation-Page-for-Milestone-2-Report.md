@@ -6,27 +6,25 @@ Remove the italic parts and fill in the information suitable.
 ## **Member**: Atakan
 
 **Responsibilities**: 
-_The overall description of responsibilities assigned to you_
+My main responsibilities for this milestone was to assist in remaining bugfixes, create testing infrastructure for unit testing and generate test reports, and also preparation of Milestone 2 Report.
 
 ### Main contributions: 
-_The overall description of your contributions to the project until Customer Milestone 2._
-
-* 
-* 
-* 
+* I have closed some open bugfix issues e.g. related with Date of Birth fields, that was not completed fully at the end of milestone 1.
+* I have created tests folder, introduced new requirements related to tests (pytest and pytest-cov).
+* I have created 45 Unit & Integration tests that cover most of our backend API Calls.
+* I have created test report and coverage reports to be documented before we implement automated testing in CI/CD Pipeline.
 
 ### Code-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the code base demonstrated during the demo._
+* [Remove Date of Birth Field Format on Sign-up](https://github.com/SWE-574-Group-4/Community-Management-System/issues/98)
+* [Unit Testing](https://github.com/SWE-574-Group-4/Community-Management-System/issues/146)
 
 ### Management-related significant issues: 
-_Your issues (that you have resolved or reviewed significantly) that contribute to the management of the project_
-
-### Non-code-related significant issues:
+* [Second MVP Report](https://github.com/SWE-574-Group-4/Community-Management-System/issues/145)
 
 ### Pull Requests:
-
+* [Unit Testing PR](https://github.com/SWE-574-Group-4/Community-Management-System/pull/160)
 ### Additional Information:  
-_Mention any additional task you have performed that is not listed above._
+I have created necessary pages for individual contribution preparation and reminded my team members of the requirements and deadlines.
 
 ## **Member**: Burak
 
