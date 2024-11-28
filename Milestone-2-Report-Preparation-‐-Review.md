@@ -343,7 +343,7 @@ Testing if some issues created as a bug are actually a bug or not.
 * Feature Implementation
 * Deployment and Infrastructure
 
-**Main Contributions:**
+### Main Contributions:
 
 * Reviewed all tasks before merging to maintain high code quality.
 * Provided constructive feedback and suggestions for improvement.
@@ -352,7 +352,7 @@ Testing if some issues created as a bug are actually a bug or not.
 * Successfully deployed the frontend application to production.
 * Deployed the mobile app for accessibility on various devices.
 
-**Pull Requests:**
+### Pull Requests:
 
 * https://github.com/SWE-574-Group-4/Community-Management-System/pull/154
 * https://github.com/SWE-574-Group-4/Community-Management-System/pull/142
@@ -360,7 +360,7 @@ Testing if some issues created as a bug are actually a bug or not.
 * https://github.com/SWE-574-Group-4/Community-Management-System/pull/155
 * https://github.com/SWE-574-Group-4/Community-Management-System/pull/134
 
-**Additional Information:**
+### Additional Information:
 
 ## **Member**: Onur
 
