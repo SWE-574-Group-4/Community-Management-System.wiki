@@ -17,7 +17,7 @@
 3. Elif - 
 4. Irem - 
 5. Mehmet - 
-6. Onur - Interest selection backend part 
+6. Onur - Interest selection backend part almost done, WikiData API
 7. Rashid - 
 
 ### What is left from the tasks
@@ -26,7 +26,7 @@
 3. Elif - Community specific badges
 4. Irem - 
 5. Mehmet - 
-6. Onur - 
+6. Onur - Home Feed Recommendation
 7. Rashid - Interest selection frontend part
 
 ### Discussion
