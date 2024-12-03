@@ -32,3 +32,4 @@
 ### Discussion
 Enumerated types - Do we need it or not? But it is important to note that just 2 weeks left. Let's add it to the backlog and prioritize.
 Bug found: When creating a community template, the form does not fit
+Activity Stream?
