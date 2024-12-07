@@ -8,9 +8,9 @@
 7. Rashid
 
 ### Meeting Agenda
+1. Discuss Interest selection form
+1. Discuss WikiData API
 1. Recap
-1. Discuss ...
-1. Discuss ...
 1. Assign Tasks
 
 ### Recap of our previous Goals
