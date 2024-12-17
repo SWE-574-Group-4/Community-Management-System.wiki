@@ -23,6 +23,7 @@
 7. Explore page
 8. Interest Selection form when registering user
 9. Presentation story
+10. Testing
 
 ### What team has completed
 1. Atakan - 
@@ -43,10 +44,16 @@
 7. Rashid - Community tags connected to the recommendation mechanisms
 
 ### Next Meeting Tasks
-1. Atakan - Geolocation
-2. Burak - Geolocation support?
+1. Atakan - Geolocation? Or Unit Testing
+2. Burak - 
 3. Elif - Check custom badges PR
 4. Irem - Geolocation support?
-5. Mehmet - Template specific search
+5. Mehmet - Template specific search and Advanced Search for the ranges
 6. Onur - Recommendation mechanism API fixes
 7. Rashid - Community tags connected to the recommendation mechanisms
+
+### Notes
+Report preparation: 
+- Diagrams, designs, etc
+- Contributions
+- Tests
