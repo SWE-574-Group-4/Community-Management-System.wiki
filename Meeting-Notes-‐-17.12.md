@@ -43,10 +43,10 @@
 
 ### Next Meeting Tasks
 1. Atakan - Geolocation? Or Unit Testing
-2. Burak - 
+2. Burak - Template specific search help
 3. Elif - Check custom badges PR
 4. Irem - Geolocation support?
-5. Mehmet - Template specific search and Advanced Search for the ranges
+5. Mehmet - 
 6. Onur - Recommendation mechanism API fixes, Deployment
 7. Rashid - Community tags connected to the recommendation mechanisms
 
