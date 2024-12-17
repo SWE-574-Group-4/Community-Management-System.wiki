@@ -26,27 +26,27 @@
 
 ### What team has completed
 1. Atakan - 
-2. Burak - 
-3. Elif - 
+2. Burak - 4. Custom badges
+3. Elif - 4. Custom badges
 4. Irem - 2. Community detail and rules page
 5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+6. Onur - Recommendation mechanism works on local
+7. Rashid - Community tags work with hard-coded data for now
 
 ### What is left from the tasks
-1. Atakan - 
+1. Atakan - Geolocation
 2. Burak - 
-3. Elif - 
+3. Elif - Check custom badges PR
 4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+5. Mehmet - Template specific search
+6. Onur - Recommendation mechanism API fixes
+7. Rashid - Community tags connected to the recommendation mechanisms
 
 ### Next Meeting Tasks
-1. Atakan - 
-2. Burak - 
-3. Elif - 
-4. Irem - 
-5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+1. Atakan - Geolocation
+2. Burak - Geolocation support?
+3. Elif - Check custom badges PR
+4. Irem - Geolocation support?
+5. Mehmet - Template specific search
+6. Onur - Recommendation mechanism API fixes
+7. Rashid - Community tags connected to the recommendation mechanisms
