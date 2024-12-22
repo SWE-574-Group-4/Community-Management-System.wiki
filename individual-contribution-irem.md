@@ -46,6 +46,25 @@ Development, User Acceptance Testing, Bug Fixing, Mock ups, Documentation, Bug i
 * [Add followers and followings functionality with UI components #175](https://github.com/SWE-574-Group-4/Community-Management-System/pull/175)
 
 **Code explanations:** <br>
+* Issue description: The user following/unfollowing system in this project helps users easily manage their social connections. Users can follow or unfollow others and see lists of their followers and followings.
+* Backend system: The backend, built with Django REST Framework, provides APIs to handle follow actions, check follow status, and retrieve follower and following lists. It uses models and serializers to organize the data. 
+
+*Frontend System: The frontend, made with React and TypeScript, includes a FollowButton component that updates dynamically and shows error messages if something goes wrong.
+Click username to reach follow button.
+![Screenshot 2024-12-22 at 20 29 12](https://github.com/user-attachments/assets/e5e09cb4-8bc8-461c-a2b8-fc24c43b3e25)
+ Click follow button to follow user
+![Screenshot 2024-12-22 at 20 29 39](https://github.com/user-attachments/assets/cfe8c2f9-fc8e-49dc-a0b3-2b525bd8ce2f)
+Click unfollow button to unfollow user
+![Screenshot 2024-12-22 at 20 30 49](https://github.com/user-attachments/assets/1c781090-eed3-4c11-b584-d2c2f3cb6972)
+Go to my following section from profile page by clicking from right top corner
+![Screenshot 2024-12-22 at 20 31 40](https://github.com/user-attachments/assets/332e656b-79bb-46a3-b9a6-31f5f5218ce6)
+My following list.
+![Screenshot 2024-12-22 at 20 32 28](https://github.com/user-attachments/assets/023b2fcb-67b8-44cb-bf76-a3d249ba21f7)
+You see My following list from settings bu clicking the related tab
+![Screenshot 2024-12-22 at 20 34 09](https://github.com/user-attachments/assets/7fe0959c-76d4-4d2e-9b99-c96ef627f80f)
+I have created Followers section as well work as following system.
+![Screenshot 2024-12-22 at 20 37 15](https://github.com/user-attachments/assets/c4a3e272-84e0-4be2-acdd-98d78d29ede9)
+
 
 **2. Feature name:** ...brief description... <br>
 **The related requirements:**<br>
