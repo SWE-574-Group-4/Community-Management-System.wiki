@@ -336,7 +336,7 @@ Mobile Installation Instructions can be found here: [https://github.com/SWE-574-
 
 ### Test Results
 Unit Test Results can be found here: [https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Unit-Test-Results](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Unit-Test-Results)
-User Test Results can be found here: **TBD ADD URL**
+User Test Results can be found here: https://docs.google.com/document/d/16vhDlSMykXoOQEh6AOBDnGdHb3oMy5SOXQzlnFPjcio/edit?tab=t.0
 
 ### Individual Contributions
 ## Member: Rashid
