@@ -1,4 +1,4 @@
-## Member: Gaitov Rashid
+## Member:
 ### Responsibilities:
 Iteration tracking, team meeting management, code reviews and development of multiple features (listed below)
 
