@@ -18,12 +18,12 @@ This is a web and mobile application that allows users to create, join, and expl
 |Task|Responsible|Substitutes|
 |--|--|--|
 |Requirements, Test | Elif, İrem | 
-|Frontend and Mobile Development | Mehmet, Rashid | Atakan |
-|Backend Development | Atakan, Onur | Mehmet |
+|Frontend and Mobile Development | Mehmet | Atakan, Rashid |
+|Backend Development | Atakan, Onur | Mehmet, Burak |
 |Mockups | Mehmet, Burak | Elif, İrem |
 |DevOps | Onur | Atakan, Mehmet |
-|Project Management | Elif | Burak, Mehmet |
+|Project Management | Elif, Rashid | Burak, Mehmet |
 |Communicator | Elif | Burak, Rashid |
-|Documentation | Burak, Rashid |
+|Documentation | Burak, Rashid, Atakan, Elif |
 
 
