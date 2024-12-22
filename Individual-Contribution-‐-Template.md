@@ -18,14 +18,9 @@ Iteration tracking, team meeting management, code reviews and development of mul
 
 **Code explanations:** <br>
 
-**2. Feature name:** ...brief description...
-
+**2. Feature name:** ...brief description... <br>
 **The related requirements:**<br>
-* Requirement 1
-
 **The related issue URLs:**<br>
-...
-
 **The URL to the relevant content (code):**<br>
 **Code explanations:**<br>
 
