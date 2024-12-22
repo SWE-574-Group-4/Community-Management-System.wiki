@@ -41,7 +41,7 @@ Post tags in Communiche are a key feature I contributed to by integrating a dyna
 * [Interests Selection on Sign-Up](https://github.com/SWE-574-Group-4/Community-Management-System/issues/72)
 
 **The URL to the relevant content (code):**<br>
-* [Add post tags](https://github.com/SWE-574-Group-4/Community-Management-System/pull/184)
+* [Add recommendation mechanism&interest selection](https://github.com/SWE-574-Group-4/Community-Management-System/pull/184)
 * [Recommendationfix](https://github.com/SWE-574-Group-4/Community-Management-System/pull/190)
 
 
@@ -56,7 +56,7 @@ The system is designed to be adaptive, updating recommendations in real time as 
 * 14.1.[Mobile][Desktop][574] Requirement: The system shall recommend communities, posts, and users to users based on their activity and preferences.
 
 **The related issue URLs:**<br>
-* [Interests Selection on Sign-Up](https://github.com/SWE-574-Group-4/Community-Management-System/issues/110)
+* [Display Recommended Communities and Posts](https://github.com/SWE-574-Group-4/Community-Management-System/issues/110)
 
 **The URL to the relevant content (code):**<br>
 * [Recommendationfix](https://github.com/SWE-574-Group-4/Community-Management-System/pull/190)
@@ -72,28 +72,35 @@ The system is designed to be adaptive, updating recommendations in real time as 
 ### Code Review:
 **Clearly answer the following questions by specifying:**<br>
 * – Whose code you reviewed by indicating the name of your team member and the code you reviewed. Provide the relevant pull request, code review, and conversation.
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/155
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/154
-* – 
-* – 
-* – 
-* – 
-* – 
-* – 
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/155 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/154 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/142 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/140 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/122 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/97 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/92 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/81 (Mehmet Eyüboğlu)
+<br>I reviewed infrastructure related pull requests. 
 
-
-* – Explain what happened as a result of the code reviews you provided. Describe the review interaction and the resulting code.
-* – For each code review you received, describe its nature (problems,status, etc.) and how you addressed them.
 
 ### Pull Requests (MAJOR)
 …
+* [Add post tags](https://github.com/SWE-574-Group-4/Community-Management-System/pull/140)
+* [Add recommendation mechanism&interest selection](https://github.com/SWE-574-Group-4/Community-Management-System/pull/184)
+* [Recommendationfix](https://github.com/SWE-574-Group-4/Community-Management-System/pull/190)
 
 ### Table of Issues:
-| Issue Title       | URL                          | Type (Created/Assigned) |
-|-------------------|------------------------------|--------------|
-| Example Issue 1   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Created      |
-| Example Issue 2   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Assigned     |
-| Example Issue 3   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Created   |
+| Issue Title                                   | URL                                                                 | Type       |
+|----------------------------------------------|---------------------------------------------------------------------|------------|
+| Milestone 1 Deliverable Report               | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/64)  | Assigned   |
+| Demo Preparation                             | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/65)  | Assigned   |
+| Issue Templates                              | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/3)   | Assigned   |
+| Set up CI/CD pipeline                        | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/8)   | Assigned   |
+| Run Development Environment                  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/15)  | Assigned   |
+| Serving the API through SSL                  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/144) | Assigned   |
+| Selecting a Tag for Each Post                | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/80)  | Assigned   |
+| Interests Selection on Sign-Up               | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/72)  | Assigned   |
+| Display Recommended Communities and Posts    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/110) | Assigned   |
 
 ### Other:
 _Describe any other work you performed (if applicable)._
