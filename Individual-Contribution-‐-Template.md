@@ -13,7 +13,7 @@ Iteration tracking, team meeting management, code reviews and development of mul
 **The related issue URLs:**<br>
 [Final Submission](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195)
 
-**The URL to the relevant content (code):** (related Pull request or a document)<br>
+**The URL to the relevant content (code):**<br>
 [PR #195](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195)
 
 **Code explanations:** <br>
