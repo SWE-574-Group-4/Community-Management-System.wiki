@@ -83,7 +83,7 @@ DO WE EVEN NEED SUCH INFORMTION?
 ### Status of Deployment
 
 - Communiche App is deployed and can be accessed at: https://communiche.vercel.app/home
-- Application components are dockerized and currently running on cloud instance. **(do we need to populate here?)**
+- Application components are dockerized and currently running on cloud instance.
 ### Project Overview
 
 The **Communiche App** was conceptualized as a feature-rich platform designed to connect individuals with shared interests, enabling users to create and participate in communities, engage with posts, upvote, comment, and discover relevant information. The project aimed to deliver a system that integrates social, community-driven interactions with advanced features such as user profiles, community management, content creation and gamification features such as badges.
