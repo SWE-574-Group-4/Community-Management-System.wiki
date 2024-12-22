@@ -8,7 +8,7 @@ Development, User Acceptance Testing, Bug Fixing, Mock ups, Documentation, Bug i
 * [User search does not work](https://github.com/SWE-574-Group-4/Community-Management-System/issues/58)
 * [Remove Post page is displayed empty](https://github.com/SWE-574-Group-4/Community-Management-System/issues/61)
 
-Non-code-related significant issues:
+### Non-code-related significant issues:
 * User acceptance test case creation and run with deployed system
 * Bug reporting of final system
 * Requirements creation (https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Software-Requirements-Specification)
@@ -16,24 +16,8 @@ Non-code-related significant issues:
 * Creating issues with acceptance criteria after finding bugs as a team.
 * Creation of labels 
 
+### User Following/Unfollowing Mechanism
 **The related requirements:**<br>
-* Requirement 1
-* Requirement 2
-* Requirement 3
-
-**The related issue URLs:**<br>
-* [Final Submission](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195)
-
-**The URL to the relevant content (code):**<br>
-* [PR #195](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195)
-
-**Code explanations:** <br>
-
-**2. Feature name:** ...brief description... <br>
-**The related requirements:**<br>
-Description: Users should be able to follow other users on the platform.
-
-Requirements List
 * High-Level Requirements:
 * 9.1: The user shall follow other users. (Status: Completed)
 * 9.2: The user shall be able to view a list of users they are following and followers. (Status: Completed)
@@ -52,6 +36,22 @@ Requirements List
 * FP.1.8: While the user is viewing their profile page, they shall be able to click on a "Followers" tab to see a list of users who are following them. (Status: Not Completed)
 * FP.1.9: While the user is viewing another user's profile page, they shall click on the "Unfollow" button to unfollow that user. (Status: Completed)
 * FP.1.10: While the user is viewing another user's profile page, the system shall change the "Following" button to "Follow" when the user successfully unfollows that profile. (Status: Completed)
+
+**The related issue URLs:**<br>
+* [User Following](https://github.com/SWE-574-Group-4/Community-Management-System/issues/107)
+
+**The URL to the relevant content (code):**<br>
+* [PR #195](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195)
+* [Add is_followed field to UserResponseType and ProfileType](https://github.com/SWE-574-Group-4/Community-Management-System/pull/138)
+* [Add followers and followings functionality with UI components #175](https://github.com/SWE-574-Group-4/Community-Management-System/pull/175)
+
+**Code explanations:** <br>
+
+**2. Feature name:** ...brief description... <br>
+**The related requirements:**<br>
+Description: Users should be able to follow other users on the platform.
+
+
 
 
 
