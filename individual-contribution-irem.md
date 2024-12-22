@@ -67,14 +67,13 @@ I have created Followers section as well work as following system.
 ![Screenshot 2024-12-22 at 20 37 15](https://github.com/user-attachments/assets/c4a3e272-84e0-4be2-acdd-98d78d29ede9)
 
 
-**2. Feature name:** ...brief description... <br>
+**2. Community rules:** Community rule feature is necessary before creating a community for a safe community. It is created and edited by community owner/moderator <br>
 **The related requirements:**<br>
-
-
-
-
-
-
+* 7.2. Requirement[Mobile] [Desktop] [573]: A community creator shall create custom community rules. Completed
+* ComC.10.[Mobile] [Desktop] [573]: While the users are on the Create Community page, they shall enter the community rules into the community rules text field by using English letters and numbers.
+* ComC.11.[Mobile] [Desktop] [573]: While the users are on the Create Community page If they enter a text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out. NotCompleted
+* ComC.12.[Mobile] [Desktop] [573]: While the users are on the Create Community page, they shall click on the save button to save that template after they define at least one template and community rules. HalfCompleted (Community rules part is completed.)
+* ComC.14.[Mobile] [Desktop] [573]: While the users are on the Create Community page If they do not define at least one template and community rules, the save button shall remain unclickable and greyed out. NotCompleted
 
 **The related issue URLs:**<br>
 * [Community rules](https://github.com/SWE-574-Group-4/Community-Management-System/issues/176)
@@ -85,7 +84,6 @@ I have created Followers section as well work as following system.
 he Rules feature in this React project shows community rules in a simple and clear way. It gets the rules from the backend and displays them in a nice card format. It uses React tools like useState to store the rules and useEffect to fetch the latest rules when needed.
 In backend, I needed to change model file by adding rule section, because the backend database must store the rules for each community. Also, I added rule in serializer too. Adding the rule in the serializer was necessary to convert the rule data from the database into a format that the API can send to the frontend.
 
-### Documentation
 ### Demo 
 Create rules while creating community
 (Sc
@@ -110,9 +108,15 @@ Rules can be seen from Rules tab as well:
 ### Table of Issues:
 | Issue Title       | URL                          | Type (Created/Assigned) |
 |-------------------|------------------------------|--------------|
-| Example Issue 1   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Created      |
-| Example Issue 2   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Assigned     |
-| Example Issue 3   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195 )  | Created   |
+| Community rules | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/176 )  | Created & Assigned      |
+| User Following  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/107 )  | Created & Assigned      |
+| User search does not work   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/58 )  | Created & Assigned    |
+| Remove Post page is displayed empty | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/61 )  | Created & Assigned    |
+| User Acceptance Test Case Creation | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/192)  | Created & Assigned    |
 
 ### Other:
-_Describe any other work you performed (if applicable)._
+* I performed User Acceptance test: [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/192)
+* I created requirements of the system.
+* I created mockups screen of Abuse Reporting
+* I reported bug with issues
+* I created issues for bugs that team is found from the last years' app
