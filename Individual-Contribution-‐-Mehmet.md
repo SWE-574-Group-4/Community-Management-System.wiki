@@ -62,30 +62,23 @@ The code contains various bugfixes in a single shot.
 
 
 ### Table of Issues:
-| Issue Title       | URL                          | Type (Created/Assigned) |
-|-------------------|------------------------------|--------------|
-| Earning System-Wide Badges   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/68)  | Assigned      |
-| Community Specific Badges   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/168)  | Assigned     |
-| Creating Community-Specific Badges   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/69)  | Assigned   |
-| Private communities are visible to all users | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/36)  | Assigned     |
-| When the post is created, the fields do not have headings   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/52)  | Assigned   |
-| Enter and exit criteria of columns in the task board    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/10)  | Created      |
-| Wiki Page Creation  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/11)  | Created     |
-| Run Development Environment   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/15)  | Created   |
-| Advanced search Mock Ups   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/22)  | Created     |
-| Activity Summary Mock Ups    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/23)  | Created   |
-| Topic Selection and Topic Filtering  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/24)  | Created      |
-| User Story Creation - Fill Backlog | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/25)  | Created     |
-| Email address already used error message does not display   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/26)  | Created   |
-| Community Based Badges Requirements   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/32)  | Created     |
-| Community Based Badges Mockups   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/33)  | Created   |
-| Post and Community Tagging Requirements | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/34)  | Created      |
-| Post and Community Tagging Mockups   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/35)  | Created     |
-| Private communities are visible to all users   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/36)  | Created   |
-| Milestone 1 Presentation | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/63)  | Created     |
-| Milestone 1 Deliverable Report  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/64)  | Created   |
-| Demo Preparation  | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/65)  | Created      |
-| Serving the API through SSL | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/144)  | Created     |
-| Second MVP Report | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/145)  | Created   |
-| Unit Testing | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/146)  | Created     |
-| Notifications keep coming after the first badge is earned | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/156)  | Created   |
+
+| Issue Title | URL                                                                               | Type (Created/Assigned) |
+| ----------- | --------------------------------------------------------------------------------- | ----------------------- |
+| Issue 45    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/45)  | Created                 |
+| Issue 25    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/25)  | Created                 |
+| Issue 2     | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/2)   | Created                 |
+| Issue 7     | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/7)   | Created                 |
+| Issue 8     | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/8)   | Created                 |
+| Issue 9     | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/9)   | Created                 |
+| Issue 15    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/15)  | Created                 |
+| Issue 18    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/18)  | Created                 |
+| Issue 42    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/42)  | Created                 |
+| Issue 53    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/53)  | Created                 |
+| Issue 72    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/72)  | Created                 |
+| Issue 77    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/77)  | Created                 |
+| Issue 82    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/82)  | Created                 |
+| Issue 88    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/88)  | Created                 |
+| Issue 89    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/89)  | Created                 |
+| Issue 158   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/158) | Created                 |
+| Issue 159   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/159) | Created                 |
