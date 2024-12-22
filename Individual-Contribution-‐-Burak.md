@@ -56,10 +56,13 @@ For the explanations regarding the features, I will refer to the requirements in
 **Reporting functionality** (SRS, Section 17), is an important feature which requires challenges such as recording the abused content (specific post/comment), passing the “reported” and “reporter”, and a management aspect for the community managers.
 
 For this task, I want to highlight that I handled various complexities with a single “Reports” backend model, then on the front end, provided both users and admins with usable forms and dashboards to engage with the functionality.
+
 ![Screenshot 2024-12-22 at 10 34 56](https://github.com/user-attachments/assets/6e0f1041-ed84-47ae-9011-7e386da4b1ea)
 
 
-**System Wide Badges** (SRS, Section 15.1), was not initially assigned to me; however, it turned into my passion project after I took it over. Badges have always been among the emphasized requirements by the customer, and I used my imagination to perfect it, even in the early days; for reference, you can see the mockups I created in [user scenarios](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/User-Scenarios-&-Mockups-for-Communiche):![][image2]
+**System Wide Badges** (SRS, Section 15.1), was not initially assigned to me; however, it turned into my passion project after I took it over. Badges have always been among the emphasized requirements by the customer, and I used my imagination to perfect it, even in the early days; for reference, you can see the mockups I created in [user scenarios](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/User-Scenarios-&-Mockups-for-Communiche):
+
+![Screenshot 2024-12-22 at 19 46 37](https://github.com/user-attachments/assets/c9e9a37b-90ee-4a7a-bdba-994d3ed1adaa)
 
 I find it very insightful that while drawing the mockups, I developed an understanding of the logic and design of badges.
 
@@ -69,35 +72,40 @@ I volunteered to take over and work on the badges for a fix, where I also convin
 
 Firstly, I detected the bug in the existing feature. The problem was due to looping of achievement criteria when a criterion triggered the badge assignment method. To fix this, I created 8 different types of badge assignment logic:
 
-![][image3]
+![Screenshot 2024-12-22 at 09 30 15](https://github.com/user-attachments/assets/f6ea439b-7e26-41d4-810c-55e97bf57ac9)
 
 Along with this logic, I made sure that every type of content creation is only tied to its relevant badge assignment criteria. For example, a post creation task only checks for post creation-related badge assignments. This approach proved as a success; however, there was more to be done, namely the design.
 
-The existing design of badges was a tabular format, which was getting the job done but lacking “excitement”. I insisted to my teammates that I could take this over and make a success of it. Thanks to my past experience in frontend operations, my familiarity with CSS served me well in this effort. Below is the old design of badges:![][image4]
+The existing design of badges was a tabular format, which was getting the job done but lacking “excitement”. I insisted to my teammates that I could take this over and make a success of it. Thanks to my past experience in frontend operations, my familiarity with CSS served me well in this effort. Below is the old design of badges:
+
+![Screenshot 2024-12-22 at 09 38 56](https://github.com/user-attachments/assets/2549a6d3-e764-49e5-bfad-d90677fa766e)
 
 I envisioned a grid with 3 columns, each column representing a tier; Bronze, Silver, Gold. In order to build suspense for the user, I implemented a grayscale display for the badges that were “Not Achieved”. I created 8 badge types, with a neat selection of royalty-free images. The end product was worth the effort, since the bug fix of the element of excitement was successfully done:
 
-**![][image5]**
+![392093457-0045e939-a8e4-4c47-bf9b-f7dcc2bdee98](https://github.com/user-attachments/assets/779bb7d9-d221-458a-9513-cd6b10f1fa77)
 
 **Community Specific Badges** (SRS, Section 15.2) was kickstarted by another member while I was perfecting the System-Wide Badges. However; because my implementations brought System-Wide Badges to a certain level, I decided to jump in and bring Community Specific Badges to the same level. In the early days of the project, I envisioned and created the mockup of Community Specific Badge creation as below:
 
-![][image6]  
+![Screenshot 2024-12-22 at 09 47 21](https://github.com/user-attachments/assets/b11105ea-da76-4c43-962a-8c3d7ae6b8bd)
+  
 Firstly, I adapted the existing badge assignment logic to a customized-community specific approach, then adapted the system-wide user badge view design to the community. Then, I decided that there needed to be more customization for this type of feature. My teammate already created a badge creation form; however, I envisioned that more customizability would provide better user experience. In this line of thought, I made use of a long list of emoticons as badge icons, and also background color options. These seemingly small additions made a big difference in experience, as approved by the team.
 
 Additionally, I created the “Special Reward” which can be assigned to a user in a community, regardless of achievements. The end view of this task looks like this:
 
-![][image7]
+![Screenshot 2024-12-22 at 10 00 48](https://github.com/user-attachments/assets/db2e99ec-f317-49b4-8682-303b66fcc549)
 
 **Badges on User Profiles** (SRS, Section 15\) Both during and after badge-related implementations; I made sure that these achievements are visible on the user’s profile page. Importantly, I made sure that Special Rewards made the user feel like a “star”:
 
-![][image8]
+![Screenshot 2024-12-22 at 10 04 46](https://github.com/user-attachments/assets/dfe12295-531a-42eb-bee0-6c00b991578b)
 
-**Enumerated Field Type** is among the often mentioned requirements by the customer. In order to make this possible, I needed to make sure both template and post creation forms would work fine with the functionality. Additionally, I envisioned using Wikidata tags to base enumeration on. In the backend logic, I used 2 API connections to Wikidata; one for fetching entities for keywords, so that the community admin can select an existing entity relevant to the keyword for enumeration, the other is to populate enumerated field options based on the selected keyword entity. The first one is a straightforward keyword search in Wikidata  
-![][image9]
+**Enumerated Field Type** is among the often mentioned requirements by the customer. In order to make this possible, I needed to make sure both template and post creation forms would work fine with the functionality. Additionally, I envisioned using Wikidata tags to base enumeration on. In the backend logic, I used 2 API connections to Wikidata; one for fetching entities for keywords, so that the community admin can select an existing entity relevant to the keyword for enumeration, the other is to populate enumerated field options based on the selected keyword entity. The first one is a straightforward keyword search in Wikidata:
+
+![Screenshot 2024-12-22 at 10 20 49](https://github.com/user-attachments/assets/f6bcd706-9eb3-47d0-829f-21f737abb7fd)
 
 In the second part, I send a SparQL query to the Wikidata (which is made to a different endpoint: [https://query.wikidata.org/sparql](https://query.wikidata.org/sparql)) to populate the label fields of subclasses of the selected entity:  
-![][image10]
+
+![Screenshot 2024-12-22 at 19 51 25](https://github.com/user-attachments/assets/329a02d5-dac8-42c9-8c9a-ecf0f63177c5)
 
 For example, if “house cat” is selected (Q146), then enumerated field options would be limited to types of house cats:
 
-![][image11]
+![Screenshot 2024-12-22 at 19 51 39](https://github.com/user-attachments/assets/db4a1ef7-72d5-445d-bb90-88c2dd7827a0)
