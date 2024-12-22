@@ -1,29 +1,27 @@
 # Meeting Notes
-[Weekly Meeting Template](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Weekly-Meeting-Template) <br>
+[Meeting Notes Template](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Weekly-Meeting-Template) <br>
+[Meeting Notes ‐ 17.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-17.12) <br>
+[Meeting Notes ‐ 07.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-07.12) <br>
+[Meeting Notes ‐ 03.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-03.12) <br> 
+[Meeting Notes ‐ 30.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-30.11) <br> 
+[Meeting Notes ‐ 26.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-26.11) <br> 
+[Meeting Notes ‐ 23.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.11) <br> 
+[Meeting Notes ‐ 19.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.11) <br> 
+[Meeting Notes ‐ 18.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-18.11-(in-class)) <br> 
+[Meeting Notes ‐ 16.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-16.11) <br> 
+[Meeting Notes ‐ 09.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-09.11) <br> 
+[Meeting Notes ‐ 05.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.11) <br> 
+[Meeting Notes ‐ 02.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-02.11) <br> 
+[Meeting Notes - 26.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-26.10) <br> 
+[Meeting Notes ‐ 22.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-22.10) <br> [Presentation Reflections ‐ 21.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Presentation-Reflections-%E2%80%90-21.10) <br> [Meeting Notes ‐ 19.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.10) <br> [Meeting Notes ‐ 15.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-15.10) <br> 
+[Meeting Notes ‐ 14.10 (in‐class)](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-14.10-(in%E2%80%90class)) <br> 
+[Meeting Notes ‐ 12.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-12.10) <br> 
+[Meeting Notes ‐ 08.10 and Bug List](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-08.10) <br> 
+[Meeting Notes ‐ 05.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.10) <br> 
+[Meeting Notes ‐ 01.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-01.10) <br> 
+[Meeting Notes - 28.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-28.09) <br> 
+[Meeting Notes - 24.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-24.09) <br> 
 [Meeting Notes - 23.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.09) <br>
-[Meeting Notes - 24.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-24.09) <br>
-[Meeting Notes - 28.09](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-28.09) <br>
-[Meeting Notes ‐ 01.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-01.10) <br>
-[Meeting Notes ‐ 05.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.10) <br>
-[Meeting Notes ‐ 08.10 and Bug List](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-08.10) <br>
-[Meeting Notes ‐ 12.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-12.10) <br>
-[Meeting Notes ‐ 14.10 (in‐class)](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-14.10-(in%E2%80%90class)) <br>
-[Meeting Notes ‐ 15.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-15.10) <br>
-[Meeting Notes ‐ 19.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.10) <br>
-[Presentation Reflections ‐ 21.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Presentation-Reflections-%E2%80%90-21.10) <br>
-[Meeting Notes ‐ 22.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-22.10) <br>
-[Meeting Notes - 26.10](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-26.10) <br>
-[Meeting Notes ‐ 02.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-02.11) <br>
-[Meeting Notes ‐ 05.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-05.11) <br>
-[Meeting Notes ‐ 09.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-09.11) <br>
-[Meeting Notes ‐ 16.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-16.11) <br>
-[Meeting Notes ‐ 18.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-18.11-(in-class)) <br>
-[Meeting Notes ‐ 19.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-19.11) <br>
-[Meeting Notes ‐ 23.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-23.11) <br>
-[Meeting Notes ‐ 26.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-26.11) <br>
-[Meeting Notes ‐ 30.11](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-30.11) <br>
-[Meeting Notes ‐ 03.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-03.12) <br>
-
 # Project Management
 [Column Descriptions of the Task Board](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Column-Descriptions-of-the-Task-Board) <br>
 [Project Development Milestones](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Project-Development-Milestones) <br>
