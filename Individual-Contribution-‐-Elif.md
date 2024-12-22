@@ -1,4 +1,4 @@
-## Member:
+## Member: Cemile Elif Top
 ### Responsibilities:
 Development, Test, Pull Request Review, Requirements, Project Planning, Documentation, Bug-Fixing
 
@@ -134,9 +134,9 @@ Figure 2: ![image](https://github.com/user-attachments/assets/6c57990e-fced-4605
 * This branch contains recommendation fixes and it is used for the deployment.
 
 ### Pull Requests (MAJOR)
-https://github.com/SWE-574-Group-4/Community-Management-System/pull/137
-https://github.com/SWE-574-Group-4/Community-Management-System/pull/119 
-https://github.com/SWE-574-Group-4/Community-Management-System/pull/117
+https://github.com/SWE-574-Group-4/Community-Management-System/pull/137 <br>
+https://github.com/SWE-574-Group-4/Community-Management-System/pull/119 <br>
+https://github.com/SWE-574-Group-4/Community-Management-System/pull/117 <br>
 
 ### Table of Issues:
 | Issue Title       | URL                          | Type (Created/Assigned) |
