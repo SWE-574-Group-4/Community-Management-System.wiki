@@ -97,7 +97,7 @@ Since I do not have the best code understanding in the team, mainly my responsib
 Additionally, I have developed a Frontend for the Interest Selection Form. But it is not on the latest version of the software because the user interests part was not ready when I have developed it and there was not enough time to update it
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/9cd39e8c-0fa6-432b-855c-6ea1770ee83b" />
 
-** Member: Burak Cosar
+## Member: Burak Cosar
 
 **Responsibilities**: Development, Documentation, Mockups
 
