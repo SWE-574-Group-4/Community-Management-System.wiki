@@ -72,14 +72,14 @@ The system is designed to be adaptive, updating recommendations in real time as 
 ### Code Review:
 **Clearly answer the following questions by specifying:**<br>
 * – Whose code you reviewed by indicating the name of your team member and the code you reviewed. Provide the relevant pull request, code review, and conversation.
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/155 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/154 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/142 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/140 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/122 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/97 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/92 (Mehmet Eyüboğlu)
-* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/81 (Mehmet Eyüboğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/155 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/154 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/142 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/140 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/122 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/97 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/92 (Mehmet Eyüpoğlu)
+* – https://github.com/SWE-574-Group-4/Community-Management-System/pull/81 (Mehmet Eyüpoğlu)
 <br>I reviewed infrastructure related pull requests. 
 
 
