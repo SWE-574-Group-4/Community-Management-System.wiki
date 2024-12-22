@@ -10,6 +10,7 @@
 ### Meeting Agenda
 1. Check current status
 1. Presentation Provo
+1. Report (Individual contribution and the rest)
 1. Assign the remaining tasks
 
 ### Final Submission Requirements
