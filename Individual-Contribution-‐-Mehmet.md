@@ -82,3 +82,6 @@ The code contains various bugfixes in a single shot.
 | Issue 89    | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/89)  | Created                 |
 | Issue 158   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/158) | Created                 |
 | Issue 159   | [Link](https://github.com/SWE-574-Group-4/Community-Management-System/issues/159) | Created                 |
+
+## Demos
+The link to [video demo](https://drive.google.com/drive/folders/1EmieDooQWJkbg-kR0MIBuSKNSjiSn0Vd?usp=drive_link) for both web and mobile applications
