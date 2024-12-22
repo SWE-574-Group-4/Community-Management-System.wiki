@@ -2,7 +2,7 @@
 
 ### Backend CI/CD Pipeline;
 
-pipeline {
+```pipeline {
     agent any
     environment {
         PATH = "$PATH:/usr/bin"
@@ -54,10 +54,10 @@ pipeline {
         }
     }
 }
-
+```
 ### Frontend CI/CD Pipeline
 
-pipeline {
+```pipeline {
     agent any
     environment {
         PATH = "$PATH:/usr/bin"
@@ -109,3 +109,4 @@ pipeline {
         }
     }
 }
+```
