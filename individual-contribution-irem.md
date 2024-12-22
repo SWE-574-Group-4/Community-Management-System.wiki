@@ -17,6 +17,7 @@ Development, User Acceptance Testing, Bug Fixing, Mock ups, Documentation, Bug i
 * Creation of labels 
 
 ### User Following/Unfollowing Mechanism
+Description: Users should be able to follow other users on the platform.
 **The related requirements:**<br>
 * High-Level Requirements:
 * 9.1: The user shall follow other users. (Status: Completed)
@@ -68,7 +69,6 @@ I have created Followers section as well work as following system.
 
 **2. Feature name:** ...brief description... <br>
 **The related requirements:**<br>
-Description: Users should be able to follow other users on the platform.
 
 
 
@@ -82,6 +82,8 @@ Description: Users should be able to follow other users on the platform.
 * [176 add community description and rules field #181](https://github.com/SWE-574-Group-4/Community-Management-System/pull/181)
 
 **Code explanations:**<br>
+he Rules feature in this React project shows community rules in a simple and clear way. It gets the rules from the backend and displays them in a nice card format. It uses React tools like useState to store the rules and useEffect to fetch the latest rules when needed.
+In backend, I needed to change model file by adding rule section, because the backend database must store the rules for each community. Also, I added rule in serializer too. Adding the rule in the serializer was necessary to convert the rule data from the database into a format that the API can send to the frontend.
 
 ### Documentation
 ### Demo 
