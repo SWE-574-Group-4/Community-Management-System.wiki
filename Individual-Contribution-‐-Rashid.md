@@ -1,4 +1,4 @@
-## Member: Onur
+## Member: Rashid
 ### Responsibilities:
 Iteration tracking, team meeting management, code reviews and development of multiple features (listed below)
 
