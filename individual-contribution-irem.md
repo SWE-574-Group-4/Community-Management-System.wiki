@@ -77,11 +77,25 @@ Description: Users should be able to follow other users on the platform.
 
 
 **The related issue URLs:**<br>
+* [Community rules](https://github.com/SWE-574-Group-4/Community-Management-System/issues/176)
 **The URL to the relevant content (code):**<br>
+* [176 add community description and rules field #181](https://github.com/SWE-574-Group-4/Community-Management-System/pull/181)
+
 **Code explanations:**<br>
 
 ### Documentation
-### Demo (Screenshots)
+### Demo 
+Create rules while creating community
+(Sc
+![Screenshot 2024-12-22 at 20 44 36](https://github.com/user-attachments/assets/a6f5f041-ed51-4606-ab5c-0208d241b2a0)
+reenshots)
+Rules is seen in community box in the feed and also details tab in community page.
+![Screenshot 2024-12-22 
+![Screenshot 2024-12-22 at 20 46 17](https://github.com/user-attachments/assets/52cb526c-9340-46a1-9b5a-92e184cbcbce)
+at 20 45 51](https://github.com/user-attachments/assets/b9d469f7-bfb4-443f-9df9-0add902e58a9)
+
+Rules can be seen from Rules tab as well:
+![Screenshot 2024-12-22 at 20 47 15](https://github.com/user-attachments/assets/d7be6ab4-3afc-4f14-8d00-cd65723e1baf)
 
 
 ### Pull Requests (MAJOR)
