@@ -1,5 +1,6 @@
 # Meeting Notes
 [Meeting Notes Template](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Weekly-Meeting-Template) <br>
+[Meeting Notes ‐ 22.12 🏁](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-22.12-%F0%9F%8F%81) <br>
 [Meeting Notes ‐ 17.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-17.12) <br>
 [Meeting Notes ‐ 07.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-07.12) <br>
 [Meeting Notes ‐ 03.12](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Meeting-Notes-%E2%80%90-03.12) <br> 
