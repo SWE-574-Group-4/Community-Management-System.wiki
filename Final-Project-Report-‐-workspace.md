@@ -24,20 +24,12 @@ limited to the project repository, the final project report, and supplementary d
 have been exclusively prepared by Group-4.
 
 Name: ATAKAN ÖZGÜNER	  
-Signature:  
 Name: BURAK COŞAR  
-Signature:  
 Name: CEMİLE ELİF TOP  
-Signature:  
 Name: SEHER İREM KURT  
-Signature:  
 Name: MEHMET EYÜPOĞLU  
-Signature:  
 Name: ONUR ALTINKURT	  
-Signature:  
 Name: RASHID GAITOV  
-Signature:  
-
 
 ## Final Review
 ### Deliverables
@@ -46,6 +38,7 @@ Signature:
 3. Recommendation System
 4. Interest Selection
 5. Followers & Following System
+5. Enumerated Field Types
 6. Testing
 
 ### 1: Bug Fixes
@@ -72,11 +65,6 @@ Signature:
 
  - Status: Completed
  - In this final milestone, additional to the unit tests that we have covered, now User Tests are introduced. 
-
-# TBD ADD USER TESTS DETAILS HERE
-
-## DEMO USER INFORMATION - TBD
-DO WE EVEN NEED SUCH INFORMTION?
 
 ## Project Details
 
