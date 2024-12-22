@@ -13,6 +13,8 @@
 1. Assign the remaining tasks
 
 ### Final Submission Requirements
+[Associated issue](https://github.com/SWE-574-Group-4/Community-Management-System/issues/195) <br>
+
 1. GitHub
    1. Unit tests
    1. User tests
