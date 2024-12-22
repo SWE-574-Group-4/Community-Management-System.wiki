@@ -55,7 +55,9 @@ For the explanations regarding the features, I will refer to the requirements in
 
 **Reporting functionality** (SRS, Section 17), is an important feature which requires challenges such as recording the abused content (specific post/comment), passing the “reported” and “reporter”, and a management aspect for the community managers.
 
-For this task, I want to highlight that I handled various complexities with a single “Reports” backend model, then on the front end, provided both users and admins with usable forms and dashboards to engage with the functionality.![][image1]
+For this task, I want to highlight that I handled various complexities with a single “Reports” backend model, then on the front end, provided both users and admins with usable forms and dashboards to engage with the functionality.
+![Screenshot 2024-12-22 at 10 34 56](https://github.com/user-attachments/assets/6e0f1041-ed84-47ae-9011-7e386da4b1ea)
+
 
 **System Wide Badges** (SRS, Section 15.1), was not initially assigned to me; however, it turned into my passion project after I took it over. Badges have always been among the emphasized requirements by the customer, and I used my imagination to perfect it, even in the early days; for reference, you can see the mockups I created in [user scenarios](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/User-Scenarios-&-Mockups-for-Communiche):![][image2]
 
