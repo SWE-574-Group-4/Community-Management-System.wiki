@@ -152,9 +152,9 @@ Status of Each Requirement:
 | 3.2. [Mobile] [Desktop] [574] Requirement: The user shall see the hot topics from communities. | Completed |             |
 | 3.3. [Mobile] [Desktop] [574] Requirement: The user shall search for other users by their name by clicking search button. | Completed |             |
 | 3.5. [Mobile] [Desktop] [574] Requirement: The user shall search for communities by their name by clicking search button. | Completed |             |
-| 3.6. [Mobile] [Desktop] [574] Requirement: The user shall search for posts by advanced search by clicking search button. | Completed |             |
+| 3.6. [Mobile] [Desktop] [574] Requirement: The user shall search for posts by advanced search by clicking search button. | Partially | The post search with intervals is not present|
 | 3.7. [Mobile] [Desktop] [574] Requirement: The user shall see suggested communities. | Completed |             |
-| 3.8. [Mobile] [Desktop] [574] Requirement: The user shall do advanced search by templates, txt, geolocation, number, video, audio, file. | Completed |             |
+| 3.8. [Mobile] [Desktop] [574] Requirement: The user shall do advanced search by templates, txt, geolocation, number, video, audio, file. | Not completed |The users may do a simple search for all the mentioned fields. The template search is nor present|
 | 3.9. [Mobile] [Desktop] [574] Requirement: The user shall see recent communities on the right side bar. | Completed |             |
 
 ---
@@ -164,8 +164,8 @@ Status of Each Requirement:
 | Requirement      | Status       | Explanation |
 |-----------------------------|--------------|-------------|
 | 4.1. Requirement [Mobile] [Desktop] [574]: The user shall search for posts, communities, and users by advanced search by clicking the search button, selecting the type of the fields, and filling in the selected fields. | Completed |             |
-| 4.2. Requirement [Mobile] [Desktop] [574]: The user shall do the advanced search for posts by templates by their text, textarea, date, geolocation, number, image, video, audio, and file. | Completed |             |
-| 4.3. Requirement [Mobile] [Desktop] [574]: The user shall filter communities based on their labels and tags. | Completed |             |
+| 4.2. Requirement [Mobile] [Desktop] [574]: The user shall do the advanced search for posts by templates by their text, textarea, date, geolocation, number, image, video, audio, and file. | Not completed |             |
+| 4.3. Requirement [Mobile] [Desktop] [574]: The user shall filter communities based on their labels and tags. | Not completed |             |
 
 ---
 
