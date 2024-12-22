@@ -2,9 +2,9 @@
 # SWE 574 Final Project Report
 ### 22.12.2024
 ### Group-4 / Communiche App
-Github Repository URL: [https://github.com/SWE-574-Group-4/Community-Management-System](https://github.com/SWE-574-Group-4/Community-Management-System)  
-Git Tag URL:  https://github.com/SWE-574-Group-4/Community-Management-System/releases/tag/v0.9.0
-Deployment URL:  https://communiche.vercel.app/home
+Github Repository URL: [https://github.com/SWE-574-Group-4/Community-Management-System](https://github.com/SWE-574-Group-4/Community-Management-System)  <br>
+Git Tag URL:  https://github.com/SWE-574-Group-4/Community-Management-System/releases/tag/v0.9.0 <br>
+Deployment URL:  https://communiche.vercel.app/home <br>
 
 ### Group-4 Members:
 1. ATAKAN ÖZGÜNER	
