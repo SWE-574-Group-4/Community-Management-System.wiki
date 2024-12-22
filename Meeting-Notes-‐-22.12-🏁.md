@@ -17,8 +17,8 @@
    1. Unit tests
    1. User tests
    1. Documentation (Designs, Specifications)
-   1. Redme file
-   1. Wiki (Meeting Notes
+   1. Readme file
+   1. Wiki (Meeting Notes)
    1. Release (Tag v0.9 on gitHub)
 1. Deployment
 1. Report on Github
@@ -34,8 +34,8 @@
 3. Elif - 
 4. Irem - 
 5. Mehmet - 
-6. Onur - 
-7. Rashid - 
+6. Onur - Deployment
+7. Rashid - Readme file, Wiki (Meeting Notes)
 
 ### What is left from the tasks
 1. Atakan - 
