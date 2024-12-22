@@ -95,6 +95,7 @@ https://github.com/SWE-574-Group-4/Community-Management-System/pull/117
 ### Demo (Screenshots)
 Figure 1: ![image](https://github.com/user-attachments/assets/45cd3fee-4a35-464c-a272-c4fd9a311be0)
 Figure 2: ![image](https://github.com/user-attachments/assets/6c57990e-fced-4605-a432-c25fa1c37df9)
+**Demo Video: **https://youtu.be/ycJoXl9iIcU
 
 ### Code Review:
 **AddJenkinsfile #17:**<br>
