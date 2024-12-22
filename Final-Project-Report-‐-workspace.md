@@ -82,7 +82,7 @@ DO WE EVEN NEED SUCH INFORMTION?
 
 ### Status of Deployment
 
-- Communiche App is deployed and can be accessed at: I**NSERT LAST URL HERE**
+- Communiche App is deployed and can be accessed at: https://communiche.vercel.app/home
 - Application components are dockerized and currently running on cloud instance. **(do we need to populate here?)**
 ### Project Overview
 
