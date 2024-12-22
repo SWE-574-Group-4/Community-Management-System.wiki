@@ -67,6 +67,8 @@ The system is designed to be adaptive, updating recommendations in real time as 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/47e972e3-ab89-4ec2-8fa8-b603c0a1db5f" /> <br>
 <img width="283" alt="image" src="https://github.com/user-attachments/assets/a1156e04-9f42-419e-ab39-413d8f849f92" /><br>
 ![image](https://github.com/user-attachments/assets/b1e8fdfe-cd0f-4f92-83fe-c3e76922fca9)<br>
+[CI/CD Demo Video](https://drive.google.com/file/d/1ufl5bOSXhvufFsG9TA0CBJNPzvb8rRYY/view?usp=drive_link)
+
 
 
 ### Code Review:
