@@ -46,5 +46,5 @@
 
 # Individual Contributions Preparation
 [Individual Contributions for Milestone 2](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Individual-Contributions-Preperation-Page-for-Milestone-2-Report)
-[Individual Contribution ‐ Rashid](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Individual-Contribution-%E2%80%90-Rashid)
-[Individual Contribution ‐ Burak](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Individual-Contribution-%E2%80%90-Burak)
+* [Individual Contribution ‐ Rashid](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Individual-Contribution-%E2%80%90-Rashid)
+* [Individual Contribution ‐ Burak](https://github.com/SWE-574-Group-4/Community-Management-System/wiki/Individual-Contribution-%E2%80%90-Burak)
