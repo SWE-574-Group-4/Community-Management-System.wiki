@@ -110,7 +110,7 @@ For example, if “house cat” is selected (Q146), then enumerated field option
 
 ![Screenshot 2024-12-22 at 19 51 39](https://github.com/user-attachments/assets/db4a1ef7-72d5-445d-bb90-88c2dd7827a0)
 
-**Table of Issues**
+**Table of Major Issues**
 
 | Issue Title | URL | Note |
 | :---- | :---- | :---- |
