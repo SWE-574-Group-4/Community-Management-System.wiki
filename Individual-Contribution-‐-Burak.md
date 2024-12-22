@@ -109,3 +109,14 @@ In the second part, I send a SparQL query to the Wikidata (which is made to a di
 For example, if “house cat” is selected (Q146), then enumerated field options would be limited to types of house cats:
 
 ![Screenshot 2024-12-22 at 19 51 39](https://github.com/user-attachments/assets/db4a1ef7-72d5-445d-bb90-88c2dd7827a0)
+
+**Table of Issues**
+
+| Issue Title | URL | Note |
+| :---- | :---- | :---- |
+| Reporting an abuse as a member | https://github.com/SWE-574-Group-4/Community-Management-System/issues/84 | Assignee |
+| Add more badges(see note) | https://github.com/SWE-574-Group-4/Community-Management-System/issues/166 | Assignee (In this issue, badge assignment logic and badge design was recreated as a whole, relevant PR is linked to issue) |
+| Community Specific Badges | https://github.com/SWE-574-Group-4/Community-Management-System/issues/168 | Assignee |
+| On the public profile show all achieved badges to all users | https://github.com/SWE-574-Group-4/Community-Management-System/issues/167 | Assignee |
+| Enumerated field type  | https://github.com/SWE-574-Group-4/Community-Management-System/issues/178 | Creator & Assignee |
+| Create User Scenarios & Mockups for Documentation | https://github.com/SWE-574-Group-4/Community-Management-System/issues/96 | Creator & Assignee |
